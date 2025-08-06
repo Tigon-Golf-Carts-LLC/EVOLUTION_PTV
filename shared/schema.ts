@@ -10,12 +10,50 @@ export const vehicles = pgTable("vehicles", {
   slug: text("slug").notNull().unique(),
   description: text("description").notNull(),
   price: integer("price").notNull(),
-  range: integer("range").notNull(),
+  range: text("range").notNull(),
   features: jsonb("features").$type<string[]>().default([]),
   imageUrl: text("image_url").notNull(),
   category: text("category").notNull(),
+  series: text("series").notNull(), // CLASSIC, MAVERICK, RANGER, etc.
   isAvailable: boolean("is_available").default(true),
   isFeatured: boolean("is_featured").default(false),
+  // Detailed specifications
+  specifications: jsonb("specifications").$type<{
+    power: {
+      battery: string;
+      motor: string;
+      controller: string;
+      topSpeed: string;
+      charger?: string;
+    };
+    dimensions: {
+      length: string;
+      width: string;
+      height: string;
+      chassis?: string;
+    };
+    features: {
+      touchscreen?: string;
+      brakes: string;
+      suspension?: string;
+      windshield?: string;
+      seating: string;
+      lights: string;
+      assembly?: string;
+      warranty: string;
+    };
+    capacity: {
+      passengers: string;
+      payload?: string;
+      cargoSpace?: string;
+      groundClearance?: string;
+    };
+  }>().default({
+    power: { battery: "", motor: "", controller: "", topSpeed: "" },
+    dimensions: { length: "", width: "", height: "" },
+    features: { brakes: "", seating: "", lights: "", warranty: "" },
+    capacity: { passengers: "" }
+  }),
 });
 
 export const dealerships = pgTable("dealerships", {
@@ -51,8 +89,10 @@ export const insertVehicleSchema = createInsertSchema(vehicles).pick({
   features: true,
   imageUrl: true,
   category: true,
+  series: true,
   isAvailable: true,
   isFeatured: true,
+  specifications: true,
 });
 
 export const insertDealershipSchema = createInsertSchema(dealerships).pick({

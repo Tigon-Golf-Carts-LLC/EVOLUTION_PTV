@@ -35,50 +35,321 @@ export class MemStorage implements IStorage {
   }
 
   private initializeData() {
-    // Initialize vehicles
+    // Initialize vehicles with real EVolution data
     const vehicleData: Vehicle[] = [
+      // CLASSIC Series
       {
         id: "1",
-        name: "EVolution Urban Cruiser",
-        model: "Urban Cruiser",
-        slug: "urban-cruiser",
-        description: "Perfect for city commuting and neighborhood travel with advanced safety features.",
-        price: 24999,
-        range: 45,
-        features: ["Eco-Friendly", "NEV Certified", "Safety Features"],
+        name: "EVOLUTION® CLASSIC 2 PLUS",
+        model: "CLASSIC 2 PLUS",
+        slug: "evolution-classic-2-plus",
+        description: "Discover the EVOLUTION® CLASSIC 2 PLUS lineup and its unique features. Premium electric vehicle with advanced technology and safety features.",
+        price: 18999,
+        range: "25-30 miles",
+        features: ["48V Lithium Battery", "9-inch Touchscreen", "Street Legal", "4-Wheel Hydraulic Brakes"],
         imageUrl: "https://images.unsplash.com/photo-1617788138017-80ad40651399?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
-        category: "compact",
+        category: "classic",
+        series: "CLASSIC",
         isAvailable: true,
         isFeatured: true,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "6.3kW AC Motor",
+            controller: "400A Evolution AC Controller", 
+            topSpeed: "25 mph",
+            charger: "25A charger"
+          },
+          dimensions: {
+            length: "103 inches",
+            width: "55 inches", 
+            height: "74 inches",
+            chassis: "powder coated steel"
+          },
+          features: {
+            touchscreen: "9-inch Bluetooth",
+            brakes: "4-wheel hydraulic brakes",
+            suspension: "Independent with four arms",
+            windshield: "Clear foldable, DOT certified",
+            seating: "Luxury 2-tone seats",
+            lights: "LED headlights",
+            assembly: "Assembled in USA",
+            warranty: "8-year warranty"
+          },
+          capacity: {
+            passengers: "2",
+            groundClearance: "6 inches"
+          }
+        }
       },
       {
-        id: "2", 
-        name: "EVolution Sport Plus",
-        model: "Sport Plus",
-        slug: "sport-plus",
-        description: "High-performance electric vehicle with premium features and extended range capabilities.",
-        price: 34999,
-        range: 65,
-        features: ["Performance", "Premium", "Extended Range"],
+        id: "2",
+        name: "EVOLUTION® CLASSIC 2 PRO",
+        model: "CLASSIC 2 PRO", 
+        slug: "evolution-classic-2-pro",
+        description: "Discover the EVOLUTION® CLASSIC 2 PRO lineup and its unique features. Enhanced performance with professional-grade components.",
+        price: 21999,
+        range: "30-35 miles",
+        features: ["Enhanced Performance", "Professional Grade", "Premium Features", "Advanced Safety"],
         imageUrl: "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
-        category: "sport",
+        category: "classic",
+        series: "CLASSIC",
         isAvailable: true,
-        isFeatured: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "103 inches",
+            width: "55 inches",
+            height: "74 inches"
+          },
+          features: {
+            brakes: "4-wheel hydraulic disc brakes",
+            seating: "Premium leather seats",
+            lights: "LED lighting package",
+            warranty: "8-year warranty"
+          },
+          capacity: {
+            passengers: "2"
+          }
+        }
       },
       {
         id: "3",
-        name: "EVolution Family Pro",
-        model: "Family Pro", 
-        slug: "family-pro",
-        description: "Spacious family-friendly electric vehicle with seating for up to 6 passengers and ample storage.",
-        price: 29999,
-        range: 55,
-        features: ["Family", "6-Seater", "Storage"],
+        name: "EVOLUTION® CLASSIC 4 PLUS",
+        model: "CLASSIC 4 PLUS",
+        slug: "evolution-classic-4-plus", 
+        description: "Discover the EVOLUTION® CLASSIC 4 PLUS lineup and its unique features. Four-passenger comfort with premium amenities.",
+        price: 22999,
+        range: "25-30 miles",
+        features: ["4-Passenger Seating", "Premium Comfort", "Advanced Features", "Family Friendly"],
         imageUrl: "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
-        category: "family",
+        category: "classic",
+        series: "CLASSIC",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "6.3kW AC Motor", 
+            controller: "400A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "118 inches",
+            width: "55 inches",
+            height: "74 inches"
+          },
+          features: {
+            brakes: "4-wheel hydraulic brakes",
+            seating: "4-passenger luxury seating",
+            lights: "LED headlights and taillights",
+            warranty: "8-year warranty"
+          },
+          capacity: {
+            passengers: "4"
+          }
+        }
+      },
+      {
+        id: "4",
+        name: "EVOLUTION® CLASSIC 4 PRO",
+        model: "CLASSIC 4 PRO",
+        slug: "evolution-classic-4-pro",
+        description: "Discover the EVOLUTION® CLASSIC 4 PRO lineup and its unique features. Professional-grade four-passenger electric vehicle.",
+        price: 25999,
+        range: "30-35 miles", 
+        features: ["Professional Grade", "4-Passenger", "Enhanced Performance", "Premium Features"],
+        imageUrl: "https://images.unsplash.com/photo-1614039172651-9b5dd8236fdd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        category: "classic",
+        series: "CLASSIC",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "118 inches",
+            width: "55 inches", 
+            height: "74 inches"
+          },
+          features: {
+            brakes: "4-wheel hydraulic disc brakes",
+            seating: "4-passenger premium seating",
+            lights: "LED lighting package",
+            warranty: "8-year warranty"
+          },
+          capacity: {
+            passengers: "4"
+          }
+        }
+      },
+      // D5 MAVERICK Series
+      {
+        id: "5",
+        name: "EVOLUTION® D5 MAVERICK 2+2",
+        model: "D5 MAVERICK 2+2",
+        slug: "evolution-d5-maverick-22",
+        description: "Discover the EVOLUTION® D5 MAVERICK 2+2 lineup and its unique features. Flexible seating with rugged capabilities.",
+        price: 24999,
+        range: "30-45 miles",
+        features: ["Flexible Seating", "All-Terrain", "Rugged Design", "Versatile Use"],
+        imageUrl: "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        category: "utility",
+        series: "MAVERICK",
         isAvailable: true,
         isFeatured: true,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "6.3kW AC Motor",
+            controller: "400A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "118 inches",
+            width: "55 inches",
+            height: "83 inches"
+          },
+          features: {
+            brakes: "Hydraulic disc brakes",
+            seating: "2+2 flexible seating",
+            lights: "LED headlights & taillights",
+            warranty: "2-year limited warranty"
+          },
+          capacity: {
+            passengers: "4",
+            payload: "1,000 lbs",
+            cargoSpace: "Rear storage compartment",
+            groundClearance: "6 inches"
+          }
+        }
       },
+      {
+        id: "6", 
+        name: "EVOLUTION® D5 MAVERICK 4",
+        model: "D5 MAVERICK 4",
+        slug: "evolution-d5-maverick-4",
+        description: "Discover the EVOLUTION® D5 MAVERICK 4 lineup and its unique features. Four-passenger all-terrain capability.",
+        price: 26999,
+        range: "30-45 miles",
+        features: ["4-Passenger", "All-Terrain Tires", "Rugged Performance", "Premium Design"],
+        imageUrl: "https://images.unsplash.com/photo-1572635196184-84e35138cf62?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        category: "utility",
+        series: "MAVERICK", 
+        isAvailable: true,
+        isFeatured: true,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "6.3kW AC Motor",
+            controller: "400A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "118 inches",
+            width: "55 inches",
+            height: "83 inches"
+          },
+          features: {
+            touchscreen: "9-inch multi-functional touchscreen",
+            brakes: "Hydraulic disc brakes",
+            seating: "4 passengers with two-tone luxury seats",
+            lights: "LED lighting",
+            warranty: "2-year limited warranty"
+          },
+          capacity: {
+            passengers: "4",
+            payload: "1,000 lbs",
+            cargoSpace: "Rear storage trunk",
+            groundClearance: "6 inches"
+          }
+        }
+      },
+      // CARRIER Series
+      {
+        id: "7",
+        name: "EVOLUTION® CARRIER 6 PLUS",
+        model: "CARRIER 6 PLUS",
+        slug: "evolution-carrier-6-plus",
+        description: "Discover the EVOLUTION® CARRIER 6 PLUS lineup and its unique features. Six-passenger capacity with premium features.",
+        price: 28999,
+        range: "25-35 miles",
+        features: ["6-Passenger", "Premium Features", "Extended Capacity", "Comfort Focused"],
+        imageUrl: "https://images.unsplash.com/photo-1593941707874-ef25b8b4a92b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        category: "passenger",
+        series: "CARRIER",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "6.3kW AC Motor",
+            controller: "400A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "143 inches",
+            width: "55 inches",
+            height: "74 inches"
+          },
+          features: {
+            brakes: "4-wheel hydraulic brakes",
+            seating: "6-passenger premium seating",
+            lights: "LED lighting package",
+            warranty: "8-year warranty"
+          },
+          capacity: {
+            passengers: "6"
+          }
+        }
+      },
+      {
+        id: "8",
+        name: "EVOLUTION® CARRIER 8 PLUS", 
+        model: "CARRIER 8 PLUS",
+        slug: "evolution-carrier-8-plus",
+        description: "Discover the EVOLUTION® CARRIER 8 PLUS lineup and its unique features. Maximum passenger capacity with comfort.",
+        price: 31999,
+        range: "25-30 miles",
+        features: ["8-Passenger", "Maximum Capacity", "Group Transport", "Premium Comfort"],
+        imageUrl: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        category: "passenger",
+        series: "CARRIER",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "6.3kW AC Motor",
+            controller: "400A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "163 inches",
+            width: "55 inches",
+            height: "74 inches"
+          },
+          features: {
+            brakes: "4-wheel hydraulic brakes",
+            seating: "8-passenger premium seating", 
+            lights: "LED lighting package",
+            warranty: "8-year warranty"
+          },
+          capacity: {
+            passengers: "8"
+          }
+        }
+      }
     ];
 
     vehicleData.forEach(vehicle => this.vehicles.set(vehicle.id, vehicle));
@@ -139,44 +410,224 @@ export class MemStorage implements IStorage {
 
     stateData.forEach(state => this.states.set(state.id, state));
 
-    // Initialize sample dealerships
+    // Initialize dealerships with real data from Evolution network
     const dealershipData: Dealership[] = [
       {
         id: "1",
-        name: "EVolution California Central",
-        address: "123 Electric Ave",
-        city: "Los Angeles",
-        state: "California",
-        zipCode: "90210",
-        phone: "(555) 123-4567",
-        email: "losangeles@evolutionnev.com",
-        latitude: "34.0522",
-        longitude: "-118.2437",
+        name: "TIGON National",
+        address: "1712 PA-940",
+        city: "Pocono Pines",
+        state: "Pennsylvania",
+        zipCode: "18350",
+        phone: "1-844-844-6638",
+        email: "info@evolutionnev.com",
+        latitude: "41.1156",
+        longitude: "-75.4274",
       },
       {
         id: "2",
-        name: "EVolution Texas Motors",
-        address: "456 Green Street",
-        city: "Houston",
-        state: "Texas",
-        zipCode: "77001",
-        phone: "(555) 234-5678",
-        email: "houston@evolutionnev.com",
-        latitude: "29.7604",
-        longitude: "-95.3698",
+        name: "Dover, DE",
+        address: "Evolution Dealer Network",
+        city: "Dover",
+        state: "Delaware",
+        zipCode: "19901",
+        phone: "1-844-844-6638",
+        email: "dover@evolutionnev.com",
+        latitude: "39.1573",
+        longitude: "-75.5277",
       },
       {
         id: "3",
-        name: "EVolution Florida Electric",
-        address: "789 Solar Blvd",
-        city: "Miami",
-        state: "Florida",
-        zipCode: "33101",
-        phone: "(555) 345-6789",
-        email: "miami@evolutionnev.com",
-        latitude: "25.7617",
-        longitude: "-80.1918",
+        name: "Pocono, PA",
+        address: "1712 PA-940",
+        city: "Pocono Pines",
+        state: "Pennsylvania",
+        zipCode: "18350",
+        phone: "1-844-844-6638",
+        email: "pocono@evolutionnev.com",
+        latitude: "41.1156",
+        longitude: "-75.4274",
       },
+      {
+        id: "4",
+        name: "Ocean View, NJ",
+        address: "Evolution Dealer Network",
+        city: "Ocean View",
+        state: "New Jersey",
+        zipCode: "08230",
+        phone: "1-844-844-6638",
+        email: "oceanview@evolutionnev.com",
+        latitude: "39.2001",
+        longitude: "-74.6718",
+      },
+      {
+        id: "5",
+        name: "Hatfield, PA",
+        address: "Evolution Dealer Network",
+        city: "Hatfield",
+        state: "Pennsylvania",
+        zipCode: "19440",
+        phone: "1-844-844-6638",
+        email: "hatfield@evolutionnev.com",
+        latitude: "40.2737",
+        longitude: "-75.2968",
+      },
+      {
+        id: "6",
+        name: "Scranton-Wilkes-Barre, PA",
+        address: "Evolution Dealer Network",
+        city: "Scranton",
+        state: "Pennsylvania",
+        zipCode: "18503",
+        phone: "1-844-844-6638",
+        email: "scranton@evolutionnev.com",
+        latitude: "41.4090",
+        longitude: "-75.6624",
+      },
+      {
+        id: "7",
+        name: "Raleigh, NC",
+        address: "Evolution Dealer Network",
+        city: "Raleigh",
+        state: "North Carolina",
+        zipCode: "27601",
+        phone: "1-844-844-6638",
+        email: "raleigh@evolutionnev.com",
+        latitude: "35.7796",
+        longitude: "-78.6382",
+      },
+      {
+        id: "8",
+        name: "Orangeburg, SC",
+        address: "Evolution Dealer Network",
+        city: "Orangeburg",
+        state: "South Carolina",
+        zipCode: "29115",
+        phone: "1-844-844-6638",
+        email: "orangeburg@evolutionnev.com",
+        latitude: "33.4918",
+        longitude: "-80.8556",
+      },
+      {
+        id: "9",
+        name: "Swanton, OH",
+        address: "Evolution Dealer Network",
+        city: "Swanton",
+        state: "Ohio",
+        zipCode: "43558",
+        phone: "1-844-844-6638",
+        email: "swanton@evolutionnev.com",
+        latitude: "41.5889",
+        longitude: "-83.8944",
+      },
+      {
+        id: "10",
+        name: "South Bend, IN",
+        address: "Evolution Dealer Network",
+        city: "South Bend",
+        state: "Indiana",
+        zipCode: "46601",
+        phone: "1-844-844-6638",
+        email: "southbend@evolutionnev.com",
+        latitude: "41.6764",
+        longitude: "-86.2520",
+      },
+      {
+        id: "11",
+        name: "Gloucester Point, VA",
+        address: "Evolution Dealer Network",
+        city: "Gloucester Point",
+        state: "Virginia",
+        zipCode: "23062",
+        phone: "1-844-844-6638",
+        email: "gloucester@evolutionnev.com",
+        latitude: "37.2568",
+        longitude: "-76.5299",
+      },
+      {
+        id: "12",
+        name: "Lecanto, FL",
+        address: "Evolution Dealer Network",
+        city: "Lecanto",
+        state: "Florida",
+        zipCode: "34461",
+        phone: "1-844-844-6638",
+        email: "lecanto@evolutionnev.com",
+        latitude: "28.8589",
+        longitude: "-82.4923",
+      },
+      {
+        id: "13",
+        name: "Pleasantville, NJ",
+        address: "Evolution Dealer Network",
+        city: "Pleasantville",
+        state: "New Jersey",
+        zipCode: "08232",
+        phone: "1-844-844-6638",
+        email: "pleasantville@evolutionnev.com",
+        latitude: "39.3901",
+        longitude: "-74.5243",
+      },
+      {
+        id: "14",
+        name: "Ocean County Golf Carts, NJ",
+        address: "Evolution Dealer Network",
+        city: "Toms River",
+        state: "New Jersey",
+        zipCode: "08753",
+        phone: "1-844-844-6638",
+        email: "oceancounty@evolutionnev.com",
+        latitude: "39.9537",
+        longitude: "-74.1979",
+      },
+      {
+        id: "15",
+        name: "Atlantic County Golf Carts, NJ",
+        address: "Evolution Dealer Network",
+        city: "Atlantic City",
+        state: "New Jersey",
+        zipCode: "08401",
+        phone: "1-844-844-6638",
+        email: "atlantic@evolutionnev.com",
+        latitude: "39.3643",
+        longitude: "-74.4229",
+      },
+      {
+        id: "16",
+        name: "Montgomery County Golf Carts, PA",
+        address: "Evolution Dealer Network",
+        city: "Norristown",
+        state: "Pennsylvania",
+        zipCode: "19401",
+        phone: "1-844-844-6638",
+        email: "montgomery@evolutionnev.com",
+        latitude: "40.1217",
+        longitude: "-75.3399",
+      },
+      {
+        id: "17",
+        name: "Lackawanna County Golf Carts, PA",
+        address: "Evolution Dealer Network",
+        city: "Scranton",
+        state: "Pennsylvania",
+        zipCode: "18503",
+        phone: "1-844-844-6638",
+        email: "lackawanna@evolutionnev.com",
+        latitude: "41.4090",
+        longitude: "-75.6624",
+      },
+      {
+        id: "18",
+        name: "TriState Golf Cars",
+        address: "Evolution Dealer Network",
+        city: "Philadelphia",
+        state: "Pennsylvania",
+        zipCode: "19101",
+        phone: "1-844-844-6638",
+        email: "tristate@evolutionnev.com",
+        latitude: "39.9526",
+        longitude: "-75.1652",
+      }
     ];
 
     dealershipData.forEach(dealership => this.dealerships.set(dealership.id, dealership));
@@ -201,7 +652,17 @@ export class MemStorage implements IStorage {
 
   async createVehicle(insertVehicle: InsertVehicle): Promise<Vehicle> {
     const id = randomUUID();
-    const vehicle: Vehicle = { ...insertVehicle, id };
+    const vehicle: Vehicle = { 
+      ...insertVehicle, 
+      id,
+      features: Array.isArray(insertVehicle.features) ? insertVehicle.features : [],
+      specifications: insertVehicle.specifications || {
+        power: { battery: "", motor: "", controller: "", topSpeed: "" },
+        dimensions: { length: "", width: "", height: "" },
+        features: { brakes: "", seating: "", lights: "", warranty: "" },
+        capacity: { passengers: "" }
+      }
+    };
     this.vehicles.set(id, vehicle);
     return vehicle;
   }
@@ -223,7 +684,12 @@ export class MemStorage implements IStorage {
 
   async createDealership(insertDealership: InsertDealership): Promise<Dealership> {
     const id = randomUUID();
-    const dealership: Dealership = { ...insertDealership, id };
+    const dealership: Dealership = { 
+      ...insertDealership, 
+      id,
+      latitude: insertDealership.latitude || null,
+      longitude: insertDealership.longitude || null
+    };
     this.dealerships.set(id, dealership);
     return dealership;
   }
@@ -243,7 +709,11 @@ export class MemStorage implements IStorage {
 
   async createState(insertState: InsertState): Promise<State> {
     const id = randomUUID();
-    const state: State = { ...insertState, id };
+    const state: State = { 
+      ...insertState, 
+      id,
+      dealerCount: insertState.dealerCount || 0
+    };
     this.states.set(id, state);
     return state;
   }

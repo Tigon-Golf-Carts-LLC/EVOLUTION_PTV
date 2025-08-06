@@ -116,9 +116,9 @@ export default function Inventory() {
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="all">All Categories</SelectItem>
-                    <SelectItem value="compact">Compact</SelectItem>
-                    <SelectItem value="family">Family</SelectItem>
-                    <SelectItem value="sport">Sport</SelectItem>
+                    <SelectItem value="classic">Classic Series</SelectItem>
+                    <SelectItem value="utility">Maverick Series</SelectItem>
+                    <SelectItem value="passenger">Carrier Series</SelectItem>
                   </SelectContent>
                 </Select>
 

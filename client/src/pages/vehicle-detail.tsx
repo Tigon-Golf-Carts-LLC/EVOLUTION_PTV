@@ -132,19 +132,21 @@ export default function VehicleDetail() {
                 </div>
 
                 <div className="flex flex-wrap gap-2">
-                  {vehicle.features.map((feature, index) => (
+                  {vehicle.features?.map((feature, index) => (
                     <Badge 
                       key={index} 
                       variant="secondary"
                       className={`${
                         feature.toLowerCase().includes('eco') ? 'bg-ev-green text-white' :
                         feature.toLowerCase().includes('performance') ? 'bg-ev-orange text-white' :
-                        'bg-ev-blue text-white'
+                        feature.toLowerCase().includes('lithium') ? 'bg-ev-blue text-white' :
+                        feature.toLowerCase().includes('hydraulic') ? 'bg-ev-orange text-white' :
+                        'bg-gray-600 text-white'
                       }`}
                     >
                       {feature}
                     </Badge>
-                  ))}
+                  )) || []}
                 </div>
 
                 <div className="bg-white rounded-lg p-6 shadow-sm border">
@@ -167,7 +169,7 @@ export default function VehicleDetail() {
                       <div className="text-3xl font-bold text-ev-green">
                         {vehicle.range}
                       </div>
-                      <div className="text-sm text-gray-500">miles per charge</div>
+                      <div className="text-sm text-gray-500">per charge</div>
                     </div>
                   </div>
                 </div>
@@ -204,21 +206,23 @@ export default function VehicleDetail() {
               <CardContent className="space-y-4">
                 <div className="flex justify-between">
                   <span className="text-gray-600">Range per Charge</span>
-                  <span className="font-semibold">{vehicle.range} miles</span>
+                  <span className="font-semibold">{vehicle.range}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-gray-600">Top Speed</span>
-                  <span className="font-semibold">25 mph</span>
+                  <span className="font-semibold">{vehicle.specifications?.power?.topSpeed || "25 mph"}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-gray-600">Charging Time</span>
-                  <span className="font-semibold">6-8 hours</span>
+                  <span className="text-gray-600">Motor Power</span>
+                  <span className="font-semibold">{vehicle.specifications?.power?.motor || "6.3kW AC Motor"}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-gray-600">Seating Capacity</span>
-                  <span className="font-semibold">
-                    {vehicle.category === 'family' ? '6' : vehicle.category === 'sport' ? '2' : '4'} persons
-                  </span>
+                  <span className="text-gray-600">Battery</span>
+                  <span className="font-semibold">{vehicle.specifications?.power?.battery || "48V Lithium"}</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Passengers</span>
+                  <span className="font-semibold">{vehicle.specifications?.capacity?.passengers || "2-4"} persons</span>
                 </div>
               </CardContent>
             </Card>
@@ -232,16 +236,16 @@ export default function VehicleDetail() {
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex justify-between">
-                  <span className="text-gray-600">LSV Certified</span>
-                  <span className="font-semibold text-ev-green">✓ Yes</span>
+                  <span className="text-gray-600">Brakes</span>
+                  <span className="font-semibold">{vehicle.specifications?.features?.brakes || "Hydraulic brakes"}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-gray-600">DOT Approved</span>
-                  <span className="font-semibold text-ev-green">✓ Yes</span>
+                  <span className="text-gray-600">Lighting</span>
+                  <span className="font-semibold">{vehicle.specifications?.features?.lights || "LED headlights"}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-gray-600">Safety Features</span>
-                  <span className="font-semibold">Standard</span>
+                  <span className="text-gray-600">Seating</span>
+                  <span className="font-semibold">{vehicle.specifications?.features?.seating || "Premium seating"}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-gray-600">Street Legal</span>
@@ -259,20 +263,22 @@ export default function VehicleDetail() {
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex justify-between">
-                  <span className="text-gray-600">Vehicle Warranty</span>
-                  <span className="font-semibold">3 years</span>
+                  <span className="text-gray-600">Warranty</span>
+                  <span className="font-semibold">{vehicle.specifications?.features?.warranty || "Limited warranty"}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-gray-600">Battery Warranty</span>
-                  <span className="font-semibold">5 years</span>
+                  <span className="text-gray-600">Dimensions</span>
+                  <span className="font-semibold">{vehicle.specifications?.dimensions?.length || "N/A"} L</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-gray-600">Service Network</span>
-                  <span className="font-semibold">Nationwide</span>
+                  <span className="text-gray-600">Controller</span>
+                  <span className="font-semibold">{vehicle.specifications?.power?.controller || "Evolution AC Controller"}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-gray-600">Roadside Assistance</span>
-                  <span className="font-semibold text-ev-green">✓ Included</span>
+                  <span className="text-gray-600">Assembly</span>
+                  <span className="font-semibold text-ev-green">
+                    {vehicle.specifications?.features?.assembly || "USA"}
+                  </span>
                 </div>
               </CardContent>
             </Card>

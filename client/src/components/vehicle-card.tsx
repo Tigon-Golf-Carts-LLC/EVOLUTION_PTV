@@ -30,25 +30,27 @@ export function VehicleCard({ vehicle }: VehicleCardProps) {
             <p className="text-sm text-gray-500">Starting MSRP</p>
           </div>
           <div className="text-right">
-            <p className="text-sm text-ev-green font-semibold">{vehicle.range} mile range</p>
-            <p className="text-xs text-gray-500">Per charge</p>
+            <p className="text-sm text-ev-green font-semibold">{vehicle.range}</p>
+            <p className="text-xs text-gray-500">Range per charge</p>
           </div>
         </div>
         
         <div className="flex gap-2 mb-4 flex-wrap">
-          {vehicle.features.map((feature, index) => (
+          {vehicle.features?.map((feature, index) => (
             <Badge 
               key={index} 
               variant="secondary"
               className={`text-xs ${
                 feature.toLowerCase().includes('eco') ? 'bg-ev-green text-white' :
                 feature.toLowerCase().includes('performance') ? 'bg-ev-orange text-white' :
-                'bg-ev-blue text-white'
+                feature.toLowerCase().includes('lithium') ? 'bg-ev-blue text-white' :
+                feature.toLowerCase().includes('hydraulic') ? 'bg-ev-orange text-white' :
+                'bg-gray-600 text-white'
               }`}
             >
               {feature}
             </Badge>
-          ))}
+          )) || []}
         </div>
         
         <Link href={`/inventory/${vehicle.slug}`}>
