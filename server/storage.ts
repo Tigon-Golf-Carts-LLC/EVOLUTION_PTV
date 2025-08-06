@@ -47,7 +47,7 @@ export class MemStorage implements IStorage {
         price: 18999,
         range: "25-30 miles",
         features: ["48V Lithium Battery", "9-inch Touchscreen", "Street Legal", "4-Wheel Hydraulic Brakes"],
-        imageUrl: "https://images.unsplash.com/photo-1617788138017-80ad40651399?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        imageUrl: "/src/assets/vehicles/EVOLUTION CLASSIC 2 PLUS.jpg",
         category: "classic",
         series: "CLASSIC",
         isAvailable: true,
@@ -91,7 +91,7 @@ export class MemStorage implements IStorage {
         price: 21999,
         range: "30-35 miles",
         features: ["Enhanced Performance", "Professional Grade", "Premium Features", "Advanced Safety"],
-        imageUrl: "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        imageUrl: "/src/assets/vehicles/EVOLUTION CLASSIC 2 PRO.jpg",
         category: "classic",
         series: "CLASSIC",
         isAvailable: true,
@@ -128,7 +128,7 @@ export class MemStorage implements IStorage {
         price: 22999,
         range: "25-30 miles",
         features: ["4-Passenger Seating", "Premium Comfort", "Advanced Features", "Family Friendly"],
-        imageUrl: "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        imageUrl: "/src/assets/vehicles/EVOLUTION CLASSIC 4 PLUS.jpg",
         category: "classic",
         series: "CLASSIC",
         isAvailable: true,
@@ -165,7 +165,7 @@ export class MemStorage implements IStorage {
         price: 25999,
         range: "30-35 miles", 
         features: ["Professional Grade", "4-Passenger", "Enhanced Performance", "Premium Features"],
-        imageUrl: "https://images.unsplash.com/photo-1614039172651-9b5dd8236fdd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        imageUrl: "/src/assets/vehicles/EVOLUTION CLASSIC 4 PRO.jpg",
         category: "classic",
         series: "CLASSIC",
         isAvailable: true,
@@ -203,7 +203,7 @@ export class MemStorage implements IStorage {
         price: 24999,
         range: "30-45 miles",
         features: ["Flexible Seating", "All-Terrain", "Rugged Design", "Versatile Use"],
-        imageUrl: "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 2+2.jpg",
         category: "utility",
         series: "MAVERICK",
         isAvailable: true,
@@ -243,7 +243,7 @@ export class MemStorage implements IStorage {
         price: 26999,
         range: "30-45 miles",
         features: ["4-Passenger", "All-Terrain Tires", "Rugged Performance", "Premium Design"],
-        imageUrl: "https://images.unsplash.com/photo-1572635196184-84e35138cf62?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 4.jpg",
         category: "utility",
         series: "MAVERICK", 
         isAvailable: true,
@@ -285,7 +285,7 @@ export class MemStorage implements IStorage {
         price: 28999,
         range: "25-35 miles",
         features: ["6-Passenger", "Premium Features", "Extended Capacity", "Comfort Focused"],
-        imageUrl: "https://images.unsplash.com/photo-1593941707874-ef25b8b4a92b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        imageUrl: "/src/assets/vehicles/EVOLUTION CARRIER 6 PLUS.jpg",
         category: "passenger",
         series: "CARRIER",
         isAvailable: true,
@@ -322,7 +322,7 @@ export class MemStorage implements IStorage {
         price: 31999,
         range: "25-30 miles",
         features: ["8-Passenger", "Maximum Capacity", "Group Transport", "Premium Comfort"],
-        imageUrl: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+        imageUrl: "/src/assets/vehicles/EVOLUTION CARRIER 8 PLUS.jpg",
         category: "passenger",
         series: "CARRIER",
         isAvailable: true,
@@ -347,6 +347,200 @@ export class MemStorage implements IStorage {
           },
           capacity: {
             passengers: "8"
+          }
+        }
+      },
+      // Additional MAVERICK Models
+      {
+        id: "9",
+        name: "EVOLUTION® D5 MAVERICK 2+2 PLUS",
+        model: "D5 MAVERICK 2+2 PLUS",
+        slug: "evolution-d5-maverick-22-plus",
+        description: "Discover the EVOLUTION® D5 MAVERICK 2+2 PLUS lineup and its unique features. Enhanced flexible seating with premium upgrades.",
+        price: 27999,
+        range: "30-45 miles",
+        features: ["Premium Features", "Enhanced Seating", "All-Terrain Plus", "Advanced Safety"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 2+2 PLUS.jpg",
+        category: "utility",
+        series: "MAVERICK",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "118 inches",
+            width: "55 inches",
+            height: "83 inches"
+          },
+          features: {
+            brakes: "Premium hydraulic disc brakes",
+            seating: "2+2 premium flexible seating",
+            lights: "LED lighting package",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "4",
+            payload: "1,200 lbs",
+            cargoSpace: "Enhanced cargo compartment"
+          }
+        }
+      },
+      {
+        id: "10",
+        name: "EVOLUTION® D5 MAVERICK 4 PLUS",
+        model: "D5 MAVERICK 4 PLUS",
+        slug: "evolution-d5-maverick-4-plus",
+        description: "Discover the EVOLUTION® D5 MAVERICK 4 PLUS lineup and its unique features. Premium four-passenger all-terrain vehicle.",
+        price: 29999,
+        range: "30-45 miles",
+        features: ["4-Passenger", "Premium Package", "All-Terrain Plus", "Enhanced Performance"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 4 PLUS.jpg",
+        category: "utility",
+        series: "MAVERICK",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "118 inches",
+            width: "55 inches",
+            height: "83 inches"
+          },
+          features: {
+            brakes: "Premium hydraulic disc brakes",
+            seating: "4-passenger premium seating",
+            lights: "LED lighting package",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "4",
+            payload: "1,200 lbs"
+          }
+        }
+      },
+      {
+        id: "11",
+        name: "EVOLUTION® D5 MAVERICK 6",
+        model: "D5 MAVERICK 6",
+        slug: "evolution-d5-maverick-6",
+        description: "Discover the EVOLUTION® D5 MAVERICK 6 lineup and its unique features. Six-passenger utility vehicle for larger groups.",
+        price: 32999,
+        range: "25-35 miles",
+        features: ["6-Passenger", "Extended Capacity", "All-Terrain", "Group Transport"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 6.jpg",
+        category: "utility",
+        series: "MAVERICK",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "6.3kW AC Motor",
+            controller: "400A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "143 inches",
+            width: "55 inches",
+            height: "83 inches"
+          },
+          features: {
+            brakes: "Hydraulic disc brakes",
+            seating: "6-passenger utility seating",
+            lights: "LED lighting",
+            warranty: "2-year limited warranty"
+          },
+          capacity: {
+            passengers: "6",
+            payload: "1,500 lbs"
+          }
+        }
+      },
+      // D-MAX Series
+      {
+        id: "12",
+        name: "EVOLUTION® D-MAX GT4",
+        model: "D-MAX GT4",
+        slug: "evolution-d-max-gt4",
+        description: "Discover the EVOLUTION® D-MAX GT4 lineup and its unique features. Performance-oriented four-passenger utility vehicle.",
+        price: 35999,
+        range: "30-40 miles",
+        features: ["Performance Design", "4-Passenger", "GT Package", "Enhanced Power"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D-MAX GT4.jpg",
+        category: "utility",
+        series: "D-MAX",
+        isAvailable: true,
+        isFeatured: true,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "9kW AC Motor",
+            controller: "600A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "120 inches",
+            width: "58 inches",
+            height: "80 inches"
+          },
+          features: {
+            brakes: "Performance hydraulic disc brakes",
+            seating: "4-passenger GT seating",
+            lights: "Premium LED lighting",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "4",
+            payload: "1,300 lbs"
+          }
+        }
+      },
+      {
+        id: "13",
+        name: "EVOLUTION® FORESTER 4 PLUS",
+        model: "FORESTER 4 PLUS",
+        slug: "evolution-forester-4-plus",
+        description: "Discover the EVOLUTION® FORESTER 4 PLUS lineup and its unique features. Premium four-passenger forestry and outdoor vehicle.",
+        price: 33999,
+        range: "35-50 miles",
+        features: ["Outdoor Design", "4-Passenger", "All-Terrain", "Forestry Package"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION FORESTER 4 PLUS.jpg",
+        category: "utility",
+        series: "FORESTER",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "125 inches",
+            width: "60 inches",
+            height: "85 inches"
+          },
+          features: {
+            brakes: "Heavy-duty hydraulic disc brakes",
+            seating: "4-passenger outdoor seating",
+            lights: "LED off-road lighting",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "4",
+            payload: "1,400 lbs",
+            groundClearance: "8 inches"
           }
         }
       }

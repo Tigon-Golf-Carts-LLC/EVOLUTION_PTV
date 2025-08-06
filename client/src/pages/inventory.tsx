@@ -117,7 +117,7 @@ export default function Inventory() {
                   <SelectContent>
                     <SelectItem value="all">All Categories</SelectItem>
                     <SelectItem value="classic">Classic Series</SelectItem>
-                    <SelectItem value="utility">Maverick Series</SelectItem>
+                    <SelectItem value="utility">Utility Series</SelectItem>
                     <SelectItem value="passenger">Carrier Series</SelectItem>
                   </SelectContent>
                 </Select>
