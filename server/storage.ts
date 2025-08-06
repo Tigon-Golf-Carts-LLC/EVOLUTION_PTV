@@ -1237,6 +1237,86 @@ export class MemStorage implements IStorage {
             groundClearance: "10 inches"
           }
         }
+      },
+      // Duplicate XT4 for 4-seater category (also appears in 4x4-awd)
+      {
+        id: "32",
+        name: "EVOLUTION® D6 MAX XT4",
+        model: "D6 MAX XT4",
+        slug: "evolution-d6-max-xt4-4seater",
+        description: "Discover the EVOLUTION® D6 MAX XT4 lineup and its unique features. Extreme terrain four-passenger vehicle.",
+        price: 15595,
+        range: "25-35 miles",
+        features: ["Extreme Terrain", "4-Passenger", "Max Series", "Off-Road Performance"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D-MAX XT4.jpg",
+        category: "4-seater",
+        series: "D6-MAX",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "10kW AC Motor",
+            controller: "700A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "120 inches",
+            width: "62 inches",
+            height: "85 inches"
+          },
+          features: {
+            brakes: "Heavy-duty hydraulic disc brakes",
+            seating: "4-passenger extreme terrain seating",
+            lights: "LED off-road lighting package",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "4",
+            payload: "1,300 lbs",
+            groundClearance: "10 inches"
+          }
+        }
+      },
+      // Duplicate XT6 for 6-seater category (also appears in 4x4-awd)
+      {
+        id: "33",
+        name: "EVOLUTION® D6 MAX XT6",
+        model: "D6 MAX XT6",
+        slug: "evolution-d6-max-xt6-6seater",
+        description: "Discover the EVOLUTION® D6 MAX XT6 lineup and its unique features. Extreme terrain six-passenger vehicle.",
+        price: 17595,
+        range: "25-35 miles",
+        features: ["Extreme Terrain", "6-Passenger", "Max Series", "Maximum Off-Road"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D-MAX XT6.jpg",
+        category: "6-seater",
+        series: "D6-MAX",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "10kW AC Motor",
+            controller: "700A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "145 inches",
+            width: "62 inches",
+            height: "85 inches"
+          },
+          features: {
+            brakes: "Heavy-duty hydraulic disc brakes",
+            seating: "6-passenger extreme terrain seating",
+            lights: "LED off-road lighting package",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "6",
+            payload: "1,500 lbs",
+            groundClearance: "10 inches"
+          }
+        }
       }
     ];
 

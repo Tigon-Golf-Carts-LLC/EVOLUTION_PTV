@@ -29,21 +29,8 @@ export default function Inventory() {
     const matchesSearch = vehicle.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
                          vehicle.description.toLowerCase().includes(searchTerm.toLowerCase());
     
-    // Special handling for XT4 and XT6 models - they appear in both passenger and 4X4 AWD categories
     const selectedCategory = urlCategory || categoryFilter;
-    let matchesCategory = selectedCategory === "all";
-    
-    if (!matchesCategory) {
-      if (selectedCategory === "4x4-awd") {
-        matchesCategory = vehicle.category === "4x4-awd";
-      } else if (selectedCategory === "4-seater" && vehicle.model.includes("XT4")) {
-        matchesCategory = true; // XT4 appears in both 4-seater and 4x4-awd
-      } else if (selectedCategory === "6-seater" && vehicle.model.includes("XT6")) {
-        matchesCategory = true; // XT6 appears in both 6-seater and 4x4-awd
-      } else {
-        matchesCategory = vehicle.category === selectedCategory;
-      }
-    }
+    const matchesCategory = selectedCategory === "all" || vehicle.category === selectedCategory;
     
     const matchesPrice = priceFilter === "all" || 
                         (priceFilter === "under-10k" && vehicle.price < 10000) ||

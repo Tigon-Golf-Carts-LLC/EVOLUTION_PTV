@@ -5,19 +5,18 @@
 EVolution is a full-stack web application for a neighborhood electric vehicle (NEV) dealership network. The platform showcases electric vehicles, manages dealership locations across all US states, and provides comprehensive information about eco-friendly transportation solutions. Built with a modern React frontend and Express.js backend, the application serves as both a vehicle catalog and dealership locator system.
 
 ## Recent Major Updates (August 2025)
-- **Complete Vehicle Inventory Expansion**: Expanded from 8 to 31 complete vehicle models (100% of Evolution lineup)
+- **Complete Vehicle Inventory Expansion**: Expanded from 8 to 33 complete vehicle models (100% of Evolution lineup)
+- **Passenger-Based Category System**: Replaced series-based categories with passenger capacity categories:
+  - 2 Seater: CLASSIC 2-seaters, D3 models, TURFMAN models
+  - 4 Seater: CLASSIC 4-seaters, MAVERICK models, RANGER models, FORESTER 4 Plus, D6 MAX GT4, XT4
+  - 6 Seater: MAVERICK 6/4+2 models, CARRIER 6 Plus, RANGER 6 models, FORESTER 6 Plus, D6 MAX GT6, XT6
+  - 8 Seater: CARRIER 8 Plus
+  - 4X4 AWD: XT4 and XT6 models (exclusive off-road category)
+- **Dual-Category XT Models**: XT4 appears in both 4-seater and 4X4 AWD categories; XT6 appears in both 6-seater and 4X4 AWD categories
+- **Updated Navigation Menu**: Replaced "Compact/Family/Sport Models" submenu with passenger-based categories
 - **Authentic Pricing Integration**: All vehicles now display correct pricing from official price list ($6,695 - $17,995)
 - **Authentic Image Implementation**: All vehicle images use authentic uploaded product photography with exact file name matching
-- **Complete Series Coverage**: All Evolution series with every model variant:
-  - CLASSIC Series: 2 Plus, 2 Pro, 4 Plus, 4 Pro
-  - MAVERICK Series: 2+2, 2+2 Plus, 4, 4 Plus, 4+2 Plus, 6, 6 Plus
-  - CARRIER Series: 6 Plus, 8 Plus
-  - D3 Series: Standard, Lifted
-  - RANGER Series: 2+2, 2+2 Plus, 4, 4 Plus, 4+2 Plus, 6, 6 Plus
-  - FORESTER Series: 4 Plus, 6 Plus
-  - TURFMAN Series: 200, 800, 1000
-  - D6 MAX Series: GT4, GT6, XT4, XT6
-- **Enhanced Product Specifications**: Detailed specifications for all 31 vehicle models with authentic technical details and imagery
+- **Enhanced Product Specifications**: Detailed specifications for all 33 vehicle models with authentic technical details and imagery
 
 ## User Preferences
 
