@@ -546,7 +546,7 @@ export class MemStorage implements IStorage {
       },
 
       {
-        id: "14",
+        id: "16",
         name: "EVOLUTION® D5 MAVERICK 4+2 PLUS",
         model: "D5 MAVERICK 4+2 PLUS",
         slug: "evolution-d5-maverick-42-plus",
@@ -584,7 +584,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "15",
+        id: "17",
         name: "EVOLUTION® D5 MAVERICK 6 PLUS",
         model: "D5 MAVERICK 6 PLUS", 
         slug: "evolution-d5-maverick-6-plus",
@@ -623,7 +623,7 @@ export class MemStorage implements IStorage {
       },
       // RANGER Series
       {
-        id: "16",
+        id: "18",
         name: "EVOLUTION® D5 RANGER 2+2",
         model: "D5 RANGER 2+2",
         slug: "evolution-d5-ranger-22",
@@ -661,7 +661,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "17",
+        id: "19",
         name: "EVOLUTION® D5 RANGER 2+2 PLUS",
         model: "D5 RANGER 2+2 PLUS",
         slug: "evolution-d5-ranger-22-plus",
@@ -699,7 +699,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "18",
+        id: "20",
         name: "EVOLUTION® D5 RANGER 4",
         model: "D5 RANGER 4",
         slug: "evolution-d5-ranger-4",
@@ -737,7 +737,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "19",
+        id: "21",
         name: "EVOLUTION® FORESTER 6 PLUS",
         model: "FORESTER 6 PLUS",
         slug: "evolution-forester-6-plus",
@@ -777,7 +777,7 @@ export class MemStorage implements IStorage {
       },
       // TURFMAN Series
       {
-        id: "20",
+        id: "22",
         name: "EVOLUTION® TURFMAN 200",
         model: "TURFMAN 200",
         slug: "evolution-turfman-200",
@@ -815,7 +815,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "21",
+        id: "23",
         name: "EVOLUTION® TURFMAN 800",
         model: "TURFMAN 800",
         slug: "evolution-turfman-800",
@@ -853,7 +853,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "22",
+        id: "24",
         name: "EVOLUTION® TURFMAN 1000",
         model: "TURFMAN 1000",
         slug: "evolution-turfman-1000",
@@ -890,9 +890,87 @@ export class MemStorage implements IStorage {
           }
         }
       },
+      // D3 Series
+      {
+        id: "14",
+        name: "EVOLUTION® D3 STANDARD",
+        model: "D3 STANDARD",
+        slug: "evolution-d3-standard",
+        description: "Discover the EVOLUTION® D3 STANDARD lineup and its unique features. Standard utility vehicle with reliable performance.",
+        price: 14995,
+        range: "25-35 miles",
+        features: ["Standard Package", "Reliable Performance", "Utility Design", "All-Purpose"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D3 STANDARD.png",
+        category: "utility",
+        series: "D3",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "115 inches",
+            width: "55 inches",
+            height: "78 inches"
+          },
+          features: {
+            brakes: "Hydraulic disc brakes",
+            seating: "Standard utility seating",
+            lights: "LED lighting",
+            warranty: "2-year limited warranty"
+          },
+          capacity: {
+            passengers: "2",
+            payload: "1,000 lbs"
+          }
+        }
+      },
+      {
+        id: "15",
+        name: "EVOLUTION® D3 LIFTED",
+        model: "D3 LIFTED",
+        slug: "evolution-d3-lifted",
+        description: "Discover the EVOLUTION® D3 LIFTED lineup and its unique features. Lifted utility vehicle for enhanced ground clearance.",
+        price: 17995,
+        range: "25-35 miles",
+        features: ["Lifted Design", "Enhanced Clearance", "Off-Road Capability", "Rugged Performance"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D3 LIFTED.png",
+        category: "utility",
+        series: "D3",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "115 inches",
+            width: "55 inches",
+            height: "83 inches"
+          },
+          features: {
+            brakes: "Heavy-duty hydraulic disc brakes",
+            seating: "Lifted utility seating",
+            lights: "LED off-road lighting",
+            warranty: "2-year limited warranty"
+          },
+          capacity: {
+            passengers: "2",
+            payload: "1,000 lbs",
+            groundClearance: "10 inches"
+          }
+        }
+      },
       // Missing RANGER Models
       {
-        id: "23",
+        id: "25",
         name: "EVOLUTION® D5 RANGER 4 PLUS",
         model: "D5 RANGER 4 PLUS",
         slug: "evolution-d5-ranger-4-plus",
@@ -930,7 +1008,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "24",
+        id: "26",
         name: "EVOLUTION® D5 RANGER 4+2 PLUS",
         model: "D5 RANGER 4+2 PLUS",
         slug: "evolution-d5-ranger-42-plus",
@@ -968,7 +1046,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "25",
+        id: "27",
         name: "EVOLUTION® D5 RANGER 6",
         model: "D5 RANGER 6",
         slug: "evolution-d5-ranger-6",
@@ -1006,7 +1084,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "26",
+        id: "28",
         name: "EVOLUTION® D5 RANGER 6 PLUS",
         model: "D5 RANGER 6 PLUS",
         slug: "evolution-d5-ranger-6-plus",
@@ -1045,7 +1123,7 @@ export class MemStorage implements IStorage {
       },
       // D6 MAX Series
       {
-        id: "27",
+        id: "29",
         name: "EVOLUTION® D6 MAX GT6",
         model: "D6 MAX GT6",
         slug: "evolution-d6-max-gt6",
@@ -1083,7 +1161,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "28",
+        id: "30",
         name: "EVOLUTION® D6 MAX XT4",
         model: "D6 MAX XT4",
         slug: "evolution-d6-max-xt4",
@@ -1122,7 +1200,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "29",
+        id: "31",
         name: "EVOLUTION® D6 MAX XT6",
         model: "D6 MAX XT6",
         slug: "evolution-d6-max-xt6",

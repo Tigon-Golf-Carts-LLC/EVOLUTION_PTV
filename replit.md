@@ -5,7 +5,7 @@
 EVolution is a full-stack web application for a neighborhood electric vehicle (NEV) dealership network. The platform showcases electric vehicles, manages dealership locations across all US states, and provides comprehensive information about eco-friendly transportation solutions. Built with a modern React frontend and Express.js backend, the application serves as both a vehicle catalog and dealership locator system.
 
 ## Recent Major Updates (August 2025)
-- **Complete Vehicle Inventory Expansion**: Expanded from 8 to 29 complete vehicle models (complete authentic image lineup)
+- **Complete Vehicle Inventory Expansion**: Expanded from 8 to 31 complete vehicle models (100% of Evolution lineup)
 - **Authentic Pricing Integration**: All vehicles now display correct pricing from official price list ($6,695 - $17,995)
 - **Authentic Image Implementation**: All vehicle images use authentic uploaded product photography with exact file name matching
 - **Complete Series Coverage**: All Evolution series with every model variant:
@@ -17,7 +17,7 @@ EVolution is a full-stack web application for a neighborhood electric vehicle (N
   - FORESTER Series: 4 Plus, 6 Plus
   - TURFMAN Series: 200, 800, 1000
   - D6 MAX Series: GT4, GT6, XT4, XT6
-- **Enhanced Product Specifications**: Detailed specifications for all 29 vehicle models with authentic technical details and imagery
+- **Enhanced Product Specifications**: Detailed specifications for all 31 vehicle models with authentic technical details and imagery
 
 ## User Preferences
 
