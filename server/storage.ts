@@ -469,8 +469,8 @@ export class MemStorage implements IStorage {
       // D-MAX Series
       {
         id: "12",
-        name: "EVOLUTION® D-MAX GT4",
-        model: "D-MAX GT4",
+        name: "EVOLUTION® D6 MAX GT4",
+        model: "D6 MAX GT4",
         slug: "evolution-d-max-gt4",
         description: "Discover the EVOLUTION® D-MAX GT4 lineup and its unique features. Performance-oriented four-passenger utility vehicle.",
         price: 13595,
@@ -966,6 +966,276 @@ export class MemStorage implements IStorage {
             payload: "1,500 lbs"
           }
         }
+      },
+      // Missing RANGER Models
+      {
+        id: "25",
+        name: "EVOLUTION® D5 RANGER 4 PLUS",
+        model: "D5 RANGER 4 PLUS",
+        slug: "evolution-d5-ranger-4-plus",
+        description: "Discover the EVOLUTION® D5 RANGER 4 PLUS lineup and its unique features. Premium four-passenger ranger vehicle.",
+        price: 9595,
+        range: "30-45 miles",
+        features: ["4-Passenger", "Plus Package", "Ranger Design", "Premium Features"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D5 RANGER 4 PLUS.jpg",
+        category: "utility",
+        series: "RANGER",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "118 inches",
+            width: "55 inches",
+            height: "83 inches"
+          },
+          features: {
+            brakes: "Premium hydraulic disc brakes",
+            seating: "4-passenger premium ranger seating",
+            lights: "LED lighting package",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "4",
+            payload: "1,200 lbs"
+          }
+        }
+      },
+      {
+        id: "26",
+        name: "EVOLUTION® D5 RANGER 4+2 PLUS",
+        model: "D5 RANGER 4+2 PLUS",
+        slug: "evolution-d5-ranger-42-plus",
+        description: "Discover the EVOLUTION® D5 RANGER 4+2 PLUS lineup and its unique features. Six-passenger ranger with flexible seating.",
+        price: 11595,
+        range: "25-35 miles",
+        features: ["4+2 Seating", "Flexible Configuration", "Ranger Plus", "Enhanced Features"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D5 RANGER 4 + 2 PLUS (9).jpg",
+        category: "utility",
+        series: "RANGER",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "140 inches",
+            width: "55 inches",
+            height: "83 inches"
+          },
+          features: {
+            brakes: "Premium hydraulic disc brakes",
+            seating: "4+2 flexible ranger seating",
+            lights: "LED lighting package",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "6",
+            payload: "1,400 lbs"
+          }
+        }
+      },
+      {
+        id: "27",
+        name: "EVOLUTION® D5 RANGER 6",
+        model: "D5 RANGER 6",
+        slug: "evolution-d5-ranger-6",
+        description: "Discover the EVOLUTION® D5 RANGER 6 lineup and its unique features. Six-passenger ranger utility vehicle.",
+        price: 10595,
+        range: "25-35 miles",
+        features: ["6-Passenger", "Ranger Design", "Extended Capacity", "Utility Performance"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D5 RANGER 6.jpg",
+        category: "utility",
+        series: "RANGER",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "143 inches",
+            width: "55 inches",
+            height: "83 inches"
+          },
+          features: {
+            brakes: "Hydraulic disc brakes",
+            seating: "6-passenger ranger seating",
+            lights: "LED lighting",
+            warranty: "2-year limited warranty"
+          },
+          capacity: {
+            passengers: "6",
+            payload: "1,500 lbs"
+          }
+        }
+      },
+      {
+        id: "28",
+        name: "EVOLUTION® D5 RANGER 6 PLUS",
+        model: "D5 RANGER 6 PLUS",
+        slug: "evolution-d5-ranger-6-plus",
+        description: "Discover the EVOLUTION® D5 RANGER 6 PLUS lineup and its unique features. Premium six-passenger ranger vehicle.",
+        price: 11595,
+        range: "25-35 miles",
+        features: ["6-Passenger", "Plus Package", "Premium Ranger", "Enhanced Comfort"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D5 RANGER 6 PLUS.jpg",
+        category: "utility",
+        series: "RANGER",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "7.5kW AC Motor",
+            controller: "500A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "143 inches",
+            width: "55 inches",
+            height: "83 inches"
+          },
+          features: {
+            brakes: "Premium hydraulic disc brakes",
+            seating: "6-passenger premium ranger seating",
+            lights: "LED lighting package",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "6",
+            payload: "1,500 lbs"
+          }
+        }
+      },
+      // D6 MAX Series
+      {
+        id: "29",
+        name: "EVOLUTION® D6 MAX GT6",
+        model: "D6 MAX GT6",
+        slug: "evolution-d6-max-gt6",
+        description: "Discover the EVOLUTION® D6 MAX GT6 lineup and its unique features. High-performance six-passenger utility vehicle.",
+        price: 15595,
+        range: "25-35 miles",
+        features: ["GT Performance", "6-Passenger", "Max Series", "Premium Power"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D6 MAX GT6.jpg",
+        category: "utility",
+        series: "D6-MAX",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "10kW AC Motor",
+            controller: "700A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "145 inches",
+            width: "60 inches",
+            height: "80 inches"
+          },
+          features: {
+            brakes: "Performance hydraulic disc brakes",
+            seating: "6-passenger GT performance seating",
+            lights: "Premium LED lighting package",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "6",
+            payload: "1,500 lbs"
+          }
+        }
+      },
+      {
+        id: "30",
+        name: "EVOLUTION® D6 MAX XT4",
+        model: "D6 MAX XT4",
+        slug: "evolution-d6-max-xt4",
+        description: "Discover the EVOLUTION® D6 MAX XT4 lineup and its unique features. Extreme terrain four-passenger vehicle.",
+        price: 15595,
+        range: "25-35 miles",
+        features: ["Extreme Terrain", "4-Passenger", "Max Series", "Off-Road Performance"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D6 MAX XT4.jpg",
+        category: "utility",
+        series: "D6-MAX",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "10kW AC Motor",
+            controller: "700A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "120 inches",
+            width: "62 inches",
+            height: "85 inches"
+          },
+          features: {
+            brakes: "Heavy-duty hydraulic disc brakes",
+            seating: "4-passenger extreme terrain seating",
+            lights: "LED off-road lighting package",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "4",
+            payload: "1,300 lbs",
+            groundClearance: "10 inches"
+          }
+        }
+      },
+      {
+        id: "31",
+        name: "EVOLUTION® D6 MAX XT6",
+        model: "D6 MAX XT6",
+        slug: "evolution-d6-max-xt6",
+        description: "Discover the EVOLUTION® D6 MAX XT6 lineup and its unique features. Extreme terrain six-passenger vehicle.",
+        price: 17595,
+        range: "25-35 miles",
+        features: ["Extreme Terrain", "6-Passenger", "Max Series", "Maximum Off-Road"],
+        imageUrl: "/src/assets/vehicles/EVOLUTION D6 MAX XT6.jpg",
+        category: "utility",
+        series: "D6-MAX",
+        isAvailable: true,
+        isFeatured: false,
+        specifications: {
+          power: {
+            battery: "48V Lithium",
+            motor: "10kW AC Motor",
+            controller: "700A Evolution AC Controller",
+            topSpeed: "25 mph"
+          },
+          dimensions: {
+            length: "145 inches",
+            width: "62 inches",
+            height: "85 inches"
+          },
+          features: {
+            brakes: "Heavy-duty hydraulic disc brakes",
+            seating: "6-passenger extreme terrain seating",
+            lights: "LED off-road lighting package",
+            warranty: "3-year limited warranty"
+          },
+          capacity: {
+            passengers: "6",
+            payload: "1,500 lbs",
+            groundClearance: "10 inches"
+          }
+        }
       }
     ];
 
@@ -1272,12 +1542,12 @@ export class MemStorage implements IStorage {
     const vehicle: Vehicle = { 
       ...insertVehicle, 
       id,
-      features: Array.isArray(insertVehicle.features) ? insertVehicle.features : [],
+      features: Array.isArray(insertVehicle.features) ? insertVehicle.features : (insertVehicle.features ? [insertVehicle.features] : []),
       specifications: insertVehicle.specifications || {
-        power: { battery: "", motor: "", controller: "", topSpeed: "" },
-        dimensions: { length: "", width: "", height: "" },
-        features: { brakes: "", seating: "", lights: "", warranty: "" },
-        capacity: { passengers: "" }
+        power: { battery: "", motor: "", controller: "", topSpeed: "", charger: "" },
+        dimensions: { length: "", width: "", height: "", chassis: "" },
+        features: { brakes: "", seating: "", lights: "", warranty: "", touchscreen: "", suspension: "", windshield: "", assembly: "" },
+        capacity: { passengers: "", payload: "", cargoSpace: "", groundClearance: "" }
       }
     };
     this.vehicles.set(id, vehicle);
