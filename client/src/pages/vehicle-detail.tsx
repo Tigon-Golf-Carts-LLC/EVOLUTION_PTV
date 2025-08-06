@@ -1,0 +1,296 @@
+import { useQuery } from "@tanstack/react-query";
+import { useParams, Link } from "wouter";
+import { type Vehicle } from "@shared/schema";
+import { SEOHead } from "@/components/seo-head";
+import { VehicleCard } from "@/components/vehicle-card";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Separator } from "@/components/ui/separator";
+import { 
+  ArrowLeft, 
+  Battery, 
+  Gauge, 
+  Shield, 
+  Wrench, 
+  DollarSign,
+  Phone,
+  MapPin
+} from "lucide-react";
+
+export default function VehicleDetail() {
+  const { slug } = useParams();
+  
+  const { data: vehicle, isLoading, error } = useQuery<Vehicle>({
+    queryKey: ["/api/vehicles", slug],
+  });
+
+  const { data: allVehicles } = useQuery<Vehicle[]>({
+    queryKey: ["/api/vehicles"],
+  });
+
+  if (isLoading) {
+    return (
+      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
+        <div className="animate-spin rounded-full h-32 w-32 border-b-2 border-ev-blue"></div>
+      </div>
+    );
+  }
+
+  if (error || !vehicle) {
+    return (
+      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
+        <div className="text-center">
+          <h1 className="text-2xl font-bold text-gray-900 mb-4">Vehicle Not Found</h1>
+          <p className="text-gray-600 mb-6">The vehicle you're looking for doesn't exist.</p>
+          <Link href="/inventory">
+            <Button className="bg-ev-blue hover:bg-blue-700">
+              <ArrowLeft className="w-4 h-4 mr-2" />
+              Back to Inventory
+            </Button>
+          </Link>
+        </div>
+      </div>
+    );
+  }
+
+  const relatedVehicles = allVehicles?.filter(v => 
+    v.id !== vehicle.id && v.category === vehicle.category
+  ).slice(0, 3) || [];
+
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Car",
+    "name": vehicle.name,
+    "model": vehicle.model,
+    "description": vehicle.description,
+    "image": vehicle.imageUrl,
+    "offers": {
+      "@type": "Offer",
+      "price": vehicle.price,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+      "@type": "Brand",
+      "name": "EVolution"
+    },
+    "category": "Electric Vehicle"
+  };
+
+  return (
+    <>
+      <SEOHead
+        title={`${vehicle.name} | EVolution Electric Vehicle Details & Specifications`}
+        description={`${vehicle.description} Starting at $${vehicle.price.toLocaleString()} with ${vehicle.range} mile range. Learn more about this premium electric vehicle.`}
+        keywords={`${vehicle.name}, ${vehicle.model}, electric vehicle, NEV, ${vehicle.category} electric car`}
+        structuredData={structuredData}
+        canonical={`https://evolutionnev.com/inventory/${vehicle.slug}`}
+      />
+
+      <div className="min-h-screen bg-gray-50">
+        {/* Breadcrumb */}
+        <div className="bg-white border-b">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div className="flex items-center space-x-2 text-sm text-gray-600">
+              <Link href="/" className="hover:text-ev-blue">Home</Link>
+              <span>/</span>
+              <Link href="/inventory" className="hover:text-ev-blue">Inventory</Link>
+              <span>/</span>
+              <span className="text-ev-blue font-medium">{vehicle.name}</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          {/* Vehicle Header */}
+          <div className="mb-8">
+            <Link href="/inventory">
+              <Button variant="ghost" className="mb-4">
+                <ArrowLeft className="w-4 h-4 mr-2" />
+                Back to Inventory
+              </Button>
+            </Link>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              {/* Vehicle Image */}
+              <div className="aspect-square overflow-hidden rounded-xl shadow-lg">
+                <img 
+                  src={vehicle.imageUrl} 
+                  alt={vehicle.name}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+
+              {/* Vehicle Info */}
+              <div className="space-y-6">
+                <div>
+                  <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-2">
+                    {vehicle.name}
+                  </h1>
+                  <p className="text-xl text-gray-600">{vehicle.description}</p>
+                </div>
+
+                <div className="flex flex-wrap gap-2">
+                  {vehicle.features.map((feature, index) => (
+                    <Badge 
+                      key={index} 
+                      variant="secondary"
+                      className={`${
+                        feature.toLowerCase().includes('eco') ? 'bg-ev-green text-white' :
+                        feature.toLowerCase().includes('performance') ? 'bg-ev-orange text-white' :
+                        'bg-ev-blue text-white'
+                      }`}
+                    >
+                      {feature}
+                    </Badge>
+                  ))}
+                </div>
+
+                <div className="bg-white rounded-lg p-6 shadow-sm border">
+                  <div className="grid grid-cols-2 gap-6">
+                    <div>
+                      <div className="flex items-center mb-2">
+                        <DollarSign className="w-5 h-5 text-ev-blue mr-2" />
+                        <span className="text-sm text-gray-600">Starting Price</span>
+                      </div>
+                      <div className="text-3xl font-bold text-ev-blue">
+                        ${vehicle.price.toLocaleString()}
+                      </div>
+                      <div className="text-sm text-gray-500">MSRP</div>
+                    </div>
+                    <div>
+                      <div className="flex items-center mb-2">
+                        <Battery className="w-5 h-5 text-ev-green mr-2" />
+                        <span className="text-sm text-gray-600">Range</span>
+                      </div>
+                      <div className="text-3xl font-bold text-ev-green">
+                        {vehicle.range}
+                      </div>
+                      <div className="text-sm text-gray-500">miles per charge</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="flex flex-col sm:flex-row gap-4">
+                  <Link href="/contact">
+                    <Button size="lg" className="bg-ev-blue hover:bg-blue-700 flex-1">
+                      <Phone className="w-4 h-4 mr-2" />
+                      Request Quote
+                    </Button>
+                  </Link>
+                  <Link href="/dealerships">
+                    <Button size="lg" variant="outline" className="flex-1">
+                      <MapPin className="w-4 h-4 mr-2" />
+                      Find Dealer
+                    </Button>
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <Separator className="my-8" />
+
+          {/* Vehicle Specifications */}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+            <Card>
+              <CardHeader>
+                <CardTitle className="flex items-center">
+                  <Gauge className="w-5 h-5 mr-2 text-ev-blue" />
+                  Performance
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Range per Charge</span>
+                  <span className="font-semibold">{vehicle.range} miles</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Top Speed</span>
+                  <span className="font-semibold">25 mph</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Charging Time</span>
+                  <span className="font-semibold">6-8 hours</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Seating Capacity</span>
+                  <span className="font-semibold">
+                    {vehicle.category === 'family' ? '6' : vehicle.category === 'sport' ? '2' : '4'} persons
+                  </span>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardHeader>
+                <CardTitle className="flex items-center">
+                  <Shield className="w-5 h-5 mr-2 text-ev-green" />
+                  Safety & Features
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="flex justify-between">
+                  <span className="text-gray-600">LSV Certified</span>
+                  <span className="font-semibold text-ev-green">✓ Yes</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">DOT Approved</span>
+                  <span className="font-semibold text-ev-green">✓ Yes</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Safety Features</span>
+                  <span className="font-semibold">Standard</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Street Legal</span>
+                  <span className="font-semibold text-ev-green">✓ Yes</span>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardHeader>
+                <CardTitle className="flex items-center">
+                  <Wrench className="w-5 h-5 mr-2 text-ev-orange" />
+                  Warranty & Service
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Vehicle Warranty</span>
+                  <span className="font-semibold">3 years</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Battery Warranty</span>
+                  <span className="font-semibold">5 years</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Service Network</span>
+                  <span className="font-semibold">Nationwide</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Roadside Assistance</span>
+                  <span className="font-semibold text-ev-green">✓ Included</span>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Related Vehicles */}
+          {relatedVehicles.length > 0 && (
+            <div>
+              <h2 className="text-2xl font-bold text-ev-dark mb-6">Similar Vehicles</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {relatedVehicles.map((relatedVehicle) => (
+                  <VehicleCard key={relatedVehicle.id} vehicle={relatedVehicle} />
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+    </>
+  );
+}

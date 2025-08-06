@@ -1,0 +1,168 @@
+import { useState } from "react";
+import { Link, useLocation } from "wouter";
+import { Button } from "@/components/ui/button";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { 
+  NavigationMenu, 
+  NavigationMenuContent, 
+  NavigationMenuItem, 
+  NavigationMenuLink, 
+  NavigationMenuList, 
+  NavigationMenuTrigger 
+} from "@/components/ui/navigation-menu";
+import { Menu, ChevronDown, Car, MapPin, Phone } from "lucide-react";
+
+export function Header() {
+  const [location] = useLocation();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const isActive = (path: string) => location === path;
+
+  return (
+    <header className="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
+      <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex justify-between items-center h-16">
+          {/* Logo */}
+          <div className="flex-shrink-0 flex items-center">
+            <Link href="/">
+              <div className="text-2xl font-bold text-ev-blue flex items-center">
+                <Car className="mr-2" />
+                EVolution NEV
+              </div>
+            </Link>
+          </div>
+
+          {/* Desktop Navigation */}
+          <div className="hidden md:block">
+            <NavigationMenu>
+              <NavigationMenuList className="flex items-center space-x-8">
+                <NavigationMenuItem>
+                  <Link href="/">
+                    <NavigationMenuLink 
+                      className={`text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium transition-colors ${
+                        isActive('/') ? 'text-ev-blue' : ''
+                      }`}
+                    >
+                      Home
+                    </NavigationMenuLink>
+                  </Link>
+                </NavigationMenuItem>
+
+                <NavigationMenuItem>
+                  <NavigationMenuTrigger className="text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium">
+                    Inventory
+                  </NavigationMenuTrigger>
+                  <NavigationMenuContent>
+                    <div className="w-48 p-2">
+                      <Link href="/inventory">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                          All Vehicles
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/inventory?category=compact">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                          Compact Models
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/inventory?category=family">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                          Family Models
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/inventory?category=sport">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                          Sport Models
+                        </NavigationMenuLink>
+                      </Link>
+                    </div>
+                  </NavigationMenuContent>
+                </NavigationMenuItem>
+
+                <NavigationMenuItem>
+                  <Link href="/dealerships">
+                    <NavigationMenuLink 
+                      className={`text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium transition-colors ${
+                        isActive('/dealerships') ? 'text-ev-blue' : ''
+                      }`}
+                    >
+                      Dealers
+                    </NavigationMenuLink>
+                  </Link>
+                </NavigationMenuItem>
+
+                <NavigationMenuItem>
+                  <NavigationMenuTrigger className="text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium">
+                    Locations
+                  </NavigationMenuTrigger>
+                  <NavigationMenuContent>
+                    <div className="w-48 p-2">
+                      <Link href="/usa">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                          Nationwide
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/states">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                          By State
+                        </NavigationMenuLink>
+                      </Link>
+                    </div>
+                  </NavigationMenuContent>
+                </NavigationMenuItem>
+
+                <NavigationMenuItem>
+                  <Link href="/contact">
+                    <Button className="bg-ev-blue text-white hover:bg-blue-700">
+                      <Phone className="w-4 h-4 mr-2" />
+                      Contact
+                    </Button>
+                  </Link>
+                </NavigationMenuItem>
+              </NavigationMenuList>
+            </NavigationMenu>
+          </div>
+
+          {/* Mobile menu button */}
+          <div className="md:hidden">
+            <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
+              <SheetTrigger asChild>
+                <Button variant="ghost" size="icon">
+                  <Menu className="h-6 w-6" />
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right" className="w-80">
+                <div className="flex flex-col space-y-4 mt-8">
+                  <Link href="/" onClick={() => setMobileMenuOpen(false)}>
+                    <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
+                      Home
+                    </div>
+                  </Link>
+                  <Link href="/inventory" onClick={() => setMobileMenuOpen(false)}>
+                    <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
+                      Inventory
+                    </div>
+                  </Link>
+                  <Link href="/dealerships" onClick={() => setMobileMenuOpen(false)}>
+                    <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
+                      Dealers
+                    </div>
+                  </Link>
+                  <Link href="/usa" onClick={() => setMobileMenuOpen(false)}>
+                    <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
+                      Locations
+                    </div>
+                  </Link>
+                  <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
+                    <Button className="bg-ev-blue text-white hover:bg-blue-700 w-full mt-4">
+                      Contact
+                    </Button>
+                  </Link>
+                </div>
+              </SheetContent>
+            </Sheet>
+          </div>
+        </div>
+      </nav>
+    </header>
+  );
+}

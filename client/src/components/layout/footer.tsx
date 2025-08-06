@@ -1,0 +1,141 @@
+import { Link } from "wouter";
+import { Car, Phone, Mail, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
+
+export function Footer() {
+  return (
+    <footer className="bg-ev-dark text-white py-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {/* Company Info */}
+          <div>
+            <h3 className="text-xl font-bold mb-4 text-ev-orange flex items-center">
+              <Car className="mr-2" />
+              EVolution NEV
+            </h3>
+            <p className="text-gray-300 mb-4">
+              Leading provider of premium neighborhood electric vehicles for sustainable urban mobility across the United States.
+            </p>
+            <div className="flex space-x-4">
+              <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors" aria-label="Facebook">
+                <Facebook className="w-5 h-5" />
+              </a>
+              <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors" aria-label="Twitter">
+                <Twitter className="w-5 h-5" />
+              </a>
+              <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors" aria-label="Instagram">
+                <Instagram className="w-5 h-5" />
+              </a>
+              <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors" aria-label="LinkedIn">
+                <Linkedin className="w-5 h-5" />
+              </a>
+            </div>
+          </div>
+
+          {/* Quick Links */}
+          <div>
+            <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
+            <ul className="space-y-2">
+              <li>
+                <Link href="/inventory">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Vehicle Inventory</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/dealerships">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Find Dealers</div>
+                </Link>
+              </li>
+              <li>
+                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Financing Options</a>
+              </li>
+              <li>
+                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Service & Support</a>
+              </li>
+              <li>
+                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">About EVolution</a>
+              </li>
+              <li>
+                <Link href="/contact">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Contact Us</div>
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Popular States */}
+          <div>
+            <h4 className="text-lg font-semibold mb-4">Popular States</h4>
+            <ul className="space-y-2">
+              <li>
+                <Link href="/states/california">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">California Dealers</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/states/texas">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Texas Dealers</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/states/florida">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Florida Dealers</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/states/new-york">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">New York Dealers</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/states/arizona">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Arizona Dealers</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/states">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">All States</div>
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Contact & Legal */}
+          <div>
+            <h4 className="text-lg font-semibold mb-4">Contact & Legal</h4>
+            <ul className="space-y-2">
+              <li className="text-gray-300 flex items-center">
+                <Phone className="w-4 h-4 mr-2" />
+                1-800-EVOLUTION
+              </li>
+              <li className="text-gray-300 flex items-center">
+                <Mail className="w-4 h-4 mr-2" />
+                info@evolutionnev.com
+              </li>
+              <li>
+                <Link href="/privacy-policy">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Privacy Policy</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/terms-of-service">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Terms of Service</div>
+                </Link>
+              </li>
+              <li>
+                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Warranty Info</a>
+              </li>
+              <li>
+                <a href="/sitemap.xml" className="text-gray-300 hover:text-ev-orange transition-colors">Sitemap</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+          <p>&copy; 2024 EVolution Neighborhood Electric Vehicles. All rights reserved.</p>
+          <p className="mt-2 text-sm">Authorized dealer for premium electric vehicles nationwide. EPA and DOT certified LSV vehicles.</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
