@@ -106,6 +106,18 @@ export function Header() {
                 </NavigationMenuItem>
 
                 <NavigationMenuItem>
+                  <Link href="/financing">
+                    <NavigationMenuLink 
+                      className={`text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium transition-colors ${
+                        isActive('/financing') ? 'text-ev-blue' : ''
+                      }`}
+                    >
+                      Financing
+                    </NavigationMenuLink>
+                  </Link>
+                </NavigationMenuItem>
+
+                <NavigationMenuItem>
                   <NavigationMenuTrigger className="text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium">
                     Locations
                   </NavigationMenuTrigger>
@@ -160,6 +172,11 @@ export function Header() {
                   <Link href="/dealerships" onClick={() => setMobileMenuOpen(false)}>
                     <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
                       Dealers
+                    </div>
+                  </Link>
+                  <Link href="/financing" onClick={() => setMobileMenuOpen(false)}>
+                    <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
+                      Financing
                     </div>
                   </Link>
                   <Link href="/usa" onClick={() => setMobileMenuOpen(false)}>

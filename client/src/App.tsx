@@ -1,6 +1,7 @@
 import { Switch, Route } from "wouter";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
+import { HelmetProvider } from "react-helmet-async";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Header } from "@/components/layout/header";
@@ -15,6 +16,7 @@ import States from "@/pages/states";
 import StateDetail from "@/pages/state-detail";
 import USA from "@/pages/usa";
 import Contact from "@/pages/contact";
+import Financing from "@/pages/financing";
 import PrivacyPolicy from "@/pages/privacy-policy";
 import TermsOfService from "@/pages/terms-of-service";
 import NotFound from "@/pages/not-found";
@@ -33,6 +35,7 @@ function Router() {
           <Route path="/states/:slug" component={StateDetail} />
           <Route path="/usa" component={USA} />
           <Route path="/contact" component={Contact} />
+          <Route path="/financing" component={Financing} />
           <Route path="/privacy-policy" component={PrivacyPolicy} />
           <Route path="/terms-of-service" component={TermsOfService} />
           <Route component={NotFound} />
@@ -46,10 +49,12 @@ function Router() {
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <Toaster />
-        <Router />
-      </TooltipProvider>
+      <HelmetProvider>
+        <TooltipProvider>
+          <Toaster />
+          <Router />
+        </TooltipProvider>
+      </HelmetProvider>
     </QueryClientProvider>
   );
 }

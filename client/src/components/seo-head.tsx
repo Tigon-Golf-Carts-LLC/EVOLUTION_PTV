@@ -1,76 +1,57 @@
-import { useEffect } from "react";
+import { Helmet } from "react-helmet-async";
 
 interface SEOHeadProps {
   title: string;
   description: string;
   keywords?: string;
-  ogImage?: string;
-  structuredData?: object;
   canonical?: string;
+  ogImage?: string;
+  ogType?: string;
+  twitterCard?: string;
+  structuredData?: object;
 }
 
-export function SEOHead({ 
-  title, 
-  description, 
-  keywords, 
-  ogImage = "https://images.unsplash.com/photo-1593941707882-a5bac6861d75?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=630",
-  structuredData,
-  canonical
+export function SEOHead({
+  title,
+  description,
+  keywords,
+  canonical,
+  ogImage = "/og-image.png",
+  ogType = "website",
+  twitterCard = "summary_large_image",
+  structuredData
 }: SEOHeadProps) {
-  useEffect(() => {
-    // Set document title
-    document.title = title;
+  const siteUrl = "https://evolutionnev.com";
+  const fullCanonical = canonical ? `${siteUrl}${canonical}` : siteUrl;
+  const fullOgImage = ogImage.startsWith("http") ? ogImage : `${siteUrl}${ogImage}`;
 
-    // Set meta tags
-    const metaTags = [
-      { name: "description", content: description },
-      { name: "keywords", content: keywords || "electric vehicles, neighborhood electric vehicles, NEV, electric cars, eco-friendly transportation" },
-      { name: "robots", content: "index, follow" },
-      { property: "og:type", content: "website" },
-      { property: "og:title", content: title },
-      { property: "og:description", content: description },
-      { property: "og:image", content: ogImage },
-      { property: "twitter:card", content: "summary_large_image" },
-      { property: "twitter:title", content: title },
-      { property: "twitter:description", content: description },
-      { property: "twitter:image", content: ogImage },
-    ];
-
-    metaTags.forEach(({ name, property, content }) => {
-      const selector = name ? `meta[name="${name}"]` : `meta[property="${property}"]`;
-      let meta = document.querySelector(selector) as HTMLMetaElement;
+  return (
+    <Helmet>
+      <title>{title}</title>
+      <meta name="description" content={description} />
+      {keywords && <meta name="keywords" content={keywords} />}
+      <link rel="canonical" href={fullCanonical} />
       
-      if (!meta) {
-        meta = document.createElement("meta");
-        if (name) meta.name = name;
-        if (property) meta.setAttribute("property", property);
-        document.head.appendChild(meta);
-      }
-      meta.content = content;
-    });
-
-    // Set canonical URL
-    if (canonical) {
-      let link = document.querySelector('link[rel="canonical"]') as HTMLLinkElement;
-      if (!link) {
-        link = document.createElement("link");
-        link.rel = "canonical";
-        document.head.appendChild(link);
-      }
-      link.href = canonical;
-    }
-
-    // Set structured data
-    if (structuredData) {
-      let script = document.querySelector('script[type="application/ld+json"]');
-      if (!script) {
-        script = document.createElement("script");
-        script.type = "application/ld+json";
-        document.head.appendChild(script);
-      }
-      script.textContent = JSON.stringify(structuredData);
-    }
-  }, [title, description, keywords, ogImage, structuredData, canonical]);
-
-  return null;
+      {/* Open Graph */}
+      <meta property="og:title" content={title} />
+      <meta property="og:description" content={description} />
+      <meta property="og:type" content={ogType} />
+      <meta property="og:url" content={fullCanonical} />
+      <meta property="og:image" content={fullOgImage} />
+      <meta property="og:site_name" content="EVolution NEV" />
+      
+      {/* Twitter Card */}
+      <meta name="twitter:card" content={twitterCard} />
+      <meta name="twitter:title" content={title} />
+      <meta name="twitter:description" content={description} />
+      <meta name="twitter:image" content={fullOgImage} />
+      
+      {/* Structured Data */}
+      {structuredData && (
+        <script type="application/ld+json">
+          {JSON.stringify(structuredData)}
+        </script>
+      )}
+    </Helmet>
+  );
 }
