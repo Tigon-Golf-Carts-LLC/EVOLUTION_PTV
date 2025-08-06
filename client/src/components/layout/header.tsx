@@ -53,25 +53,35 @@ export function Header() {
                     Inventory
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
-                    <div className="w-48 p-2">
+                    <div className="w-40 p-2">
                       <Link href="/inventory">
                         <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
                           All Vehicles
                         </NavigationMenuLink>
                       </Link>
-                      <Link href="/inventory?category=compact">
+                      <Link href="/inventory?category=2-seater">
                         <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
-                          Compact Models
+                          2 Seater
                         </NavigationMenuLink>
                       </Link>
-                      <Link href="/inventory?category=family">
+                      <Link href="/inventory?category=4-seater">
                         <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
-                          Family Models
+                          4 Seater
                         </NavigationMenuLink>
                       </Link>
-                      <Link href="/inventory?category=sport">
+                      <Link href="/inventory?category=6-seater">
                         <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
-                          Sport Models
+                          6 Seater
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/inventory?category=8-seater">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                          8 Seater
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/inventory?category=4x4-awd">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                          4X4 AWD
                         </NavigationMenuLink>
                       </Link>
                     </div>
