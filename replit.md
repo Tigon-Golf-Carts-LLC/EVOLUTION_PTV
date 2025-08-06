@@ -7,11 +7,12 @@ EVolution is a full-stack web application for a neighborhood electric vehicle (N
 ## Recent Major Updates (August 2025)
 - **Complete Vehicle Inventory Expansion**: Expanded from 8 to 33 complete vehicle models (100% of Evolution lineup)
 - **Passenger-Based Category System**: Replaced series-based categories with passenger capacity categories:
-  - 2 Seater: CLASSIC 2-seaters, D3 models, TURFMAN models
+  - 2 Seater: CLASSIC 2 PLUS and CLASSIC 2 PRO only (true passenger vehicles)
   - 4 Seater: CLASSIC 4-seaters, MAVERICK models, RANGER models, FORESTER 4 Plus, D6 MAX GT4, XT4
   - 6 Seater: MAVERICK 6/4+2 models, CARRIER 6 Plus, RANGER 6 models, FORESTER 6 Plus, D6 MAX GT6, XT6
   - 8 Seater: CARRIER 8 Plus
   - 4X4 AWD: XT4 and XT6 models (exclusive off-road category)
+  - Utility Vehicles: D3 models, TURFMAN models (work/maintenance vehicles)
 - **Dual-Category XT Models**: XT4 appears in both 4-seater and 4X4 AWD categories; XT6 appears in both 6-seater and 4X4 AWD categories
 - **Updated Navigation Menu**: Replaced "Compact/Family/Sport Models" submenu with passenger-based categories
 - **Authentic Pricing Integration**: All vehicles now display correct pricing from official price list ($6,695 - $17,995)

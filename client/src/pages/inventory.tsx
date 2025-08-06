@@ -121,6 +121,7 @@ export default function Inventory() {
                     <SelectItem value="6-seater">6 Seater</SelectItem>
                     <SelectItem value="8-seater">8 Seater</SelectItem>
                     <SelectItem value="4x4-awd">4X4 AWD</SelectItem>
+                    <SelectItem value="utility">Utility Vehicles</SelectItem>
                   </SelectContent>
                 </Select>
 

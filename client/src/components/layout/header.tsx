@@ -84,6 +84,11 @@ export function Header() {
                           4X4 AWD
                         </NavigationMenuLink>
                       </Link>
+                      <Link href="/inventory?category=utility">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                          Utility Vehicles
+                        </NavigationMenuLink>
+                      </Link>
                     </div>
                   </NavigationMenuContent>
                 </NavigationMenuItem>
