@@ -29,13 +29,26 @@ export default function Inventory() {
     const matchesSearch = vehicle.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
                          vehicle.description.toLowerCase().includes(searchTerm.toLowerCase());
     
-    const matchesCategory = (urlCategory || categoryFilter) === "all" || 
-                           vehicle.category === (urlCategory || categoryFilter);
+    // Special handling for XT4 and XT6 models - they appear in both passenger and 4X4 AWD categories
+    const selectedCategory = urlCategory || categoryFilter;
+    let matchesCategory = selectedCategory === "all";
+    
+    if (!matchesCategory) {
+      if (selectedCategory === "4x4-awd") {
+        matchesCategory = vehicle.category === "4x4-awd";
+      } else if (selectedCategory === "4-seater" && vehicle.model.includes("XT4")) {
+        matchesCategory = true; // XT4 appears in both 4-seater and 4x4-awd
+      } else if (selectedCategory === "6-seater" && vehicle.model.includes("XT6")) {
+        matchesCategory = true; // XT6 appears in both 6-seater and 4x4-awd
+      } else {
+        matchesCategory = vehicle.category === selectedCategory;
+      }
+    }
     
     const matchesPrice = priceFilter === "all" || 
-                        (priceFilter === "under-30k" && vehicle.price < 30000) ||
-                        (priceFilter === "30k-40k" && vehicle.price >= 30000 && vehicle.price < 40000) ||
-                        (priceFilter === "over-40k" && vehicle.price >= 40000);
+                        (priceFilter === "under-10k" && vehicle.price < 10000) ||
+                        (priceFilter === "10k-15k" && vehicle.price >= 10000 && vehicle.price < 15000) ||
+                        (priceFilter === "over-15k" && vehicle.price >= 15000);
 
     return matchesSearch && matchesCategory && matchesPrice;
   }) || [];
@@ -116,9 +129,11 @@ export default function Inventory() {
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="all">All Categories</SelectItem>
-                    <SelectItem value="classic">Classic Series</SelectItem>
-                    <SelectItem value="utility">Utility Series</SelectItem>
-                    <SelectItem value="passenger">Carrier Series</SelectItem>
+                    <SelectItem value="2-seater">2 Seater</SelectItem>
+                    <SelectItem value="4-seater">4 Seater</SelectItem>
+                    <SelectItem value="6-seater">6 Seater</SelectItem>
+                    <SelectItem value="8-seater">8 Seater</SelectItem>
+                    <SelectItem value="4x4-awd">4X4 AWD</SelectItem>
                   </SelectContent>
                 </Select>
 
@@ -128,9 +143,9 @@ export default function Inventory() {
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="all">All Prices</SelectItem>
-                    <SelectItem value="under-30k">Under $30,000</SelectItem>
-                    <SelectItem value="30k-40k">$30,000 - $40,000</SelectItem>
-                    <SelectItem value="over-40k">Over $40,000</SelectItem>
+                    <SelectItem value="under-10k">Under $10,000</SelectItem>
+                    <SelectItem value="10k-15k">$10,000 - $15,000</SelectItem>
+                    <SelectItem value="over-15k">Over $15,000</SelectItem>
                   </SelectContent>
                 </Select>
 
