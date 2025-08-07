@@ -57,9 +57,9 @@ export default function States() {
   return (
     <>
       <SEOHead
-        title="EVolution Electric Vehicle Dealers by State | All 50 US States"
-        description="Find authorized EVolution electric vehicle dealers in all 50 US states. Browse our nationwide network of certified NEV dealerships and service centers."
-        keywords="electric vehicle dealers by state, NEV dealers USA, state electric car dealers, EVolution dealerships"
+        title="EVolution Neighborhood Electric Vehicle Dealers by State | All 50 US States"
+        description="Find authorized EVolution neighborhood electric vehicle dealers in all 50 US states. Browse our nationwide network of certified NEV dealerships and service centers."
+        keywords="neighborhood electric vehicle dealers by state, NEV dealers USA, state electric car dealers, EVolution dealerships"
         structuredData={structuredData}
         canonical="https://evolutionnev.com/states"
       />
@@ -71,10 +71,10 @@ export default function States() {
             <div className="text-center">
               <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4 flex items-center justify-center">
                 <Flag className="mr-3" />
-                Dealers by State
+                Neighborhood Electric Vehicle Dealers by State
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                EVolution electric vehicles are available across all 50 states. Find authorized dealers 
+                EVolution neighborhood electric vehicles are available across all 50 states. Find authorized dealers 
                 and service centers in your state for sales, service, and support.
               </p>
             </div>

@@ -13,7 +13,7 @@ export function Footer() {
               EVolution NEV
             </h3>
             <p className="text-gray-300 mb-4">
-              Leading provider of premium neighborhood electric vehicles for sustainable urban mobility across the United States.
+              Leading provider of premium EVolution neighborhood electric vehicles for sustainable urban mobility across the United States.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors" aria-label="Facebook">

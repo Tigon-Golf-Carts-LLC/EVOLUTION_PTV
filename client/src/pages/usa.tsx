@@ -65,9 +65,9 @@ export default function USA() {
   return (
     <>
       <SEOHead
-        title="EVolution Electric Vehicles USA | Nationwide NEV Dealer Network"
-        description="Discover EVolution's nationwide electric vehicle network across all 50 US states. Find authorized dealers, service centers, and premium electric vehicles nationwide."
-        keywords="USA electric vehicle dealers, nationwide NEV network, electric cars America, EVolution USA dealers"
+        title="EVolution Neighborhood Electric Vehicles USA | Nationwide NEV Dealer Network"
+        description="Discover EVolution's nationwide neighborhood electric vehicle network across all 50 US states. Find authorized dealers, service centers, and premium NEVs nationwide."
+        keywords="USA neighborhood electric vehicle dealers, nationwide NEV network, electric cars America, EVolution USA dealers"
         structuredData={structuredData}
         canonical="https://evolutionnev.com/usa"
       />
@@ -79,10 +79,10 @@ export default function USA() {
             <div className="text-center">
               <div className="flex items-center justify-center mb-6">
                 <Flag className="w-12 h-12 mr-4" />
-                <h1 className="text-4xl lg:text-6xl font-bold">EVolution USA</h1>
+                <h1 className="text-4xl lg:text-6xl font-bold">EVolution Neighborhood Electric Vehicles USA</h1>
               </div>
               <p className="text-xl lg:text-2xl text-gray-200 max-w-4xl mx-auto leading-relaxed">
-                Leading America's electric vehicle revolution with premium neighborhood electric vehicles 
+                Leading America's neighborhood electric vehicle revolution with premium EVolution NEVs 
                 available coast to coast across all 50 states.
               </p>
             </div>

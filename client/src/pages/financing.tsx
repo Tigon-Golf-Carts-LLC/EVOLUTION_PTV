@@ -209,9 +209,9 @@ export default function Financing() {
   return (
     <>
       <SEOHead
-        title="Financing Calculator & Recommendations | EVolution NEV"
-        description="Get personalized financing recommendations for your electric vehicle purchase. Compare loans, leases, and payment options with our intelligent financing calculator."
-        keywords="electric vehicle financing, NEV loans, auto financing calculator, lease options, electric car payments"
+        title="Neighborhood Electric Vehicle Financing Calculator | EVolution NEV"
+        description="Get personalized financing recommendations for your neighborhood electric vehicle purchase. Compare loans, leases, and payment options with our intelligent financing calculator."
+        keywords="neighborhood electric vehicle financing, NEV loans, auto financing calculator, lease options, electric car payments"
         canonical="https://evolutionnev.com/financing"
       />
 
@@ -222,11 +222,11 @@ export default function Financing() {
             <div className="text-center">
               <h1 className="text-3xl font-bold text-ev-dark flex items-center justify-center">
                 <Calculator className="mr-3" />
-                Financing Recommendation Engine
+                Neighborhood Electric Vehicle Financing Recommendation Engine
               </h1>
               <p className="text-gray-600 mt-2 max-w-2xl mx-auto">
                 Get personalized financing recommendations based on your financial profile and preferences. 
-                Find the best loan, lease, or payment option for your EVolution electric vehicle.
+                Find the best loan, lease, or payment option for your EVolution neighborhood electric vehicle.
               </p>
             </div>
           </div>

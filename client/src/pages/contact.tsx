@@ -94,9 +94,9 @@ export default function Contact() {
   return (
     <>
       <SEOHead
-        title="Contact EVolution Electric Vehicles | Sales, Service & Support"
-        description="Contact EVolution for electric vehicle sales, service, and support. Get in touch with our team for quotes, dealer information, and customer service."
-        keywords="contact EVolution, electric vehicle support, NEV customer service, dealer contact, electric car sales"
+        title="Contact EVolution Neighborhood Electric Vehicles | Sales, Service & Support"
+        description="Contact EVolution for neighborhood electric vehicle sales, service, and support. Get in touch with our team for quotes, dealer information, and customer service."
+        keywords="contact EVolution, neighborhood electric vehicle support, NEV customer service, dealer contact, electric car sales"
         structuredData={structuredData}
         canonical="https://evolutionnev.com/contact"
       />
@@ -106,10 +106,10 @@ export default function Contact() {
         <div className="bg-white shadow-sm border-b">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div className="text-center">
-              <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Contact EVolution</h1>
+              <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Contact EVolution Neighborhood Electric Vehicles</h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Ready to go electric? Get in touch with our team for sales, service, and support. 
-                We're here to help you find the perfect electric vehicle solution.
+                Ready to experience neighborhood electric vehicle technology? Get in touch with our team for sales, service, and support. 
+                We're here to help you find the perfect neighborhood electric vehicle solution.
               </p>
             </div>
           </div>

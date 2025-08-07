@@ -62,9 +62,9 @@ export default function Dealerships() {
   return (
     <>
       <SEOHead
-        title="EVolution Dealership Locations | Find Authorized Electric Vehicle Dealers"
-        description="Find authorized EVolution electric vehicle dealerships near you. Get contact information, addresses, and directions to dealers across the United States."
-        keywords="EVolution dealers, electric vehicle dealerships, NEV dealers, authorized dealers, electric car dealers"
+        title="EVolution Neighborhood Electric Vehicle Dealerships | Find Authorized NEV Dealers"
+        description="Find authorized EVolution neighborhood electric vehicle dealerships near you. Get contact information, addresses, and directions to NEV dealers across the United States."
+        keywords="EVolution dealers, neighborhood electric vehicle dealerships, NEV dealers, authorized dealers, electric car dealers"
         structuredData={structuredData}
         canonical="https://evolutionnev.com/dealerships"
       />
@@ -76,10 +76,10 @@ export default function Dealerships() {
             <div className="text-center">
               <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4 flex items-center justify-center">
                 <Building2 className="mr-3" />
-                Authorized Dealerships
+                Authorized Neighborhood Electric Vehicle Dealerships
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Find authorized EVolution electric vehicle dealers across the United States. 
+                Find authorized EVolution neighborhood electric vehicle dealers across the United States. 
                 Get expert service, genuine parts, and professional support.
               </p>
             </div>

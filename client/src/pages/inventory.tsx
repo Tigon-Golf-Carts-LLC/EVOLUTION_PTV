@@ -65,9 +65,9 @@ export default function Inventory() {
   return (
     <>
       <SEOHead
-        title="Electric Vehicle Inventory | EVolution NEV - Browse All Models"
-        description="Browse our complete inventory of neighborhood electric vehicles. Find the perfect eco-friendly electric car for your needs with detailed specifications and pricing."
-        keywords="electric vehicle inventory, NEV models, electric car catalog, neighborhood electric vehicles for sale"
+        title="Neighborhood Electric Vehicle Inventory | EVolution NEV - Browse All Models"
+        description="Browse our complete inventory of EVolution neighborhood electric vehicles. Find the perfect eco-friendly NEV for your needs with detailed specifications and pricing."
+        keywords="neighborhood electric vehicle inventory, NEV models, electric car catalog, neighborhood electric vehicles for sale"
         structuredData={structuredData}
         canonical="https://evolutionnev.com/inventory"
       />
@@ -80,10 +80,10 @@ export default function Inventory() {
               <div>
                 <h1 className="text-3xl font-bold text-ev-dark flex items-center">
                   <Car className="mr-3" />
-                  Vehicle Inventory
+                  Neighborhood Electric Vehicle Inventory
                 </h1>
                 <p className="text-gray-600 mt-2">
-                  Discover our complete collection of premium electric vehicles
+                  Discover our complete collection of premium EVolution neighborhood electric vehicles
                 </p>
               </div>
               <Badge variant="secondary" className="text-lg px-4 py-2">

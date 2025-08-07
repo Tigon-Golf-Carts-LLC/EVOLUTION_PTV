@@ -63,9 +63,8 @@ export default function Home() {
           <div className="lg:grid lg:grid-cols-2 lg:gap-12 items-center">
             <div className="mb-12 lg:mb-0">
               <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
-                The Future of 
-                <span className="text-ev-orange"> Electric</span> 
-                Mobility
+                EVolution <span className="text-ev-orange">Neighborhood</span> 
+                Electric Vehicles
               </h1>
               <p className="text-xl lg:text-2xl mb-8 text-gray-200 leading-relaxed">
                 Discover premium neighborhood electric vehicles designed for sustainable urban living and eco-conscious communities across America.
@@ -93,9 +92,9 @@ export default function Home() {
       <section className="py-16 bg-ev-light">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Featured Electric Vehicles</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Featured Neighborhood Electric Vehicles</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Explore our premium collection of neighborhood electric vehicles, perfect for eco-friendly urban transportation and community mobility.
+              Explore our premium collection of EVolution neighborhood electric vehicles, perfect for eco-friendly urban transportation and community mobility.
             </p>
           </div>
 
@@ -135,9 +134,9 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Why Choose EVolution NEV?</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Why Choose EVolution Neighborhood Electric Vehicles?</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Leading the electric vehicle revolution with innovative design, sustainable technology, and nationwide support.
+              Leading the neighborhood electric vehicle revolution with innovative design, sustainable technology, and nationwide support.
             </p>
           </div>
 
@@ -181,9 +180,9 @@ export default function Home() {
       <section className="py-16 bg-ev-light">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Nationwide Availability</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Nationwide Neighborhood Electric Vehicle Network</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              EVolution electric vehicles are available across all 50 states with authorized dealers and service centers.
+              EVolution neighborhood electric vehicles are available across all 50 states with authorized dealers and service centers.
             </p>
           </div>
 
@@ -232,9 +231,9 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Frequently Asked Questions</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Neighborhood Electric Vehicle FAQ</h2>
             <p className="text-xl text-gray-600">
-              Get answers to common questions about EVolution electric vehicles and our services.
+              Get answers to common questions about EVolution neighborhood electric vehicles and our services.
             </p>
           </div>
 
