@@ -1440,18 +1440,7 @@ export class MemStorage implements IStorage {
         latitude: "40.2737",
         longitude: "-75.2968",
       },
-      {
-        id: "6",
-        name: "Scranton-Wilkes-Barre, PA",
-        address: "Evolution Dealer Network",
-        city: "Scranton",
-        state: "Pennsylvania",
-        zipCode: "18503",
-        phone: "1-844-844-6638",
-        email: "scranton@evolutionnev.com",
-        latitude: "41.4090",
-        longitude: "-75.6624",
-      },
+
       {
         id: "7",
         name: "Raleigh, NC",
@@ -1464,19 +1453,6 @@ export class MemStorage implements IStorage {
         latitude: "35.7796",
         longitude: "-78.6382",
       },
-
-      {
-        id: "9",
-        name: "Swanton, OH",
-        address: "Evolution Dealer Network",
-        city: "Swanton",
-        state: "Ohio",
-        zipCode: "43558",
-        phone: "1-844-844-6638",
-        email: "swanton@evolutionnev.com",
-        latitude: "41.5889",
-        longitude: "-83.8944",
-      },
       {
         id: "12",
         name: "Lecanto, FL",
@@ -1488,18 +1464,6 @@ export class MemStorage implements IStorage {
         email: "lecanto@evolutionnev.com",
         latitude: "28.8589",
         longitude: "-82.4923",
-      },
-      {
-        id: "13",
-        name: "Pleasantville, NJ",
-        address: "Evolution Dealer Network",
-        city: "Pleasantville",
-        state: "New Jersey",
-        zipCode: "08232",
-        phone: "1-844-844-6638",
-        email: "pleasantville@evolutionnev.com",
-        latitude: "39.3901",
-        longitude: "-74.5243",
       },
       {
         id: "14",
