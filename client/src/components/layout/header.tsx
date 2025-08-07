@@ -189,6 +189,15 @@ export function Header() {
                       Contact
                     </Button>
                   </Link>
+                  <div className="text-center mt-3">
+                    <a 
+                      href="tel:+1-844-844-6638" 
+                      className="text-ev-green hover:text-green-700 font-medium text-lg"
+                      onClick={() => setMobileMenuOpen(false)}
+                    >
+                      📞 1-844-844-6638
+                    </a>
+                  </div>
                 </div>
               </SheetContent>
             </Sheet>
