@@ -176,7 +176,7 @@ export default function VehicleDetail() {
 
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Link href="/contact">
-                    <Button size="lg" className="bg-ev-blue hover:bg-blue-700 flex-1">
+                    <Button size="lg" className="bg-ev-green hover:bg-green-700 flex-1">
                       <Phone className="w-4 h-4 mr-2" />
                       Request Quote
                     </Button>

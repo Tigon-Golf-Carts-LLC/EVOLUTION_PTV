@@ -262,7 +262,7 @@ export default function Contact() {
                       <Button 
                         type="submit" 
                         size="lg" 
-                        className="w-full bg-ev-blue hover:bg-blue-700"
+                        className="w-full bg-ev-green hover:bg-green-700"
                         disabled={isSubmitting}
                       >
                         {isSubmitting ? (

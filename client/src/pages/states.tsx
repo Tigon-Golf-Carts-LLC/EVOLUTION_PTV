@@ -141,7 +141,7 @@ export default function States() {
               </p>
               <Button 
                 onClick={() => setSearchTerm("")}
-                className="bg-ev-blue hover:bg-blue-700"
+                className="bg-ev-green hover:bg-green-700"
               >
                 View All States
               </Button>

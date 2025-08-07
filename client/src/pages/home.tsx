@@ -72,13 +72,13 @@ export default function Home() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory">
-                  <Button size="lg" className="bg-ev-orange text-white hover:bg-orange-600 text-lg px-8 py-4">
+                  <Button size="lg" className="bg-ev-green text-white hover:bg-green-700 text-lg px-8 py-4">
                     <Car className="mr-2" />
                     Browse Inventory
                   </Button>
                 </Link>
                 <Link href="/dealerships">
-                  <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-ev-blue text-lg px-8 py-4">
+                  <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-ev-green text-lg px-8 py-4">
                     <MapPin className="mr-2" />
                     Find Dealers
                   </Button>
@@ -122,7 +122,7 @@ export default function Home() {
 
           <div className="text-center mt-12">
             <Link href="/inventory">
-              <Button size="lg" className="bg-ev-blue text-white hover:bg-blue-700 px-8 py-4">
+              <Button size="lg" className="bg-ev-green text-white hover:bg-green-700 px-8 py-4">
                 <Car className="mr-2" />
                 View All Inventory
               </Button>
@@ -260,13 +260,13 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
-              <Button size="lg" className="bg-ev-orange text-white hover:bg-orange-600 px-8 py-4">
+              <Button size="lg" className="bg-ev-green text-white hover:bg-green-700 px-8 py-4">
                 <Phone className="mr-2" />
                 Get Quote
               </Button>
             </Link>
             <Link href="/inventory">
-              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-ev-blue px-8 py-4">
+              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-ev-green px-8 py-4">
                 <Search className="mr-2" />
                 Browse Inventory
               </Button>

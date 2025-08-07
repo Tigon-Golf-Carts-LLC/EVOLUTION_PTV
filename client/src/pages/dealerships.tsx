@@ -153,7 +153,7 @@ export default function Dealerships() {
               </p>
               <Button 
                 onClick={() => setSearchTerm("")}
-                className="bg-ev-blue hover:bg-blue-700"
+                className="bg-ev-green hover:bg-green-700"
               >
                 View All Dealerships
               </Button>
@@ -219,7 +219,7 @@ export default function Dealerships() {
                         )}
                         <Button 
                           size="sm"
-                          className="flex-1 bg-ev-blue hover:bg-blue-700"
+                          className="flex-1 bg-ev-green hover:bg-green-700"
                           onClick={() => {
                             window.location.href = `tel:${dealership.phone}`;
                           }}

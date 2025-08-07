@@ -179,7 +179,7 @@ export default function Inventory() {
                   setCategoryFilter("all");
                   setPriceFilter("all");
                 }}
-                className="bg-ev-blue hover:bg-blue-700"
+                className="bg-ev-green hover:bg-green-700"
               >
                 View All Vehicles
               </Button>

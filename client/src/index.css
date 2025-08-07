@@ -13,12 +13,12 @@
   --card-foreground: hsl(20, 14.3%, 4.1%);
   --border: hsl(20, 5.9%, 90%);
   --input: hsl(20, 5.9%, 90%);
-  --primary: hsl(207, 90%, 54%);
-  --primary-foreground: hsl(211, 100%, 99%);
-  --secondary: hsl(60, 4.8%, 95.9%);
-  --secondary-foreground: hsl(24, 9.8%, 10%);
-  --accent: hsl(60, 4.8%, 95.9%);
-  --accent-foreground: hsl(24, 9.8%, 10%);
+  --primary: hsl(120, 61%, 34%);
+  --primary-foreground: hsl(60, 100%, 95%);
+  --secondary: hsl(54, 91%, 85%);
+  --secondary-foreground: hsl(120, 61%, 25%);
+  --accent: hsl(54, 91%, 70%);
+  --accent-foreground: hsl(120, 61%, 25%);
   --destructive: hsl(0, 84.2%, 60.2%);
   --destructive-foreground: hsl(60, 9.1%, 97.8%);
   --ring: hsl(20, 14.3%, 4.1%);
@@ -26,8 +26,9 @@
   
   /* EVolution Brand Colors */
   --ev-blue: hsl(207, 90%, 54%);
-  --ev-green: hsl(160, 84%, 39%);
+  --ev-green: hsl(120, 61%, 34%);
   --ev-orange: hsl(38, 92%, 50%);
+  --ev-yellow: hsl(54, 91%, 70%);
   --ev-dark: hsl(220, 26%, 14%);
   --ev-light: hsl(210, 40%, 98%);
 }
@@ -43,8 +44,8 @@
   --card-foreground: hsl(0, 0%, 98%);
   --border: hsl(240, 3.7%, 15.9%);
   --input: hsl(240, 3.7%, 15.9%);
-  --primary: hsl(207, 90%, 54%);
-  --primary-foreground: hsl(211, 100%, 99%);
+  --primary: hsl(120, 61%, 34%);
+  --primary-foreground: hsl(60, 100%, 95%);
   --secondary: hsl(240, 3.7%, 15.9%);
   --secondary-foreground: hsl(0, 0%, 98%);
   --accent: hsl(240, 3.7%, 15.9%);
@@ -115,5 +116,21 @@
   
   .hover\:text-ev-orange:hover {
     color: var(--ev-orange);
+  }
+  
+  .text-ev-yellow {
+    color: var(--ev-yellow);
+  }
+  
+  .bg-ev-yellow {
+    background-color: var(--ev-yellow);
+  }
+  
+  .hover\:bg-ev-green:hover {
+    background-color: var(--ev-green);
+  }
+  
+  .hover\:text-ev-yellow:hover {
+    color: var(--ev-yellow);
   }
 }

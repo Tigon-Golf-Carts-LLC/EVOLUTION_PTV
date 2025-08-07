@@ -247,7 +247,7 @@ export default function StateDetail() {
                           )}
                           <Button 
                             size="sm"
-                            className="flex-1 bg-ev-blue hover:bg-blue-700"
+                            className="flex-1 bg-ev-green hover:bg-green-700"
                             onClick={() => {
                               window.location.href = `tel:${dealership.phone}`;
                             }}
@@ -314,13 +314,13 @@ export default function StateDetail() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-ev-orange hover:bg-orange-600">
+                <Button size="lg" className="bg-ev-green hover:bg-green-700">
                   <Phone className="w-4 h-4 mr-2" />
                   Contact Dealer
                 </Button>
               </Link>
               <Link href="/inventory">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-ev-blue">
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-ev-green">
                   <Car className="w-4 h-4 mr-2" />
                   Browse Vehicles
                 </Button>
