@@ -25,7 +25,7 @@ export function Header() {
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center">
             <Link href="/">
-              <div className="text-2xl font-bold text-ev-blue flex items-center">
+              <div className="text-2xl font-bold text-ev-green flex items-center">
                 <Car className="mr-2" />
                 EVolution NEV
               </div>
@@ -39,8 +39,8 @@ export function Header() {
                 <NavigationMenuItem>
                   <Link href="/">
                     <NavigationMenuLink 
-                      className={`text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium transition-colors ${
-                        isActive('/') ? 'text-ev-blue' : ''
+                      className={`text-ev-green hover:text-ev-green px-3 py-2 text-sm font-medium transition-colors ${
+                        isActive('/') ? 'text-ev-green' : ''
                       }`}
                     >
                       Home
@@ -49,43 +49,43 @@ export function Header() {
                 </NavigationMenuItem>
 
                 <NavigationMenuItem>
-                  <NavigationMenuTrigger className="text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium">
+                  <NavigationMenuTrigger className="text-ev-green hover:text-ev-green px-3 py-2 text-sm font-medium">
                     Inventory
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
                     <div className="w-40 p-2">
                       <Link href="/inventory">
-                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
                           All Vehicles
                         </NavigationMenuLink>
                       </Link>
                       <Link href="/inventory?category=2-seater">
-                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
                           2 Seater
                         </NavigationMenuLink>
                       </Link>
                       <Link href="/inventory?category=4-seater">
-                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
                           4 Seater
                         </NavigationMenuLink>
                       </Link>
                       <Link href="/inventory?category=6-seater">
-                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
                           6 Seater
                         </NavigationMenuLink>
                       </Link>
                       <Link href="/inventory?category=8-seater">
-                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
                           8 Seater
                         </NavigationMenuLink>
                       </Link>
                       <Link href="/inventory?category=4x4-awd">
-                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
                           4X4 AWD
                         </NavigationMenuLink>
                       </Link>
                       <Link href="/inventory?category=utility">
-                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
                           Utility Vehicles
                         </NavigationMenuLink>
                       </Link>
@@ -96,8 +96,8 @@ export function Header() {
                 <NavigationMenuItem>
                   <Link href="/dealerships">
                     <NavigationMenuLink 
-                      className={`text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium transition-colors ${
-                        isActive('/dealerships') ? 'text-ev-blue' : ''
+                      className={`text-ev-green hover:text-ev-green px-3 py-2 text-sm font-medium transition-colors ${
+                        isActive('/dealerships') ? 'text-ev-green' : ''
                       }`}
                     >
                       Dealers
@@ -108,8 +108,8 @@ export function Header() {
                 <NavigationMenuItem>
                   <Link href="/financing">
                     <NavigationMenuLink 
-                      className={`text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium transition-colors ${
-                        isActive('/financing') ? 'text-ev-blue' : ''
+                      className={`text-ev-green hover:text-ev-green px-3 py-2 text-sm font-medium transition-colors ${
+                        isActive('/financing') ? 'text-ev-green' : ''
                       }`}
                     >
                       Financing
@@ -118,18 +118,18 @@ export function Header() {
                 </NavigationMenuItem>
 
                 <NavigationMenuItem>
-                  <NavigationMenuTrigger className="text-ev-dark hover:text-ev-blue px-3 py-2 text-sm font-medium">
+                  <NavigationMenuTrigger className="text-ev-green hover:text-ev-green px-3 py-2 text-sm font-medium">
                     Locations
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
                     <div className="w-48 p-2">
                       <Link href="/usa">
-                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
                           Nationwide
                         </NavigationMenuLink>
                       </Link>
                       <Link href="/states">
-                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-dark hover:bg-ev-light rounded">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
                           By State
                         </NavigationMenuLink>
                       </Link>
@@ -139,7 +139,7 @@ export function Header() {
 
                 <NavigationMenuItem>
                   <Link href="/contact">
-                    <Button className="bg-ev-blue text-white hover:bg-blue-700">
+                    <Button className="bg-ev-green text-white hover:bg-green-700">
                       <Phone className="w-4 h-4 mr-2" />
                       Contact
                     </Button>
@@ -160,32 +160,32 @@ export function Header() {
               <SheetContent side="right" className="w-80">
                 <div className="flex flex-col space-y-4 mt-8">
                   <Link href="/" onClick={() => setMobileMenuOpen(false)}>
-                    <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
+                    <div className="block px-3 py-2 text-base font-medium text-ev-green hover:text-ev-green">
                       Home
                     </div>
                   </Link>
                   <Link href="/inventory" onClick={() => setMobileMenuOpen(false)}>
-                    <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
+                    <div className="block px-3 py-2 text-base font-medium text-ev-green hover:text-ev-green">
                       Inventory
                     </div>
                   </Link>
                   <Link href="/dealerships" onClick={() => setMobileMenuOpen(false)}>
-                    <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
+                    <div className="block px-3 py-2 text-base font-medium text-ev-green hover:text-ev-green">
                       Dealers
                     </div>
                   </Link>
                   <Link href="/financing" onClick={() => setMobileMenuOpen(false)}>
-                    <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
+                    <div className="block px-3 py-2 text-base font-medium text-ev-green hover:text-ev-green">
                       Financing
                     </div>
                   </Link>
                   <Link href="/usa" onClick={() => setMobileMenuOpen(false)}>
-                    <div className="block px-3 py-2 text-base font-medium text-ev-dark hover:text-ev-blue">
+                    <div className="block px-3 py-2 text-base font-medium text-ev-green hover:text-ev-green">
                       Locations
                     </div>
                   </Link>
                   <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
-                    <Button className="bg-ev-blue text-white hover:bg-blue-700 w-full mt-4">
+                    <Button className="bg-ev-green text-white hover:bg-green-700 w-full mt-4">
                       Contact
                     </Button>
                   </Link>
