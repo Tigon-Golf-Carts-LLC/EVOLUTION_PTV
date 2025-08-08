@@ -749,7 +749,7 @@ export class MemStorage implements IStorage {
         category: "6-seater",
         series: "FORESTER",
         isAvailable: true,
-        isFeatured: false,
+        isFeatured: true,
         specifications: {
           power: {
             battery: "48V Lithium",
@@ -827,7 +827,7 @@ export class MemStorage implements IStorage {
         category: "utility",
         series: "TURFMAN",
         isAvailable: true,
-        isFeatured: false,
+        isFeatured: true,
         specifications: {
           power: {
             battery: "48V Lithium",
