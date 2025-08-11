@@ -77,7 +77,7 @@ export function Footer() {
             <h4 className="text-lg font-semibold mb-4">Popular Vehicles</h4>
             <ul className="space-y-2">
               <li>
-                <Link href="/vehicle/evolution-d6-max-gt4">
+                <Link href="/vehicle/evolution-d-max-gt4">
                   <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX GT4</div>
                 </Link>
               </li>
@@ -97,7 +97,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/inventory?category=d6-max">
+                <Link href="/inventory?series=D6-MAX">
                   <div className="text-gray-300 hover:text-ev-orange transition-colors">All D6 MAX Models</div>
                 </Link>
               </li>
