@@ -74,7 +74,7 @@ export class MemStorage implements IStorage {
             windshield: "Clear foldable, DOT certified",
             seating: "Luxury 2-tone seats",
             lights: "LED headlights",
-            assembly: "Dealerships USA",
+            assembly: "Dealership based",
             warranty: "8-year warranty"
           },
           capacity: {

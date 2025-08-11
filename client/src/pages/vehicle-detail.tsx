@@ -291,7 +291,7 @@ export default function VehicleDetail() {
                   <span className="font-semibold">{vehicle.specifications?.power?.controller || "Evolution AC Controller"}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-gray-600">Assembly</span>
+                  <span className="text-gray-600">Dealership based</span>
                   <span className="font-semibold text-ev-green">
                     {vehicle.specifications?.features?.assembly || "USA"}
                   </span>
