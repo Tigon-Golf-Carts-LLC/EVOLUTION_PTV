@@ -125,10 +125,10 @@ export default function StateDetail() {
                   <span className="text-6xl mr-4">{state.emoji}</span>
                   <div>
                     <h1 className="text-4xl lg:text-5xl font-bold">{state.name}</h1>
-                    <p className="text-xl text-gray-200 mt-2">Electric Vehicle Dealers</p>
+                    <p className="text-xl text-gray-300 mt-2">Electric Vehicle Dealers</p>
                   </div>
                 </div>
-                <p className="text-lg text-gray-200 max-w-3xl">
+                <p className="text-lg text-gray-300 max-w-3xl">
                   {state.description}
                 </p>
               </div>
@@ -153,7 +153,7 @@ export default function StateDetail() {
             <Card>
               <CardContent className="p-6 text-center">
                 <div className="text-3xl font-bold text-ev-green mb-2">
-                  {featuredVehicles.length}
+                  {vehicles?.length || 33}
                 </div>
                 <div className="text-gray-600">Vehicle Models</div>
               </CardContent>
