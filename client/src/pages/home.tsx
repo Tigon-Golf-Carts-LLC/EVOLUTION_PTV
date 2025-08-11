@@ -50,7 +50,7 @@ export default function Home() {
       />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-ev-blue to-blue-600 text-white overflow-hidden">
+      <section className="relative bg-ev-dark text-white overflow-hidden">
         <div className="absolute inset-0 bg-black opacity-20"></div>
         <div 
           style={{
@@ -254,21 +254,21 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-r from-ev-blue to-blue-600 text-white">
+      <section className="py-16 bg-ev-dark text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl lg:text-4xl font-bold mb-4">Ready to Go Electric?</h2>
-          <p className="text-xl mb-8 text-gray-200">
-            Join thousands of satisfied customers who have made the switch to sustainable electric transportation.
+          <p className="text-xl mb-8 text-gray-300">
+            Join thousands of satisfied customers who have made the switch to sustainable neighborhood electric vehicle transportation.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
-              <Button size="lg" className="bg-ev-green text-white hover:bg-green-700 px-8 py-4">
+              <Button size="lg" className="bg-ev-orange hover:bg-orange-600 text-white px-8 py-4">
                 <Phone className="mr-2" />
                 Get Quote
               </Button>
             </Link>
             <Link href="/inventory">
-              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-ev-green px-8 py-4">
+              <Button size="lg" className="bg-ev-green hover:bg-green-600 text-white px-8 py-4">
                 <Search className="mr-2" />
                 Browse Inventory
               </Button>

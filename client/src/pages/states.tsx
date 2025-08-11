@@ -213,14 +213,14 @@ export default function States() {
           )}
 
           {/* CTA Section */}
-          <div className="mt-16 bg-gradient-to-r from-ev-blue to-blue-600 rounded-xl p-8 text-center text-white">
-            <h2 className="text-2xl font-bold mb-4">Ready to Find Your Local Dealer?</h2>
-            <p className="text-lg mb-6 text-gray-200">
-              Contact our authorized dealers for expert service, genuine parts, and professional support.
+          <div className="mt-16 bg-ev-dark rounded-xl p-8 text-center">
+            <h2 className="text-2xl font-bold mb-4 text-white">Ready to Find Your Local Dealer?</h2>
+            <p className="text-lg mb-6 text-gray-300">
+              Contact our authorized neighborhood electric vehicle dealers for expert service, genuine parts, and professional support.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/dealerships">
-                <Button size="lg" className="bg-white text-ev-green hover:text-ev-orange border border-ev-green">
+                <Button size="lg" className="bg-ev-green hover:bg-green-600 text-white">
                   <Building2 className="w-4 h-4 mr-2" />
                   Find All Dealers
                 </Button>

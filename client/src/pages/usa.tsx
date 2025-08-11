@@ -74,14 +74,14 @@ export default function USA() {
 
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
-        <div className="bg-gradient-to-r from-ev-blue to-blue-600 text-white">
+        <div className="bg-ev-dark text-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
             <div className="text-center">
               <div className="flex items-center justify-center mb-6">
                 <Flag className="w-12 h-12 mr-4" />
                 <h1 className="text-4xl lg:text-6xl font-bold">EVolution Neighborhood Electric Vehicles USA</h1>
               </div>
-              <p className="text-xl lg:text-2xl text-gray-200 max-w-4xl mx-auto leading-relaxed">
+              <p className="text-xl lg:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
                 Leading America's neighborhood electric vehicle revolution with premium EVolution NEVs 
                 available coast to coast across all 50 states.
               </p>
@@ -268,24 +268,24 @@ export default function USA() {
               </CardHeader>
               <CardContent className="p-8">
                 <div className="text-center">
-                  <div className="bg-gradient-to-r from-ev-blue to-blue-600 text-white rounded-lg p-8 mb-6">
+                  <div className="bg-ev-dark text-white rounded-lg p-8 mb-6">
                     <h3 className="text-2xl font-bold mb-4">Coast-to-Coast Coverage</h3>
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
                       <div>
                         <div className="text-xl font-bold">West Coast</div>
-                        <div className="text-sm opacity-90">CA, OR, WA, AK, HI</div>
+                        <div className="text-sm text-gray-300">CA, OR, WA, AK, HI</div>
                       </div>
                       <div>
                         <div className="text-xl font-bold">Southwest</div>
-                        <div className="text-sm opacity-90">AZ, NV, NM, TX, UT</div>
+                        <div className="text-sm text-gray-300">AZ, NV, NM, TX, UT</div>
                       </div>
                       <div>
                         <div className="text-xl font-bold">Midwest</div>
-                        <div className="text-sm opacity-90">IL, IN, IA, MI, OH</div>
+                        <div className="text-sm text-gray-300">IL, IN, IA, MI, OH</div>
                       </div>
                       <div>
                         <div className="text-xl font-bold">East Coast</div>
-                        <div className="text-sm opacity-90">NY, FL, NC, VA, ME</div>
+                        <div className="text-sm text-gray-300">NY, FL, NC, VA, ME</div>
                       </div>
                     </div>
                   </div>
@@ -301,10 +301,10 @@ export default function USA() {
           </div>
 
           {/* CTA Section */}
-          <div className="bg-gradient-to-r from-ev-blue to-blue-600 rounded-xl p-12 text-center text-white">
-            <h2 className="text-3xl font-bold mb-4">Join America's Electric Revolution</h2>
-            <p className="text-xl mb-8 text-gray-200 max-w-3xl mx-auto">
-              Ready to experience the future of transportation? Find your local EVolution dealer 
+          <div className="bg-ev-dark rounded-xl p-12 text-center">
+            <h2 className="text-3xl font-bold mb-4 text-white">Join America's Electric Revolution</h2>
+            <p className="text-xl mb-8 text-gray-300 max-w-3xl mx-auto">
+              Ready to experience the future of transportation? Find your local EVolution neighborhood electric vehicle dealer 
               and discover why thousands of Americans have chosen electric mobility.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

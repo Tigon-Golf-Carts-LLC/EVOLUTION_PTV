@@ -110,7 +110,7 @@ export default function StateDetail() {
         </div>
 
         {/* Header */}
-        <div className="bg-gradient-to-r from-ev-blue to-blue-600 text-white">
+        <div className="bg-ev-dark text-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <Link href="/states">
               <Button variant="ghost" className="mb-6 text-white hover:bg-white/20">
@@ -307,20 +307,20 @@ export default function StateDetail() {
           </div>
 
           {/* CTA Section */}
-          <div className="bg-gradient-to-r from-ev-blue to-blue-600 rounded-xl p-8 text-center text-white">
-            <h2 className="text-2xl font-bold mb-4">Ready to Go Electric in {state.name}?</h2>
-            <p className="text-lg mb-6 text-gray-200">
-              Contact our {state.name} dealers for expert advice and personalized service.
+          <div className="bg-ev-dark rounded-xl p-8 text-center">
+            <h2 className="text-2xl font-bold mb-4 text-white">Ready to Go Electric in {state.name}?</h2>
+            <p className="text-lg mb-6 text-gray-300">
+              Contact our {state.name} neighborhood electric vehicle dealers for expert advice and personalized service.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-ev-green hover:bg-green-700">
+                <Button size="lg" className="bg-ev-orange hover:bg-orange-600 text-white">
                   <Phone className="w-4 h-4 mr-2" />
                   Contact Dealer
                 </Button>
               </Link>
               <Link href="/inventory">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-ev-green">
+                <Button size="lg" className="bg-ev-green hover:bg-green-600 text-white">
                   <Car className="w-4 h-4 mr-2" />
                   Browse Vehicles
                 </Button>
