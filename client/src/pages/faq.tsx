@@ -11,26 +11,42 @@ export default function FAQ() {
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "What is an Evolution Medium Speed Vehicle (MSV)?",
+        "name": "What is an EVolution Medium Speed Vehicle (MSV)?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "An Evolution MSV is a fully electric, medium-speed vehicle designed for urban roads and communities with street-legal certification for areas with posted speed limits of 45mph or lower."
+          "text": "An EVolution MSV is an eco-friendly electric vehicle designed for medium-speed travel. These vehicles are perfect for local roads and community use."
         }
       },
       {
         "@type": "Question", 
-        "name": "How far can I drive on a full charge?",
+        "name": "How fast can EVolution MSVs go?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Depending on your battery pack, Evolution MSVs often offer a range between 25 to 75 miles per charge based on model, terrain, and driving conditions."
+          "text": "These vehicles typically reach speeds of 20–25mph, making them ideal for neighborhood and community road use."
         }
       },
       {
         "@type": "Question",
-        "name": "How long does it take to charge an Evolution MSV?",
+        "name": "Are EVolution MSVs street legal?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Charging typically takes about 6-8 hours using a standard household outlet with smart charging technology for optimal battery life."
+          "text": "EVolution MSVs are street legal on many local and community roads, providing safe and legal transportation for your daily needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How far can an MSV travel on a charge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ranges vary by model—up to 60 miles per charge depending on terrain, load, and driving conditions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long is the charging time?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Charging generally takes 6–8 hours using a standard household outlet with included charging equipment."
         }
       }
     ],

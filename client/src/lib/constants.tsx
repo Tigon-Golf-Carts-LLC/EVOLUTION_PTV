@@ -53,43 +53,103 @@ export const US_STATES = [
 
 export const FAQ_DATA = [
   {
-    question: "What is an Evolution Medium Speed Vehicle (MSV)?",
-    answer: "An Evolution Medium Speed Vehicle is a fully electric, medium-speed vehicle designed for urban roads and community use. These vehicles are street-legal under federal guidelines with a maximum speed of 45mph and are equipped with features that allow navigation in neighborhoods, urban areas, and commercial districts."
+    question: "What is an EVolution Medium Speed Vehicle (MSV)?",
+    answer: "An EVolution MSV is an eco-friendly electric vehicle designed for medium-speed travel. These vehicles are perfect for local roads and community use."
   },
   {
-    question: "Are Evolution MSVs street legal?",
-    answer: "Yes, most Evolution MSVs come with all required safety features such as headlights, taillights, turn signals, mirrors, seat belts, and VIN numbers, making them street legal in areas where posted speed limits are 45mph or lower."
+    question: "How fast can EVolution MSVs go?",
+    answer: "These vehicles typically reach speeds of 20–25mph, making them ideal for neighborhood and community road use."
   },
   {
-    question: "How far can I drive on a full charge?",
-    answer: "Depending on the battery pack, load, and terrain, the range can be as low as 25 miles or as high as 60-75 miles on a full charge for Evolution MSVs. Factors such as model, battery type, and driving conditions affect this range."
+    question: "Are EVolution MSVs street legal?",
+    answer: "EVolution MSVs are street legal on many local and community roads, providing safe and legal transportation for your daily needs."
   },
   {
-    question: "How long does it take to charge an Evolution MSV?",
-    answer: "Charging typically takes about 6-8 hours using a standard 110V household outlet. Some models feature smart chargers for faster and more reliable charging."
+    question: "What road types are MSVs allowed on?",
+    answer: "They may be operated on roads with posted speed limits of 35mph or less, perfect for residential areas and local communities."
   },
   {
-    question: "What sets Evolution MSVs apart?",
-    answer: "Evolution MSVs feature lithium-ion batteries (standard across their models), street-legal safety features (LED lights, seat belts, turn signals), modern tech (digital dashboards, Bluetooth, touch-screen controls), customization options (paint color, seat materials, accessories), and eco-friendly operation with zero emissions."
+    question: "What makes MSVs different from Low Speed Vehicles (LSVs)?",
+    answer: "MSVs offer higher speeds and enhanced safety features compared to LSVs, providing better performance for medium-speed applications."
   },
   {
-    question: "Can I customize my Evolution MSV?",
-    answer: "Yes, customization options include paint schemes, seat materials, wheel types, storage accessories, and tech upgrades like sound systems and touchscreens."
+    question: "What safety features do EVolution MSVs provide?",
+    answer: "Standard features include seat belts, hydraulic brakes, mirrors, LED lights, and other essential safety equipment for secure operation."
   },
   {
-    question: "What type of terrain can Evolution MSVs handle?",
-    answer: "Standard models are suitable for flat ground and paved roads. However, Evolution also offers lifted models with off-road tires for hilly or rough terrains, making them versatile for both urban and outdoor environments."
+    question: "Are MSVs electric or gas-powered?",
+    answer: "All EVolution MSVs are fully electric, providing zero-emission transportation with advanced electric powertrains."
   },
   {
-    question: "Are Evolution MSVs reliable?",
-    answer: "Evolution MSVs are known for their reliability and durability. They use high-quality materials, feature advanced safety measures, and undergo thorough quality control during manufacturing."
+    question: "How far can an MSV travel on a charge?",
+    answer: "Ranges vary by model—up to 60 miles per charge depending on terrain, load, and driving conditions."
   },
   {
-    question: "What maintenance is required for Evolution MSVs?",
-    answer: "Maintenance is minimal compared to gas-powered carts. Key tasks include battery care, brake checks, regular cleaning, and occasional software updates if equipped with digital controls."
+    question: "How long is the charging time?",
+    answer: "Charging generally takes 6–8 hours using a standard household outlet with included charging equipment."
   },
   {
-    question: "Are Evolution MSVs environmentally friendly?",
-    answer: "Yes, they produce zero emissions and are considered eco-friendly. They are a preferred choice in gated communities, resorts, and urban areas concerned with environmental impact."
+    question: "Can I customize my EVolution MSV?",
+    answer: "Yes, customization options include paint colors, seating configurations, wheel options, and technology upgrades to suit your preferences."
+  },
+  {
+    question: "Are there different models of EVolution MSVs?",
+    answer: "Multiple models are available to suit various needs, from 2-seater to 8-seater configurations and utility vehicles."
+  },
+  {
+    question: "How do I find local dealerships?",
+    answer: "Use our dealer locator to find authorized EVolution dealerships in your area for sales, service, and support."
+  },
+  {
+    question: "Is warranty available for MSVs?",
+    answer: "Multi-year warranties are provided on batteries and other components, ensuring peace of mind with your purchase."
+  },
+  {
+    question: "What seating options do MSVs offer?",
+    answer: "Seating ranges from two to eight passengers, with various configurations available to meet your transportation needs."
+  },
+  {
+    question: "Do MSVs support entertainment systems?",
+    answer: "Many models feature Bluetooth connectivity and speaker systems for entertainment during your travels."
+  },
+  {
+    question: "Can I operate an MSV at night?",
+    answer: "Yes, all models come with standard LED headlights and taillights for safe night driving."
+  },
+  {
+    question: "Are MSVs suitable for campus and resort use?",
+    answer: "Perfect for short-range resort, campus, and community travel with quiet, eco-friendly operation."
+  },
+  {
+    question: "Do MSVs require regular maintenance?",
+    answer: "Maintenance is minimal—focus on battery care, basic servicing, and regular cleaning for optimal performance."
+  },
+  {
+    question: "Is financing available for purchase?",
+    answer: "Many authorized dealers offer financing plans to help make your EVolution MSV purchase more affordable."
+  },
+  {
+    question: "Are MSVs environmentally friendly?",
+    answer: "They produce zero emissions and are highly energy-efficient, making them an excellent eco-friendly transportation choice."
+  },
+  {
+    question: "How do I register my MSV?",
+    answer: "Registration requirements vary by state. Contact your local DMV or dealer for specific registration information in your area."
+  },
+  {
+    question: "Can MSVs tow or haul cargo?",
+    answer: "Some models feature cargo beds and towing capabilities for utility work and cargo transportation needs."
+  },
+  {
+    question: "What are common accessories for MSVs?",
+    answer: "Popular accessories include storage solutions, technology upgrades, weather protection, and performance enhancements."
+  },
+  {
+    question: "Are MSVs allowed on highways?",
+    answer: "Most states restrict MSVs to non-highway roads with appropriate speed limits. Check local regulations for specific requirements."
+  },
+  {
+    question: "How do I contact customer service?",
+    answer: "Customer support is available via phone at 1-844-844-6638, email, or through our website contact form for assistance."
   }
 ];
