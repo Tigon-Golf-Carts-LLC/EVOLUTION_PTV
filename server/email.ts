@@ -1,13 +1,25 @@
-import { MailService } from '@sendgrid/mail';
+import nodemailer from 'nodemailer';
 
-if (!process.env.SENDGRID_API_KEY) {
-  console.warn("SENDGRID_API_KEY environment variable not set");
-}
+// Create SMTP transporter
+const createTransporter = () => {
+  // Default configuration for common email providers
+  const emailConfig = {
+    host: process.env.SMTP_HOST || 'smtp.gmail.com',
+    port: parseInt(process.env.SMTP_PORT || '587'),
+    secure: process.env.SMTP_SECURE === 'true', // true for 465, false for other ports
+    auth: {
+      user: process.env.SMTP_USER, // Your email
+      pass: process.env.SMTP_PASS, // Your email password or app password
+    },
+  };
 
-const mailService = new MailService();
-if (process.env.SENDGRID_API_KEY) {
-  mailService.setApiKey(process.env.SENDGRID_API_KEY);
-}
+  if (!process.env.SMTP_USER || !process.env.SMTP_PASS) {
+    console.warn("SMTP_USER and SMTP_PASS environment variables not set");
+    return null;
+  }
+
+  return nodemailer.createTransporter(emailConfig);
+};
 
 interface ContactFormData {
   name: string;
@@ -40,14 +52,15 @@ interface DealershipApplicationData {
 
 export async function sendContactEmail(data: ContactFormData): Promise<boolean> {
   try {
-    if (!process.env.SENDGRID_API_KEY) {
-      console.error('SendGrid API key not configured');
+    const transporter = createTransporter();
+    if (!transporter) {
+      console.error('Email transporter not configured');
       return false;
     }
 
-    const msg = {
+    const mailOptions = {
+      from: `"EVolution NEV Website" <${process.env.SMTP_USER}>`,
       to: 'sales@tigongolfcarts.com',
-      from: 'noreply@evolutionnev.com', // This needs to be a verified sender domain
       replyTo: data.email,
       subject: data.subject || `Contact Form Submission from ${data.name}`,
       html: `
@@ -99,24 +112,25 @@ Please respond directly to ${data.email}
       `
     };
 
-    await mailService.send(msg);
+    await transporter.sendMail(mailOptions);
     return true;
   } catch (error) {
-    console.error('SendGrid email error:', error);
+    console.error('Email sending error:', error);
     return false;
   }
 }
 
 export async function sendVehicleInquiryEmail(data: VehicleInquiryData): Promise<boolean> {
   try {
-    if (!process.env.SENDGRID_API_KEY) {
-      console.error('SendGrid API key not configured');
+    const transporter = createTransporter();
+    if (!transporter) {
+      console.error('Email transporter not configured');
       return false;
     }
 
-    const msg = {
+    const mailOptions = {
+      from: `"EVolution NEV Website" <${process.env.SMTP_USER}>`,
       to: 'sales@tigongolfcarts.com',
-      from: 'noreply@evolutionnev.com',
       replyTo: data.email,
       subject: `Vehicle Inquiry: ${data.vehicleName} - ${data.name}`,
       html: `
@@ -177,24 +191,25 @@ Please respond directly to ${data.email}
       `
     };
 
-    await mailService.send(msg);
+    await transporter.sendMail(mailOptions);
     return true;
   } catch (error) {
-    console.error('SendGrid email error:', error);
+    console.error('Email sending error:', error);
     return false;
   }
 }
 
 export async function sendDealershipApplicationEmail(data: DealershipApplicationData): Promise<boolean> {
   try {
-    if (!process.env.SENDGRID_API_KEY) {
-      console.error('SendGrid API key not configured');
+    const transporter = createTransporter();
+    if (!transporter) {
+      console.error('Email transporter not configured');
       return false;
     }
 
-    const msg = {
+    const mailOptions = {
+      from: `"EVolution NEV Website" <${process.env.SMTP_USER}>`,
       to: 'sales@tigongolfcarts.com',
-      from: 'noreply@evolutionnev.com',
       replyTo: data.email,
       subject: `Dealership Application: ${data.businessName} - ${data.city}, ${data.state}`,
       html: `
@@ -275,10 +290,10 @@ Please respond directly to ${data.email}
       `
     };
 
-    await mailService.send(msg);
+    await transporter.sendMail(mailOptions);
     return true;
   } catch (error) {
-    console.error('SendGrid email error:', error);
+    console.error('Email sending error:', error);
     return false;
   }
 }
