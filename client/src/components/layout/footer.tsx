@@ -105,7 +105,7 @@ export function Footer() {
             <ul className="space-y-2">
               <li className="text-gray-300 flex items-center">
                 <Phone className="w-4 h-4 mr-2" />
-                1-800-EVOLUTION
+                1-844-844-6638
               </li>
               <li className="text-gray-300 flex items-center">
                 <Mail className="w-4 h-4 mr-2" />

@@ -294,7 +294,7 @@ export default function TermsOfService() {
               <div className="bg-ev-light p-4 rounded-lg space-y-2">
                 <div><strong>EVolution Neighborhood Electric Vehicles</strong></div>
                 <div>Email: legal@evolutionnev.com</div>
-                <div>Phone: 1-800-EVOLUTION</div>
+                <div>Phone: 1-844-844-6638</div>
                 <div>Mail: Legal Department, EVolution NEV, United States</div>
               </div>
             </CardContent>

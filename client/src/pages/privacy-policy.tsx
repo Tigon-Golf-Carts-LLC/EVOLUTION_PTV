@@ -264,7 +264,7 @@ export default function PrivacyPolicy() {
               <div className="bg-ev-light p-4 rounded-lg space-y-2">
                 <div><strong>EVolution Neighborhood Electric Vehicles</strong></div>
                 <div>Email: privacy@evolutionnev.com</div>
-                <div>Phone: 1-800-EVOLUTION</div>
+                <div>Phone: 1-844-844-6638</div>
                 <div>Mail: Privacy Officer, EVolution NEV, United States</div>
               </div>
             </CardContent>

@@ -290,8 +290,8 @@ export default function Contact() {
                     <Phone className="w-5 h-5 text-ev-blue" />
                     <div>
                       <div className="font-semibold">Phone</div>
-                      <a href="tel:+1-800-EVOLUTION" className="text-gray-600 hover:text-ev-blue">
-                        1-800-EVOLUTION
+                      <a href="tel:1-844-844-6638" className="text-gray-600 hover:text-ev-blue">
+                        1-844-844-6638
                       </a>
                     </div>
                   </div>
@@ -358,7 +358,7 @@ export default function Contact() {
                   <Button 
                     variant="outline" 
                     className="w-full justify-start"
-                    onClick={() => window.location.href = "tel:+1-800-EVOLUTION"}
+                    onClick={() => window.location.href = "tel:1-844-844-6638"}
                   >
                     <Phone className="w-4 h-4 mr-2" />
                     Call Sales Team

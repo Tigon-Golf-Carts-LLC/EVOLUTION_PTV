@@ -71,16 +71,18 @@ export default function Home() {
                 Discover premium neighborhood electric vehicles designed for sustainable urban living and eco-conscious communities across America.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
+                <Button 
+                  size="lg" 
+                  className="bg-white text-ev-green hover:bg-ev-orange hover:text-white text-lg px-8 py-4 border-2 border-white"
+                  onClick={() => window.location.href = 'tel:1-844-844-6638'}
+                >
+                  <Phone className="mr-2" />
+                  Call Now
+                </Button>
                 <Link href="/inventory">
-                  <Button size="lg" className="bg-white text-ev-green hover:bg-ev-orange hover:text-white text-lg px-8 py-4 border-2 border-white">
+                  <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-ev-green text-lg px-8 py-4">
                     <Car className="mr-2" />
                     Browse Inventory
-                  </Button>
-                </Link>
-                <Link href="/dealerships">
-                  <Button size="lg" variant="outline" className="border-2 border-white text-ev-green hover:bg-ev-orange hover:text-white hover:border-ev-orange text-lg px-8 py-4">
-                    <MapPin className="mr-2" />
-                    Find Dealers
                   </Button>
                 </Link>
               </div>

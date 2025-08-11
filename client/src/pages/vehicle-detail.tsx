@@ -175,12 +175,14 @@ export default function VehicleDetail() {
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <Link href="/contact">
-                    <Button size="lg" className="bg-ev-green hover:bg-green-700 flex-1">
-                      <Phone className="w-4 h-4 mr-2" />
-                      Request Quote
-                    </Button>
-                  </Link>
+                  <Button 
+                    size="lg" 
+                    className="bg-white text-ev-green hover:bg-ev-orange hover:text-white border border-ev-green hover:border-ev-orange flex-1"
+                    onClick={() => window.location.href = 'tel:1-844-844-6638'}
+                  >
+                    <Phone className="w-4 h-4 mr-2" />
+                    Request Quote
+                  </Button>
                   <Link href="/dealerships">
                     <Button size="lg" variant="outline" className="flex-1">
                       <MapPin className="w-4 h-4 mr-2" />
