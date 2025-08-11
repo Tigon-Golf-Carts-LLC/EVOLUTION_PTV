@@ -262,7 +262,7 @@ export default function Contact() {
                       <Button 
                         type="submit" 
                         size="lg" 
-                        className="w-full bg-ev-green hover:bg-green-700"
+                        className="w-full bg-white text-ev-green hover:text-ev-orange border border-ev-green"
                         disabled={isSubmitting}
                       >
                         {isSubmitting ? (
@@ -339,7 +339,7 @@ export default function Contact() {
                 <CardContent className="space-y-3">
                   <Button 
                     variant="outline" 
-                    className="w-full justify-start"
+                    className="w-full justify-start text-ev-green hover:text-ev-orange border-ev-green"
                     onClick={() => window.location.href = "/dealerships"}
                   >
                     <Building2 className="w-4 h-4 mr-2" />
@@ -348,7 +348,7 @@ export default function Contact() {
                   
                   <Button 
                     variant="outline" 
-                    className="w-full justify-start"
+                    className="w-full justify-start text-ev-green hover:text-ev-orange border-ev-green"
                     onClick={() => window.location.href = "/inventory"}
                   >
                     <Car className="w-4 h-4 mr-2" />
@@ -357,7 +357,7 @@ export default function Contact() {
                   
                   <Button 
                     variant="outline" 
-                    className="w-full justify-start"
+                    className="w-full justify-start text-ev-green hover:text-ev-orange border-ev-green"
                     onClick={() => window.location.href = "tel:1-844-844-6638"}
                   >
                     <Phone className="w-4 h-4 mr-2" />

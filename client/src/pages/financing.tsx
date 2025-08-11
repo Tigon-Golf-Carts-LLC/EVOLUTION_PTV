@@ -340,7 +340,7 @@ export default function Financing() {
 
                   <Button 
                     onClick={calculateFinancingOptions} 
-                    className="w-full bg-ev-blue hover:bg-blue-700"
+                    className="w-full bg-white text-ev-green hover:text-ev-orange border border-ev-green"
                     disabled={isCalculating}
                   >
                     {isCalculating ? (

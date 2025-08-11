@@ -73,14 +73,14 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button 
                   size="lg" 
-                  className="bg-white text-ev-green hover:bg-ev-orange hover:text-white text-lg px-8 py-4 border-2 border-white"
+                  className="bg-white text-ev-green hover:text-ev-orange text-lg px-8 py-4 border-2 border-white"
                   onClick={() => window.location.href = 'tel:1-844-844-6638'}
                 >
                   <Phone className="mr-2" />
                   Call Now
                 </Button>
                 <Link href="/inventory">
-                  <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-ev-green text-lg px-8 py-4">
+                  <Button size="lg" variant="outline" className="border-2 border-white text-ev-green hover:text-ev-orange text-lg px-8 py-4">
                     <Car className="mr-2" />
                     Browse Inventory
                   </Button>
@@ -124,7 +124,7 @@ export default function Home() {
 
           <div className="text-center mt-12">
             <Link href="/inventory">
-              <Button size="lg" className="bg-ev-green text-white hover:bg-green-700 px-8 py-4">
+              <Button size="lg" className="bg-white text-ev-green hover:text-ev-orange border border-ev-green px-8 py-4">
                 <Car className="mr-2" />
                 View All Inventory
               </Button>

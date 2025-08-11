@@ -54,7 +54,7 @@ export function VehicleCard({ vehicle }: VehicleCardProps) {
         </div>
         
         <Link href={`/inventory/${vehicle.slug}`}>
-          <Button className="w-full bg-white text-ev-green hover:bg-ev-orange hover:text-white border border-ev-green hover:border-ev-orange">
+          <Button className="w-full bg-white text-ev-green hover:text-ev-orange border border-ev-green">
             View Details
           </Button>
         </Link>

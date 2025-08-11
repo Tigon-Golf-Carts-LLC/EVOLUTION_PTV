@@ -247,7 +247,7 @@ export default function StateDetail() {
                           )}
                           <Button 
                             size="sm"
-                            className="flex-1 bg-ev-green hover:bg-green-700"
+                            className="flex-1 bg-white text-ev-green hover:text-ev-orange border border-ev-green"
                             onClick={() => {
                               window.location.href = `tel:${dealership.phone}`;
                             }}

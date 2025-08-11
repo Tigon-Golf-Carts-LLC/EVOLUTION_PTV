@@ -139,6 +139,7 @@ export default function Inventory() {
 
                 <Button 
                   variant="outline" 
+                  className="text-ev-green hover:text-ev-orange border-ev-green"
                   onClick={() => {
                     setSearchTerm("");
                     setCategoryFilter("all");

@@ -141,7 +141,7 @@ export default function States() {
               </p>
               <Button 
                 onClick={() => setSearchTerm("")}
-                className="bg-white text-ev-green hover:bg-ev-orange hover:text-white border border-ev-green hover:border-ev-orange"
+                className="bg-white text-ev-green hover:text-ev-orange border border-ev-green"
               >
                 View All States
               </Button>
@@ -220,13 +220,13 @@ export default function States() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/dealerships">
-                <Button size="lg" className="bg-ev-orange hover:bg-orange-600">
+                <Button size="lg" className="bg-white text-ev-green hover:text-ev-orange border border-ev-green">
                   <Building2 className="w-4 h-4 mr-2" />
                   Find All Dealers
                 </Button>
               </Link>
               <Link href="/usa">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-ev-blue">
+                <Button size="lg" variant="outline" className="border-white text-ev-green hover:text-ev-orange">
                   <MapPin className="w-4 h-4 mr-2" />
                   National Coverage
                 </Button>
