@@ -67,38 +67,38 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Popular States */}
+          {/* Popular Vehicles */}
           <div>
-            <h4 className="text-lg font-semibold mb-4">Popular States</h4>
+            <h4 className="text-lg font-semibold mb-4">Popular Vehicles</h4>
             <ul className="space-y-2">
               <li>
-                <Link href="/states/california">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">California Dealers</div>
+                <Link href="/vehicle/evolution-d6-max-gt4">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX GT4</div>
                 </Link>
               </li>
               <li>
-                <Link href="/states/texas">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Texas Dealers</div>
+                <Link href="/vehicle/evolution-d6-max-gt6">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX GT6</div>
                 </Link>
               </li>
               <li>
-                <Link href="/states/florida">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Florida Dealers</div>
+                <Link href="/vehicle/evolution-d6-max-xt4">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX XT4</div>
                 </Link>
               </li>
               <li>
-                <Link href="/states/new-york">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">New York Dealers</div>
+                <Link href="/vehicle/evolution-d6-max-xt6">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX XT6</div>
                 </Link>
               </li>
               <li>
-                <Link href="/states/arizona">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Arizona Dealers</div>
+                <Link href="/inventory?category=d6-max">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">All D6 MAX Models</div>
                 </Link>
               </li>
               <li>
-                <Link href="/states">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">All States</div>
+                <Link href="/inventory">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">View All Vehicles</div>
                 </Link>
               </li>
             </ul>
