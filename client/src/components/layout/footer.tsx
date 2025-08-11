@@ -84,22 +84,22 @@ export function Footer() {
             <h4 className="text-lg font-semibold mb-4">Popular Vehicles</h4>
             <ul className="space-y-2">
               <li>
-                <Link href="/vehicle/evolution-d-max-gt4">
+                <Link href="/inventory/evolution-d-max-gt4">
                   <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX GT4</div>
                 </Link>
               </li>
               <li>
-                <Link href="/vehicle/evolution-d6-max-gt6">
+                <Link href="/inventory/evolution-d6-max-gt6">
                   <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX GT6</div>
                 </Link>
               </li>
               <li>
-                <Link href="/vehicle/evolution-d6-max-xt4">
+                <Link href="/inventory/evolution-d6-max-xt4">
                   <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX XT4</div>
                 </Link>
               </li>
               <li>
-                <Link href="/vehicle/evolution-d6-max-xt6">
+                <Link href="/inventory/evolution-d6-max-xt6">
                   <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX XT6</div>
                 </Link>
               </li>
