@@ -104,7 +104,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/inventory?series=D6-MAX">
+                <Link href="/inventory?search=d6%20max">
                   <div className="text-gray-300 hover:text-ev-orange transition-colors">All D6 MAX Models</div>
                 </Link>
               </li>
