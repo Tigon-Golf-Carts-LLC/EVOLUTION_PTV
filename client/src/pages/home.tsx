@@ -8,7 +8,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { FAQ_DATA } from "@/lib/constants";
 import { Leaf, DollarSign, Shield, MapPin, Car, Phone, Search } from "lucide-react";
-import heroBackgroundImage from "@assets/40361f73-dee7-4fd5-a658-bac851e05611_1754925271643.png";
+const heroBackgroundImage = "/images/40361f73-dee7-4fd5-a658-bac851e05611_1754925271643.png";
 
 export default function Home() {
   const { data: featuredVehicles, isLoading: vehiclesLoading } = useQuery<Vehicle[]>({
@@ -27,7 +27,7 @@ export default function Home() {
     "name": "EVolution Neighborhood Electric Vehicles",
     "alternateName": "EVolution NEV",
     "url": "https://evolutionnev.com",
-    "logo": "https://evolutionnev.com/attached_assets/EVOLUTIONNEV_1754933377350.png",
+    "logo": "https://evolutionnev.com/images/EVOLUTIONNEV_1754933377350.png",
     "description": "Premier dealership network specializing in neighborhood electric vehicles (NEV) and low speed vehicles (LSV). Offering eco-friendly transportation solutions across all 50 US states.",
     "slogan": "Premium Neighborhood Electric Vehicles for Sustainable Communities",
     "address": {

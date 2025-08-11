@@ -1,5 +1,4 @@
 import { Helmet } from "react-helmet-async";
-import evolutionLogo from "@assets/EVOLUTIONNEV_1754933377350.png";
 
 interface SEOHeadProps {
   title: string;
@@ -24,6 +23,7 @@ export function SEOHead({
 }: SEOHeadProps) {
   const siteUrl = "https://evolutionnev.com";
   const fullCanonical = canonical ? `${siteUrl}${canonical}` : siteUrl;
+  const evolutionLogo = "/images/EVOLUTIONNEV_1754933377350.png";
   const defaultOgImage = `${siteUrl}${evolutionLogo}`;
   const fullOgImage = ogImage ? (ogImage.startsWith("http") ? ogImage : `${siteUrl}${ogImage}`) : defaultOgImage;
 
