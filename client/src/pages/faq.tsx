@@ -5,16 +5,16 @@ export default function FAQ() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "name": "Frequently Asked Questions - EVolution NEV",
-    "description": "Comprehensive FAQ about Evolution Neighborhood Electric Vehicles including range, charging, maintenance, safety, and customization.",
-    "url": "https://evolutionnev.com/faq",
+    "name": "Frequently Asked Questions - EVolution MSV",
+    "description": "Comprehensive FAQ about Evolution Medium Speed Vehicles including range, charging, maintenance, safety, and customization.",
+    "url": "https://evolutionmsv.com/faq",
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "What is an Evolution Neighborhood Vehicle (NEV)?",
+        "name": "What is an Evolution Medium Speed Vehicle (MSV)?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "An Evolution NEV is a fully electric, low-speed vehicle designed for local roads and communities with street-legal certification for areas with posted speed limits of 35mph or lower."
+          "text": "An Evolution MSV is a fully electric, medium-speed vehicle designed for urban roads and communities with street-legal certification for areas with posted speed limits of 45mph or lower."
         }
       },
       {
@@ -22,12 +22,12 @@ export default function FAQ() {
         "name": "How far can I drive on a full charge?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Depending on your battery pack, Evolution NEVs often offer a range between 25 to 75 miles per charge based on model, terrain, and driving conditions."
+          "text": "Depending on your battery pack, Evolution MSVs often offer a range between 25 to 75 miles per charge based on model, terrain, and driving conditions."
         }
       },
       {
         "@type": "Question",
-        "name": "How long does it take to charge an Evolution NEV?",
+        "name": "How long does it take to charge an Evolution MSV?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Charging typically takes about 6-8 hours using a standard household outlet with smart charging technology for optimal battery life."
@@ -36,8 +36,8 @@ export default function FAQ() {
     ],
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution NEV",
-      "url": "https://evolutionnev.com"
+      "name": "EVolution MSV",
+      "url": "https://evolutionmsv.com"
     },
     "publisher": {
       "@type": "Organization",

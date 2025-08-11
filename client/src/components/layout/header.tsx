@@ -11,7 +11,7 @@ import {
   NavigationMenuTrigger 
 } from "@/components/ui/navigation-menu";
 import { Menu, ChevronDown, Car, MapPin, Phone } from "lucide-react";
-const evolutionLogo = "/images/EVOLUTIONNEV_1754933377350.png";
+const evolutionLogo = "/attached_assets/EVOLUTIONMSV_1754940244107.png";
 
 export function Header() {
   const [location] = useLocation();
@@ -29,11 +29,11 @@ export function Header() {
               <div className="flex items-center">
                 <img 
                   src={evolutionLogo} 
-                  alt="EVOLUTION NEV - Neighborhood Electric Vehicles" 
+                  alt="EVOLUTION MSV - Medium Speed Vehicles" 
                   className="h-12 w-auto mr-3"
                 />
                 <div className="text-2xl font-bold text-ev-green">
-                  EVOLUTION NEV
+                  EVOLUTION MSV
                 </div>
               </div>
             </Link>

@@ -44,7 +44,7 @@ export default function Inventory() {
     "@context": "https://schema.org",
     "@type": "ItemList",
     "name": "EVolution Electric Vehicle Inventory",
-    "description": "Complete inventory of EVolution neighborhood electric vehicles",
+    "description": "Complete inventory of EVolution medium speed vehicles",
     "numberOfItems": filteredVehicles.length,
     "itemListElement": filteredVehicles.map((vehicle, index) => ({
       "@type": "ListItem",
@@ -65,11 +65,11 @@ export default function Inventory() {
   return (
     <>
       <SEOHead
-        title="Neighborhood Electric Vehicle Inventory | EVolution NEV - Browse All Models"
-        description="Browse our complete inventory of EVolution neighborhood electric vehicles. Find the perfect eco-friendly NEV for your needs with detailed specifications and pricing."
-        keywords="neighborhood electric vehicle inventory, NEV models, electric car catalog, neighborhood electric vehicles for sale"
+        title="Medium Speed Vehicle Inventory | EVolution MSV - Browse All Models"
+        description="Browse our complete inventory of EVolution medium speed vehicles. Find the perfect eco-friendly MSV for your needs with detailed specifications and pricing."
+        keywords="medium speed vehicle inventory, MSV models, electric car catalog, medium speed vehicles for sale"
         structuredData={structuredData}
-        canonical="https://evolutionnev.com/inventory"
+        canonical="https://evolutionmsv.com/inventory"
       />
 
       <div className="min-h-screen bg-gray-50">
@@ -80,10 +80,10 @@ export default function Inventory() {
               <div>
                 <h1 className="text-3xl font-bold text-ev-dark flex items-center">
                   <Car className="mr-3" />
-                  Neighborhood Electric Vehicle Inventory
+                  Medium Speed Vehicle Inventory
                 </h1>
                 <p className="text-gray-600 mt-2">
-                  Discover our complete collection of premium EVolution neighborhood electric vehicles
+                  Discover our complete collection of premium EVolution medium speed vehicles
                 </p>
               </div>
               <Badge variant="secondary" className="text-lg px-4 py-2">

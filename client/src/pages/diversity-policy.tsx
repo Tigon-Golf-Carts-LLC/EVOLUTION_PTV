@@ -4,25 +4,25 @@ export default function DiversityPolicy() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Diversity Policy - EVolution NEV",
-    "description": "Diversity, equity, and inclusion policy for EVolution Neighborhood Electric Vehicles organization.",
-    "url": "https://evolutionnev.com/diversity-policy",
+    "name": "Diversity Policy - EVolution MSV",
+    "description": "Diversity, equity, and inclusion policy for EVolution Medium Speed Vehicles organization.",
+    "url": "https://evolutionmsv.com/diversity-policy",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution NEV",
-      "url": "https://evolutionnev.com"
+      "name": "EVolution MSV",
+      "url": "https://evolutionmsv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Neighborhood Electric Vehicles"
+      "name": "EVolution Medium Speed Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Diversity Policy - EVolution NEV"
-        description="Diversity, equity, and inclusion policy for EVolution Neighborhood Electric Vehicles organization."
+        title="Diversity Policy - EVolution MSV"
+        description="Diversity, equity, and inclusion policy for EVolution Medium Speed Vehicles organization."
         canonical="/diversity-policy"
         structuredData={structuredData}
       />
@@ -34,14 +34,14 @@ export default function DiversityPolicy() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                EVolution NEV is committed to creating an inclusive environment that values diversity in all its forms and provides equal opportunities for all employees, dealers, and customers.
+                EVolution MSV is committed to creating an inclusive environment that values diversity in all its forms and provides equal opportunities for all employees, dealers, and customers.
               </p>
 
               <section className="mb-8">
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Our Commitment</h2>
                 <div className="bg-ev-light p-6 rounded-lg">
                   <p className="text-gray-700 mb-4">
-                    We believe that diversity drives innovation, enhances customer service, and strengthens our communities. EVolution NEV is committed to:
+                    We believe that diversity drives innovation, enhances customer service, and strengthens our communities. EVolution MSV is committed to:
                   </p>
                   <ul className="space-y-3 text-gray-700">
                     <li>• Fostering an inclusive workplace where all individuals are valued and respected</li>

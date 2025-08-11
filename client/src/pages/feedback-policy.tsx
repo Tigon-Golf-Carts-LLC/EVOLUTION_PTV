@@ -6,25 +6,25 @@ export default function FeedbackPolicy() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Feedback Policy - EVolution NEV",
-    "description": "Customer feedback policy and procedures for EVolution Neighborhood Electric Vehicles.",
-    "url": "https://evolutionnev.com/feedback-policy",
+    "name": "Feedback Policy - EVolution MSV",
+    "description": "Customer feedback policy and procedures for EVolution Medium Speed Vehicles.",
+    "url": "https://evolutionmsv.com/feedback-policy",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution NEV",
-      "url": "https://evolutionnev.com"
+      "name": "EVolution MSV",
+      "url": "https://evolutionmsv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Neighborhood Electric Vehicles"
+      "name": "EVolution Medium Speed Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Feedback Policy - EVolution NEV"
-        description="Customer feedback policy and procedures for EVolution Neighborhood Electric Vehicles."
+        title="Feedback Policy - EVolution MSV"
+        description="Customer feedback policy and procedures for EVolution Medium Speed Vehicles."
         canonical="/feedback-policy"
         structuredData={structuredData}
       />
@@ -36,7 +36,7 @@ export default function FeedbackPolicy() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                Your feedback drives our continuous improvement. EVolution NEV values all customer input and maintains transparent processes for handling feedback, suggestions, and concerns.
+                Your feedback drives our continuous improvement. EVolution MSV values all customer input and maintains transparent processes for handling feedback, suggestions, and concerns.
               </p>
 
               <section className="mb-8">

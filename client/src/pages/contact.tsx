@@ -62,11 +62,12 @@ export default function Contact() {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
-          name: data.name,
+          name: `${data.firstName} ${data.lastName}`,
           email: data.email,
           phone: data.phone,
           message: data.message,
-          subject: data.subject
+          subject: data.subject,
+          state: data.state
         }),
       });
 
@@ -89,8 +90,8 @@ export default function Contact() {
     "@context": "https://schema.org",
     "@type": "ContactPage",
     "name": "Contact EVolution Electric Vehicles",
-    "description": "Get in touch with EVolution for neighborhood electric vehicle sales, service, and support",
-    "url": "https://evolutionnev.com/contact",
+    "description": "Get in touch with EVolution for medium speed vehicle sales, service, and support",
+    "url": "https://evolutionmsv.com/contact",
     "mainEntity": {
       "@type": "AutoDealer",
       "name": "EVolution Neighborhood Electric Vehicles",

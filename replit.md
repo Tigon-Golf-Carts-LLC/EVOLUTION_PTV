@@ -1,10 +1,18 @@
-# EVolution Neighborhood Electric Vehicles
+# EVolution Medium Speed Vehicles
 
 ## Overview
 
-EVolution is a full-stack web application for a neighborhood electric vehicle (NEV) dealership network. The platform showcases electric vehicles, manages dealership locations across all US states, and provides comprehensive information about eco-friendly transportation solutions. Built with a modern React frontend and Express.js backend, the application serves as both a vehicle catalog and dealership locator system.
+EVolution is a full-stack web application for a medium speed vehicle (MSV) dealership network. The platform showcases electric vehicles, manages dealership locations across all US states, and provides comprehensive information about eco-friendly transportation solutions. Built with a modern React frontend and Express.js backend, the application serves as both a vehicle catalog and dealership locator system.
 
 ## Recent Major Updates (August 2025)
+- **Complete Brand Conversion to MSV (August 11, 2025)**: Converted entire site from Evolution NEV (Neighborhood Electric Vehicles) to Evolution MSV (Medium Speed Vehicles)
+  - Updated all logos and favicons to new MSV branding
+  - Updated maximum speed from 25mph to 45mph for street legal limits
+  - Updated all page titles, meta descriptions, and SEO content
+  - Updated structured data across all pages
+  - Updated FAQ content to reflect MSV terminology
+  - Updated policy pages and footer branding
+  - Changed canonical URLs from evolutionnev.com to evolutionmsv.com
 - **Complete Vehicle Inventory Expansion**: Expanded from 8 to 33 complete vehicle models (100% of Evolution lineup)
 - **Passenger-Based Category System**: Replaced series-based categories with passenger capacity categories:
   - 2 Seater: CLASSIC 2 PLUS and CLASSIC 2 PRO only (true passenger vehicles)
@@ -29,8 +37,8 @@ EVolution is a full-stack web application for a neighborhood electric vehicle (N
 - **Professional Thank You Page System**: Created comprehensive thank you page with automatic form redirects for all website forms (vehicle contact, main contact, add dealership)
 - **Comprehensive SEO File Implementation**: Created advanced sitemap.xml with image metadata for all 33 vehicles, comprehensive robots.txt allowing all bots and crawlers, and detailed llms.txt with complete vehicle inventory, dealership network, and contact information for AI/LLM systems
 - **EVolution NEV Logo Integration**: Implemented authentic EVolution NEV logo across entire website including header navigation (desktop & mobile), footer, favicon, app icons, and Open Graph images for all pages, vehicle pages, state pages, and location pages
-- **Comprehensive FAQ Update**: Updated all website FAQs with authentic Evolution NEV content covering vehicle definitions, street legality, charging, range, customization, terrain handling, reliability, maintenance, and environmental benefits
-- **Dedicated FAQ Page**: Created comprehensive FAQ page with 47 detailed questions covering all aspects of Evolution NEV ownership, maintenance, purchasing, and support with structured data for search engines
+- **Comprehensive FAQ Update**: Updated all website FAQs with authentic Evolution MSV content covering vehicle definitions, street legality, charging, range, customization, terrain handling, reliability, maintenance, and environmental benefits
+- **Dedicated FAQ Page**: Created comprehensive FAQ page with 47 detailed questions covering all aspects of Evolution MSV ownership, maintenance, purchasing, and support with structured data for search engines
 - **Google Tag Manager & Analytics Integration**: Implemented complete Google Tag Manager (GTM-55D5R33Q) and Google Analytics (G-90WXB905MF) tracking across all website pages with proper head and noscript fallback implementation
 - **Self-Hosted Email System**: Implemented complete email functionality using nodemailer with SMTP configuration for contact forms, vehicle inquiries, and dealership applications - all emails sent to sales@tigongolfcarts.com
 

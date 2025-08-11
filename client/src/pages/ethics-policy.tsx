@@ -4,25 +4,25 @@ export default function EthicsPolicy() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Ethics Policy - EVolution NEV",
-    "description": "Ethics and conduct policy for EVolution Neighborhood Electric Vehicles employees, dealers, and business practices.",
-    "url": "https://evolutionnev.com/ethics-policy",
+    "name": "Ethics Policy - EVolution MSV",
+    "description": "Ethics and conduct policy for EVolution Medium Speed Vehicles employees, dealers, and business practices.",
+    "url": "https://evolutionmsv.com/ethics-policy",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution NEV",
-      "url": "https://evolutionnev.com"
+      "name": "EVolution MSV",
+      "url": "https://evolutionmsv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Neighborhood Electric Vehicles"
+      "name": "EVolution Medium Speed Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Ethics Policy - EVolution NEV"
-        description="Ethics and conduct policy for EVolution Neighborhood Electric Vehicles employees, dealers, and business practices."
+        title="Ethics Policy - EVolution MSV"
+        description="Ethics and conduct policy for EVolution Medium Speed Vehicles employees, dealers, and business practices."
         canonical="/ethics-policy"
         structuredData={structuredData}
       />
@@ -34,7 +34,7 @@ export default function EthicsPolicy() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                EVolution NEV maintains the highest ethical standards in all business practices, relationships, and operations. This policy guides our conduct and ensures integrity across our organization.
+                EVolution MSV maintains the highest ethical standards in all business practices, relationships, and operations. This policy guides our conduct and ensures integrity across our organization.
               </p>
 
               <section className="mb-8">

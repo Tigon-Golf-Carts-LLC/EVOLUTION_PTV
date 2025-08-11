@@ -4,25 +4,25 @@ export default function PublishingPolicy() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Publishing Policy - EVolution NEV",
-    "description": "Publishing policy and content guidelines for EVolution Neighborhood Electric Vehicles website and communications.",
-    "url": "https://evolutionnev.com/publishing-policy",
+    "name": "Publishing Policy - EVolution MSV",
+    "description": "Publishing policy and content guidelines for EVolution Medium Speed Vehicles website and communications.",
+    "url": "https://evolutionmsv.com/publishing-policy",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution NEV",
-      "url": "https://evolutionnev.com"
+      "name": "EVolution MSV",
+      "url": "https://evolutionmsv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Neighborhood Electric Vehicles"
+      "name": "EVolution Medium Speed Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Publishing Policy - EVolution NEV"
-        description="Publishing policy and content guidelines for EVolution Neighborhood Electric Vehicles website and communications."
+        title="Publishing Policy - EVolution MSV"
+        description="Publishing policy and content guidelines for EVolution Medium Speed Vehicles website and communications."
         canonical="/publishing-policy"
         structuredData={structuredData}
       />
@@ -34,17 +34,17 @@ export default function PublishingPolicy() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                EVolution Neighborhood Electric Vehicles maintains strict publishing standards to ensure accurate, helpful, and reliable information for our customers and partners.
+                EVolution Medium Speed Vehicles maintains strict publishing standards to ensure accurate, helpful, and reliable information for our customers and partners.
               </p>
 
               <section className="mb-8">
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Content Standards</h2>
                 <ul className="space-y-3 text-gray-700">
                   <li>• All vehicle specifications and pricing information is verified against manufacturer data</li>
-                  <li>• Technical details are reviewed by certified NEV specialists before publication</li>
-                  <li>• Safety information complies with federal LSV (Low Speed Vehicle) regulations</li>
+                  <li>• Technical details are reviewed by certified MSV specialists before publication</li>
+                  <li>• Safety information complies with federal MSV (Medium Speed Vehicle) regulations</li>
                   <li>• Customer testimonials and reviews are authentic and unmodified</li>
-                  <li>• All images are properly licensed or owned by EVolution NEV</li>
+                  <li>• All images are properly licensed or owned by EVolution MSV</li>
                 </ul>
               </section>
 
@@ -53,7 +53,7 @@ export default function PublishingPolicy() {
                 <div className="bg-ev-light p-6 rounded-lg mb-6">
                   <h3 className="text-lg font-semibold text-ev-dark mb-3">Review Stages</h3>
                   <ol className="space-y-2 text-gray-700">
-                    <li>1. Technical accuracy review by NEV specialists</li>
+                    <li>1. Technical accuracy review by MSV specialists</li>
                     <li>2. Legal compliance verification</li>
                     <li>3. Customer experience validation</li>
                     <li>4. Final editorial approval</li>
@@ -91,8 +91,8 @@ export default function PublishingPolicy() {
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Contact</h2>
                 <p className="text-gray-700">
                   For questions about our publishing standards or to report inaccuracies, contact us at{" "}
-                  <a href="mailto:info@evolutionnev.com" className="text-ev-green hover:text-ev-orange">
-                    info@evolutionnev.com
+                  <a href="mailto:info@evolutionmsv.com" className="text-ev-green hover:text-ev-orange">
+                    info@evolutionmsv.com
                   </a>
                   {" "}or call 1-844-844-6638.
                 </p>

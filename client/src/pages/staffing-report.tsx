@@ -4,25 +4,25 @@ export default function StaffingReport() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Staffing Report - EVolution NEV",
-    "description": "Staffing and organizational structure report for EVolution Neighborhood Electric Vehicles.",
-    "url": "https://evolutionnev.com/staffing-report",
+    "name": "Staffing Report - EVolution MSV",
+    "description": "Staffing and organizational structure report for EVolution Medium Speed Vehicles.",
+    "url": "https://evolutionmsv.com/staffing-report",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution NEV",
-      "url": "https://evolutionnev.com"
+      "name": "EVolution MSV",
+      "url": "https://evolutionmsv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Neighborhood Electric Vehicles"
+      "name": "EVolution Medium Speed Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Staffing Report - EVolution NEV"
-        description="Staffing and organizational structure report for EVolution Neighborhood Electric Vehicles."
+        title="Staffing Report - EVolution MSV"
+        description="Staffing and organizational structure report for EVolution Medium Speed Vehicles."
         canonical="/staffing-report"
         structuredData={structuredData}
       />
@@ -34,7 +34,7 @@ export default function StaffingReport() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                EVolution NEV maintains a lean, efficient organizational structure focused on customer service, dealer support, and sustainable transportation solutions across the United States.
+                EVolution MSV maintains a lean, efficient organizational structure focused on customer service, dealer support, and sustainable transportation solutions across the United States.
               </p>
 
               <section className="mb-8">
@@ -270,8 +270,8 @@ export default function StaffingReport() {
                 </div>
                 <p className="text-gray-700 mt-4">
                   For career opportunities, visit our careers page or contact HR at{" "}
-                  <a href="mailto:careers@evolutionnev.com" className="text-ev-green hover:text-ev-orange">
-                    careers@evolutionnev.com
+                  <a href="mailto:careers@evolutionmsv.com" className="text-ev-green hover:text-ev-orange">
+                    careers@evolutionmsv.com
                   </a>.
                 </p>
               </section>

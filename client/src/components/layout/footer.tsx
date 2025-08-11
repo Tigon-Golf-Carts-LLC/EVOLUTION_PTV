@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Car, Phone, Mail, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
-import evolutionLogo from "@assets/EVOLUTIONNEV_1754933377350.png";
+import evolutionLogo from "@assets/EVOLUTIONMSV_1754940244107.png";
 
 export function Footer() {
   return (
@@ -12,13 +12,13 @@ export function Footer() {
             <h3 className="text-xl font-bold mb-4 text-ev-orange flex items-center">
               <img 
                 src={evolutionLogo} 
-                alt="EVOLUTION NEV" 
+                alt="EVOLUTION MSV" 
                 className="h-8 w-auto mr-3"
               />
-              EVOLUTION NEV
+              EVOLUTION MSV
             </h3>
             <p className="text-gray-300 mb-4">
-              Leading provider of premium EVOLUTION neighborhood electric vehicles for sustainable urban mobility across the United States.
+              Leading provider of premium EVOLUTION medium speed vehicles for sustainable urban mobility across the United States.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors" aria-label="Facebook">

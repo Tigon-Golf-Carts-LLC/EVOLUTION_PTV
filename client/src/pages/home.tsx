@@ -24,12 +24,12 @@ export default function Home() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "AutoDealer",
-    "name": "EVolution Neighborhood Electric Vehicles",
-    "alternateName": "EVolution NEV",
-    "url": "https://evolutionnev.com",
-    "logo": "https://evolutionnev.com/images/EVOLUTIONNEV_1754933377350.png",
-    "description": "Premier dealership network specializing in neighborhood electric vehicles (NEV) and low speed vehicles (LSV). Offering eco-friendly transportation solutions across all 50 US states.",
-    "slogan": "Premium Neighborhood Electric Vehicles for Sustainable Communities",
+    "name": "EVolution Medium Speed Vehicles",
+    "alternateName": "EVolution MSV",
+    "url": "https://evolutionmsv.com",
+    "logo": "https://evolutionmsv.com/attached_assets/EVOLUTIONMSV_1754940244107.png",
+    "description": "Premier dealership network specializing in medium speed vehicles (MSV) and electric transportation solutions. Offering eco-friendly vehicles across all 50 US states.",
+    "slogan": "Premium Medium Speed Vehicles for Sustainable Communities",
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "United States"
@@ -52,9 +52,9 @@ export default function Home() {
       }
     ],
     "sameAs": [
-      "https://evolutionnev.com",
-      "https://evolutionnev.com/dealerships",
-      "https://evolutionnev.com/inventory"
+      "https://evolutionmsv.com",
+      "https://evolutionmsv.com/dealerships",
+      "https://evolutionmsv.com/inventory"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -66,7 +66,7 @@ export default function Home() {
           "@type": "Product",
           "name": vehicle.name,
           "description": vehicle.description,
-          "category": "Neighborhood Electric Vehicle"
+          "category": "Medium Speed Vehicle"
         },
         "price": vehicle.price,
         "priceCurrency": "USD",
@@ -85,11 +85,11 @@ export default function Home() {
   return (
     <>
       <SEOHead
-        title="EVolution Neighborhood Electric Vehicles | Premium Electric Cars & NEVs"
-        description="Discover EVolution's premium line of neighborhood electric vehicles. Browse our inventory of eco-friendly electric cars perfect for urban commuting and residential areas across the USA."
-        keywords="electric vehicles, neighborhood electric vehicles, NEV, electric cars, eco-friendly transportation, EVolution vehicles"
+        title="EVolution Medium Speed Vehicles | Premium Electric Cars & MSVs"
+        description="Discover EVolution's premium line of medium speed vehicles. Browse our inventory of eco-friendly electric cars perfect for urban commuting and residential areas across the USA."
+        keywords="electric vehicles, medium speed vehicles, MSV, electric cars, eco-friendly transportation, EVolution vehicles"
         structuredData={structuredData}
-        canonical="https://evolutionnev.com"
+        canonical="https://evolutionmsv.com"
       />
 
       {/* Hero Section */}
@@ -107,11 +107,11 @@ export default function Home() {
           <div className="lg:grid lg:grid-cols-2 lg:gap-12 items-center">
             <div className="mb-12 lg:mb-0">
               <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
-                EVolution <span className="text-ev-green">Neighborhood</span><br/>
-                Electric Vehicles
+                EVolution <span className="text-ev-green">Medium Speed</span><br/>
+                Vehicles
               </h1>
               <p className="text-xl lg:text-2xl mb-8 text-gray-200 leading-relaxed">
-                Discover premium neighborhood electric vehicles designed for sustainable urban living and eco-conscious communities across America.
+                Discover premium medium speed vehicles designed for sustainable urban living and eco-conscious communities across America.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button 
@@ -138,9 +138,9 @@ export default function Home() {
       <section className="py-16 bg-ev-light">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Featured Neighborhood Electric Vehicles</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Featured Medium Speed Vehicles</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Explore our premium collection of EVolution neighborhood electric vehicles, perfect for eco-friendly urban transportation and community mobility.
+              Explore our premium collection of EVolution medium speed vehicles, perfect for eco-friendly urban transportation and community mobility.
             </p>
           </div>
 
@@ -180,9 +180,9 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Why Choose EVolution Neighborhood Electric Vehicles?</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Why Choose EVolution Medium Speed Vehicles?</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Leading the neighborhood electric vehicle revolution with innovative design, sustainable technology, and nationwide support.
+              Leading the medium speed vehicle revolution with innovative design, sustainable technology, and nationwide support.
             </p>
           </div>
 
@@ -226,9 +226,9 @@ export default function Home() {
       <section className="py-16 bg-ev-light">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Nationwide Neighborhood Electric Vehicle Network</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Nationwide Medium Speed Vehicle Network</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              EVolution neighborhood electric vehicles are available across all 50 states with authorized dealers and service centers.
+              EVolution medium speed vehicles are available across all 50 states with authorized dealers and service centers.
             </p>
           </div>
 
@@ -277,9 +277,9 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Neighborhood Electric Vehicle FAQ</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Medium Speed Vehicle FAQ</h2>
             <p className="text-xl text-gray-600">
-              Get answers to common questions about EVolution neighborhood electric vehicles and our services.
+              Get answers to common questions about EVolution medium speed vehicles and our services.
             </p>
           </div>
 
@@ -301,7 +301,7 @@ export default function Home() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl lg:text-4xl font-bold mb-4">Ready to Go Electric?</h2>
           <p className="text-xl mb-8 text-gray-300">
-            Join thousands of satisfied customers who have made the switch to sustainable neighborhood electric vehicle transportation.
+            Join thousands of satisfied customers who have made the switch to sustainable medium speed vehicle transportation.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">

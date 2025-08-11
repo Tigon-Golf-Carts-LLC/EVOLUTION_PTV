@@ -23,7 +23,7 @@ export default function TermsOfService() {
         description="Read EVolution's terms of service governing the use of our website, products, and services. Learn about user agreements, warranties, and legal obligations."
         keywords="terms of service, user agreement, legal terms, EVolution terms, website terms"
         structuredData={structuredData}
-        canonical="https://evolutionnev.com/terms-of-service"
+        canonical="https://evolutionmsv.com/terms-of-service"
       />
 
       <div className="min-h-screen bg-gray-50">

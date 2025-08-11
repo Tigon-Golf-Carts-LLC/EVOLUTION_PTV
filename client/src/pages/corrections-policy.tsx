@@ -4,25 +4,25 @@ export default function CorrectionsPolicy() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Corrections Policy - EVolution NEV",
-    "description": "Corrections policy for EVolution Neighborhood Electric Vehicles website content and information accuracy.",
-    "url": "https://evolutionnev.com/corrections-policy",
+    "name": "Corrections Policy - EVolution MSV",
+    "description": "Corrections policy for EVolution Medium Speed Vehicles website content and information accuracy.",
+    "url": "https://evolutionmsv.com/corrections-policy",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution NEV",
-      "url": "https://evolutionnev.com"
+      "name": "EVolution MSV",
+      "url": "https://evolutionmsv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Neighborhood Electric Vehicles"
+      "name": "EVolution Medium Speed Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Corrections Policy - EVolution NEV"
-        description="Corrections policy for EVolution Neighborhood Electric Vehicles website content and information accuracy."
+        title="Corrections Policy - EVolution MSV"
+        description="Corrections policy for EVolution Medium Speed Vehicles website content and information accuracy."
         canonical="/corrections-policy"
         structuredData={structuredData}
       />
@@ -34,7 +34,7 @@ export default function CorrectionsPolicy() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                EVolution NEV is committed to maintaining accurate, up-to-date information across all our communications. When errors occur, we address them promptly and transparently.
+                EVolution MSV is committed to maintaining accurate, up-to-date information across all our communications. When errors occur, we address them promptly and transparently.
               </p>
 
               <section className="mb-8">
@@ -45,7 +45,7 @@ export default function CorrectionsPolicy() {
                     <li>• Pricing information is cross-referenced with authorized dealers</li>
                     <li>• Safety and regulatory information complies with current federal standards</li>
                     <li>• Dealer locations and contact details are verified monthly</li>
-                    <li>• Technical content is reviewed by certified NEV specialists</li>
+                    <li>• Technical content is reviewed by certified MSV specialists</li>
                   </ul>
                 </div>
               </section>

@@ -23,7 +23,7 @@ export default function PrivacyPolicy() {
         description="Learn how EVolution protects your privacy and handles your personal information. Our comprehensive privacy policy outlines data collection, usage, and protection practices."
         keywords="privacy policy, data protection, personal information, EVolution privacy"
         structuredData={structuredData}
-        canonical="https://evolutionnev.com/privacy-policy"
+        canonical="https://evolutionmsv.com/privacy-policy"
       />
 
       <div className="min-h-screen bg-gray-50">
