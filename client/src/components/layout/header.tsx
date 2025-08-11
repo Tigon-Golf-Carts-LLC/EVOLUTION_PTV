@@ -122,15 +122,55 @@ export function Header() {
                     Locations
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
-                    <div className="w-48 p-2">
+                    <div className="w-56 p-2">
                       <Link href="/usa">
                         <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
-                          Nationwide
+                          🇺🇸 Nationwide Coverage
                         </NavigationMenuLink>
                       </Link>
                       <Link href="/states">
                         <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
-                          By State
+                          📍 Browse by State
+                        </NavigationMenuLink>
+                      </Link>
+                      <div className="border-t border-gray-200 my-2"></div>
+                      <div className="px-3 py-1 text-xs font-semibold text-gray-500 uppercase tracking-wide">
+                        Popular States
+                      </div>
+                      <Link href="/state/california">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
+                          California
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/state/florida">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
+                          Florida
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/state/texas">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
+                          Texas
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/state/new-york">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
+                          New York
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/state/georgia">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
+                          Georgia
+                        </NavigationMenuLink>
+                      </Link>
+                      <Link href="/state/arizona">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-green hover:bg-ev-light rounded">
+                          Arizona
+                        </NavigationMenuLink>
+                      </Link>
+                      <div className="border-t border-gray-200 my-2"></div>
+                      <Link href="/dealerships">
+                        <NavigationMenuLink className="block px-3 py-2 text-sm text-ev-orange hover:bg-orange-50 rounded font-medium">
+                          🏪 Find Local Dealers
                         </NavigationMenuLink>
                       </Link>
                     </div>
