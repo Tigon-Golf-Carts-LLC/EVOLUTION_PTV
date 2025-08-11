@@ -15,6 +15,7 @@ export const vehicles = pgTable("vehicles", {
   imageUrl: text("image_url").notNull(),
   category: text("category").notNull(),
   series: text("series").notNull(), // CLASSIC, MAVERICK, RANGER, etc.
+  externalUrl: text("external_url"), // URL to tigongolfcarts.com product page
   isAvailable: boolean("is_available").default(true),
   isFeatured: boolean("is_featured").default(false),
   // Detailed specifications

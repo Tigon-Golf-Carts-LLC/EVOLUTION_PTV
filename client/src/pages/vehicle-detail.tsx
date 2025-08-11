@@ -15,7 +15,8 @@ import {
   Wrench, 
   DollarSign,
   Phone,
-  MapPin
+  MapPin,
+  ExternalLink
 } from "lucide-react";
 
 export default function VehicleDetail() {
@@ -174,21 +175,34 @@ export default function VehicleDetail() {
                   </div>
                 </div>
 
-                <div className="flex flex-col sm:flex-row gap-4">
-                  <Button 
-                    size="lg" 
-                    className="bg-white text-ev-green hover:text-ev-orange border border-ev-green flex-1"
-                    onClick={() => window.location.href = 'tel:1-844-844-6638'}
-                  >
-                    <Phone className="w-4 h-4 mr-2" />
-                    Request Quote
-                  </Button>
-                  <Link href="/dealerships">
-                    <Button size="lg" variant="outline" className="flex-1 text-ev-green hover:text-ev-orange border-ev-green">
-                      <MapPin className="w-4 h-4 mr-2" />
-                      Find Dealer
+                <div className="flex flex-col gap-4">
+                  <div className="flex flex-col sm:flex-row gap-4">
+                    <Button 
+                      size="lg" 
+                      className="bg-white text-ev-green hover:text-ev-orange border border-ev-green flex-1"
+                      onClick={() => window.location.href = 'tel:1-844-844-6638'}
+                    >
+                      <Phone className="w-4 h-4 mr-2" />
+                      Request Quote
                     </Button>
-                  </Link>
+                    <Link href="/dealerships">
+                      <Button size="lg" variant="outline" className="flex-1 text-ev-green hover:text-ev-orange border-ev-green">
+                        <MapPin className="w-4 h-4 mr-2" />
+                        Find Dealer
+                      </Button>
+                    </Link>
+                  </div>
+                  {vehicle.externalUrl && (
+                    <Button 
+                      size="lg" 
+                      variant="outline"
+                      className="w-full text-ev-green hover:text-ev-orange border-ev-green"
+                      onClick={() => window.open(vehicle.externalUrl, '_blank')}
+                    >
+                      <ExternalLink className="w-4 h-4 mr-2" />
+                      View {vehicle.name} Details
+                    </Button>
+                  )}
                 </div>
               </div>
             </div>

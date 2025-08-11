@@ -50,6 +50,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION CLASSIC 2 PLUS.jpg",
         category: "2-seater",
         series: "CLASSIC",
+        externalUrl: "https://tigongolfcarts.com/evolution/classic/2-plus/",
         isAvailable: true,
         isFeatured: true,
         specifications: {
@@ -94,6 +95,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION CLASSIC 2 PRO.jpg",
         category: "2-seater",
         series: "CLASSIC",
+        externalUrl: "https://tigongolfcarts.com/evolution/classic/2-pro/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -131,6 +133,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION CLASSIC 4 PLUS.jpg",
         category: "4-seater",
         series: "CLASSIC",
+        externalUrl: "https://tigongolfcarts.com/evolution/classic/4-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -168,6 +171,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION CLASSIC 4 PRO.jpg",
         category: "4-seater",
         series: "CLASSIC",
+        externalUrl: "https://tigongolfcarts.com/evolution/classic/4-pro/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -206,6 +210,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 2+2.jpg",
         category: "4-seater",
         series: "MAVERICK",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/2-plus-2/",
         isAvailable: true,
         isFeatured: true,
         specifications: {
