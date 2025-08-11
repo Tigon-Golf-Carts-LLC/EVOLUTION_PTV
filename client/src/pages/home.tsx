@@ -53,7 +53,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-black opacity-20"></div>
         <div 
           style={{
-            backgroundImage: "url('https://images.unsplash.com/photo-1560958089-b8a1929cea89?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=800')",
+            backgroundImage: "url('/attached_assets/40361f73-dee7-4fd5-a658-bac851e05611_1754925271643.png')",
             backgroundSize: "cover",
             backgroundPosition: "center"
           }}
