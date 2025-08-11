@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
+import { useLocation } from "wouter";
 import { SEOHead } from "@/components/seo-head";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -35,6 +36,7 @@ type ContactFormValues = z.infer<typeof contactFormSchema>;
 
 export default function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [, setLocation] = useLocation();
   const { toast } = useToast();
 
   const form = useForm<ContactFormValues>({
@@ -58,13 +60,8 @@ export default function Contact() {
     
     console.log("Contact form submitted:", data);
     
-    toast({
-      title: "Message Sent Successfully!",
-      description: "Thank you for contacting EVolution. We'll get back to you within 24 hours.",
-    });
-    
-    form.reset();
-    setIsSubmitting(false);
+    // Redirect to thank you page
+    setLocation("/thank-you");
   };
 
   const structuredData = {

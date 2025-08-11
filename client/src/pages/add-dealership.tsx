@@ -65,11 +65,7 @@ export default function AddDealership() {
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['/api/dealerships'] });
       queryClient.invalidateQueries({ queryKey: ['/api/states'] });
-      toast({
-        title: "Success!",
-        description: "Your dealership has been successfully added to our network.",
-      });
-      setLocation('/dealerships');
+      setLocation('/thank-you');
     },
     onError: (error) => {
       toast({

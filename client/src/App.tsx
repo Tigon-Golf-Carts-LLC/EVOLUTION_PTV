@@ -21,6 +21,7 @@ import Contact from "@/pages/contact";
 import Financing from "@/pages/financing";
 import PrivacyPolicy from "@/pages/privacy-policy";
 import TermsOfService from "@/pages/terms-of-service";
+import ThankYou from "@/pages/thank-you";
 import NotFound from "@/pages/not-found";
 
 function ScrollToTop() {
@@ -57,6 +58,7 @@ function Router() {
           <Route path="/financing" component={Financing} />
           <Route path="/privacy-policy" component={PrivacyPolicy} />
           <Route path="/terms-of-service" component={TermsOfService} />
+          <Route path="/thank-you" component={ThankYou} />
           <Route component={NotFound} />
         </Switch>
       </main>

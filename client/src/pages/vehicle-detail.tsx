@@ -1,5 +1,5 @@
 import { useQuery, useMutation } from "@tanstack/react-query";
-import { useParams, Link } from "wouter";
+import { useParams, Link, useLocation } from "wouter";
 import { useState } from "react";
 import { type Vehicle } from "@shared/schema";
 import { SEOHead } from "@/components/seo-head";
@@ -34,6 +34,7 @@ interface ContactForm {
 
 export default function VehicleDetail() {
   const { slug } = useParams();
+  const [, setLocation] = useLocation();
   const { toast } = useToast();
   const [formData, setFormData] = useState<ContactForm>({
     firstName: "",
@@ -58,11 +59,8 @@ export default function VehicleDetail() {
       });
     },
     onSuccess: () => {
-      toast({
-        title: "Message Sent!",
-        description: "Thank you for your interest. We'll contact you soon!",
-      });
-      setFormData({ firstName: "", lastName: "", phone: "", email: "" });
+      // Redirect to thank you page
+      setLocation("/thank-you");
     },
     onError: () => {
       toast({
