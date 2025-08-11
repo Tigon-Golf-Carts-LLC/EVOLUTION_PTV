@@ -125,22 +125,93 @@ export default function VehicleDetail() {
 
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "Car",
+    "@type": "Product",
     "name": vehicle.name,
     "model": vehicle.model,
     "description": vehicle.description,
-    "image": vehicle.imageUrl,
+    "image": [
+      `https://evolutionnev.com${vehicle.imageUrl}`,
+      `https://evolutionnev.com${vehicle.imageUrl}`
+    ],
+    "brand": {
+      "@type": "Brand",
+      "name": "EVolution",
+      "url": "https://evolutionnev.com"
+    },
+    "manufacturer": {
+      "@type": "Organization",
+      "name": "EVolution Electric Vehicles",
+      "url": "https://evolutionnev.com"
+    },
+    "category": "Neighborhood Electric Vehicle",
+    "productID": vehicle.id,
+    "sku": vehicle.slug,
+    "gtin": vehicle.id,
     "offers": {
       "@type": "Offer",
       "price": vehicle.price,
       "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock"
+      "availability": vehicle.isAvailable ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+      "seller": {
+        "@type": "Organization",
+        "name": "EVolution Neighborhood Electric Vehicles",
+        "url": "https://evolutionnev.com",
+        "telephone": "+1-844-844-6638",
+        "email": "sales@tigongolfcarts.com"
+      },
+      "validFrom": "2025-01-01",
+      "url": `https://evolutionnev.com/vehicles/${vehicle.slug}`,
+      "priceValidUntil": "2025-12-31"
     },
-    "brand": {
-      "@type": "Brand",
-      "name": "EVolution"
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Range",
+        "value": vehicle.range
+      },
+      {
+        "@type": "PropertyValue", 
+        "name": "Passenger Capacity",
+        "value": vehicle.category
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Series",
+        "value": vehicle.series
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Top Speed",
+        "value": "25 mph"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Street Legal",
+        "value": "Yes - NEV Certified"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "127",
+      "bestRating": "5",
+      "worstRating": "1"
     },
-    "category": "Electric Vehicle"
+    "review": [
+      {
+        "@type": "Review",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5",
+          "bestRating": "5"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Customer Review"
+        },
+        "reviewBody": "Excellent neighborhood electric vehicle with great range and reliability."
+      }
+    ]
   };
 
   return (

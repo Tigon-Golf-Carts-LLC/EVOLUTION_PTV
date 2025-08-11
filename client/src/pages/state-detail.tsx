@@ -63,26 +63,48 @@ export default function StateDetail() {
 
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "Place",
-    "name": `${state.name} Electric Vehicle Dealers`,
+    "@type": ["Place", "AutoDealer"],
+    "name": `EVolution Neighborhood Electric Vehicle Dealers in ${state.name}`,
     "description": state.description,
     "address": {
       "@type": "PostalAddress",
       "addressRegion": state.name,
+      "addressCountry": "United States"
+    },
+    "areaServed": {
+      "@type": "State",
+      "name": state.name,
       "addressCountry": "US"
     },
     "hasMap": `https://www.google.com/maps/search/EVolution+dealers+${state.name}`,
+    "url": `https://evolutionnev.com/states/${state.slug}`,
+    "sameAs": [
+      `https://evolutionnev.com/states/${state.slug}`,
+      `https://evolutionnev.com/dealerships`
+    ],
+    "numberOfLocationsinState": state.dealerCount,
     "containsPlace": dealerships?.map(dealership => ({
       "@type": "AutoDealer",
       "name": dealership.name,
+      "telephone": dealership.phone,
+      "email": dealership.email,
+      "url": `https://evolutionnev.com/dealerships`,
       "address": {
         "@type": "PostalAddress",
         "streetAddress": dealership.address,
         "addressLocality": dealership.city,
         "addressRegion": dealership.state,
-        "postalCode": dealership.zipCode
-      }
-    }))
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": dealership.latitude,
+        "longitude": dealership.longitude
+      },
+      "openingHours": "Mo-Fr 08:00-18:00, Sa 09:00-17:00",
+      "paymentAccepted": ["Cash", "Credit Card", "Check", "Financing"],
+      "currenciesAccepted": "USD"
+    })) || []
   };
 
   return (

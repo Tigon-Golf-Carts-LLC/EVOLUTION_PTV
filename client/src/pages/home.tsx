@@ -23,20 +23,63 @@ export default function Home() {
 
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "AutomotiveDealer",
+    "@type": "AutoDealer",
     "name": "EVolution Neighborhood Electric Vehicles",
+    "alternateName": "EVolution NEV",
     "url": "https://evolutionnev.com",
     "logo": "https://evolutionnev.com/logo.png",
-    "description": "Premium neighborhood electric vehicles and eco-friendly transportation solutions",
+    "description": "Premier dealership network specializing in neighborhood electric vehicles (NEV) and low speed vehicles (LSV). Offering eco-friendly transportation solutions across all 50 US states.",
+    "slogan": "Premium Neighborhood Electric Vehicles for Sustainable Communities",
     "address": {
       "@type": "PostalAddress",
-      "addressCountry": "US"
+      "addressCountry": "United States"
     },
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+1-800-EVOLUTION",
-      "contactType": "sales"
-    }
+    "areaServed": {
+      "@type": "Country",
+      "name": "United States"
+    },
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+1-844-844-6638",
+        "contactType": "sales",
+        "availableLanguage": "English"
+      },
+      {
+        "@type": "ContactPoint",
+        "email": "sales@tigongolfcarts.com",
+        "contactType": "sales"
+      }
+    ],
+    "sameAs": [
+      "https://evolutionnev.com",
+      "https://evolutionnev.com/dealerships",
+      "https://evolutionnev.com/inventory"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "EVolution Electric Vehicle Models",
+      "numberOfItems": 33,
+      "itemListElement": featuredVehicles?.map(vehicle => ({
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "name": vehicle.name,
+          "description": vehicle.description,
+          "category": "Neighborhood Electric Vehicle"
+        },
+        "price": vehicle.price,
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      })) || []
+    },
+    "currenciesAccepted": "USD",
+    "paymentAccepted": ["Cash", "Credit Card", "Check", "Financing"],
+    "openingHours": "Mo-Fr 08:00-18:00, Sa 09:00-17:00",
+    "priceRange": "$6,695 - $17,995",
+    "foundingDate": "2020",
+    "numberOfEmployees": "50-100",
+    "naics": "441228"
   };
 
   return (

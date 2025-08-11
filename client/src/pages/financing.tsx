@@ -50,6 +50,93 @@ export default function Financing() {
   const [showResults, setShowResults] = useState(false);
   const [isCalculating, setIsCalculating] = useState(false);
 
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "FinancialService",
+    "name": "EVolution Neighborhood Electric Vehicle Financing",
+    "description": "Comprehensive financing solutions for neighborhood electric vehicles with personalized recommendations and competitive rates",
+    "url": "https://evolutionnev.com/financing",
+    "provider": {
+      "@type": "AutoDealer",
+      "name": "EVolution Neighborhood Electric Vehicles",
+      "url": "https://evolutionnev.com",
+      "telephone": "+1-844-844-6638",
+      "email": "sales@tigongolfcarts.com"
+    },
+    "serviceType": "Vehicle Financing",
+    "areaServed": {
+      "@type": "Country",
+      "name": "United States"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Electric Vehicle Financing Options",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Prime Auto Loan",
+          "description": "Low-rate financing for qualified buyers",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "unitText": "% APR"
+          }
+        },
+        {
+          "@type": "Offer", 
+          "name": "Standard Auto Loan",
+          "description": "Competitive rates for most credit profiles",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "6.99",
+            "priceCurrency": "USD",
+            "unitText": "% APR"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Electric Vehicle Lease",
+          "description": "Low monthly payments with lease option",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "199",
+            "priceCurrency": "USD",
+            "unitText": "per month"
+          }
+        }
+      ]
+    },
+    "termsOfService": "https://evolutionnev.com/terms-of-service",
+    "featureList": [
+      "Personalized financing recommendations",
+      "Competitive interest rates",
+      "Flexible terms from 24-84 months",
+      "Same-day pre-approval",
+      "No prepayment penalties",
+      "Online application process"
+    ],
+    "financialProduct": {
+      "@type": "LoanOrCredit",
+      "name": "Electric Vehicle Financing",
+      "description": "Specialized financing for neighborhood electric vehicles",
+      "loanType": "Auto Loan",
+      "currency": "USD",
+      "amount": {
+        "@type": "MonetaryAmount",
+        "minValue": 5000,
+        "maxValue": 20000,
+        "currency": "USD"
+      },
+      "interestRate": {
+        "@type": "QuantitativeValue",
+        "minValue": 4.99,
+        "maxValue": 18.99,
+        "unitText": "% APR"
+      }
+    }
+  };
+
   const calculateFinancingOptions = () => {
     setIsCalculating(true);
     
@@ -212,6 +299,7 @@ export default function Financing() {
         title="Neighborhood Electric Vehicle Financing Calculator | EVolution NEV"
         description="Get personalized financing recommendations for your neighborhood electric vehicle purchase. Compare loans, leases, and payment options with our intelligent financing calculator."
         keywords="neighborhood electric vehicle financing, NEV loans, auto financing calculator, lease options, electric car payments"
+        structuredData={structuredData}
         canonical="https://evolutionnev.com/financing"
       />
 

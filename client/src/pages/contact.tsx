@@ -68,23 +68,56 @@ export default function Contact() {
     "@context": "https://schema.org",
     "@type": "ContactPage",
     "name": "Contact EVolution Electric Vehicles",
-    "description": "Get in touch with EVolution for sales, service, and support",
+    "description": "Get in touch with EVolution for neighborhood electric vehicle sales, service, and support",
+    "url": "https://evolutionnev.com/contact",
     "mainEntity": {
-      "@type": "Organization",
+      "@type": "AutoDealer",
       "name": "EVolution Neighborhood Electric Vehicles",
+      "url": "https://evolutionnev.com",
       "contactPoint": [
         {
           "@type": "ContactPoint",
-          "telephone": "+1-800-EVOLUTION",
+          "telephone": "+1-844-844-6638",
           "contactType": "sales",
-          "areaServed": "US"
+          "areaServed": "US",
+          "availableLanguage": "English",
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:00",
+            "closes": "18:00"
+          }
         },
         {
           "@type": "ContactPoint",
-          "email": "info@evolutionnev.com",
-          "contactType": "customer service"
+          "email": "sales@tigongolfcarts.com",
+          "contactType": "sales"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "availableLanguage": "English"
         }
-      ]
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "United States"
+      },
+      "makesOffer": {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "category": "Neighborhood Electric Vehicle"
+        }
+      }
+    },
+    "potentialAction": {
+      "@type": "CommunicateAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://evolutionnev.com/contact",
+        "inLanguage": "en"
+      }
     }
   };
 
