@@ -64,7 +64,7 @@ export default function Home() {
           <div className="lg:grid lg:grid-cols-2 lg:gap-12 items-center">
             <div className="mb-12 lg:mb-0">
               <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
-                EVolution <span className="text-ev-green">Neighborhood</span> 
+                EVolution <span className="text-ev-green">Neighborhood</span><br/>
                 Electric Vehicles
               </h1>
               <p className="text-xl lg:text-2xl mb-8 text-gray-200 leading-relaxed">
