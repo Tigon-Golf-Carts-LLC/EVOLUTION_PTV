@@ -59,14 +59,14 @@ export async function sendContactEmail(data: ContactFormData): Promise<boolean> 
     }
 
     const mailOptions = {
-      from: `"EVolution NEV Website" <${process.env.SMTP_USER}>`,
+      from: `"EVOLUTION NEV Website" <${process.env.SMTP_USER}>`,
       to: 'sales@tigongolfcarts.com',
       replyTo: data.email,
       subject: data.subject || `Contact Form Submission from ${data.name}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
           <div style="background-color: #1a5b3f; padding: 20px; text-align: center;">
-            <h1 style="color: white; margin: 0;">EVolution NEV Contact Form</h1>
+            <h1 style="color: white; margin: 0;">EVOLUTION NEV Contact Form</h1>
           </div>
           <div style="padding: 20px; background-color: #f9f9f9;">
             <h2 style="color: #1a5b3f;">New Contact Form Submission</h2>
@@ -91,14 +91,14 @@ export async function sendContactEmail(data: ContactFormData): Promise<boolean> 
               </tr>
             </table>
             <div style="margin-top: 20px; padding: 15px; background-color: #e8f5e8; border-left: 4px solid #1a5b3f;">
-              <p style="margin: 0; color: #1a5b3f;"><strong>Sent from:</strong> EVolution NEV Website Contact Form</p>
+              <p style="margin: 0; color: #1a5b3f;"><strong>Sent from:</strong> EVOLUTION NEV Website Contact Form</p>
               <p style="margin: 5px 0 0 0; color: #666; font-size: 14px;">Please respond directly to ${data.email}</p>
             </div>
           </div>
         </div>
       `,
       text: `
-New Contact Form Submission - EVolution NEV
+New Contact Form Submission - EVOLUTION NEV
 
 Name: ${data.name}
 Email: ${data.email}
@@ -107,7 +107,7 @@ ${data.phone ? `Phone: ${data.phone}` : ''}
 Message:
 ${data.message}
 
-Sent from: EVolution NEV Website Contact Form
+Sent from: EVOLUTION NEV Website Contact Form
 Please respond directly to ${data.email}
       `
     };
@@ -129,14 +129,14 @@ export async function sendVehicleInquiryEmail(data: VehicleInquiryData): Promise
     }
 
     const mailOptions = {
-      from: `"EVolution NEV Website" <${process.env.SMTP_USER}>`,
+      from: `"EVOLUTION NEV Website" <${process.env.SMTP_USER}>`,
       to: 'sales@tigongolfcarts.com',
       replyTo: data.email,
       subject: `Vehicle Inquiry: ${data.vehicleName} - ${data.name}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
           <div style="background-color: #1a5b3f; padding: 20px; text-align: center;">
-            <h1 style="color: white; margin: 0;">EVolution NEV Vehicle Inquiry</h1>
+            <h1 style="color: white; margin: 0;">EVOLUTION NEV Vehicle Inquiry</h1>
           </div>
           <div style="padding: 20px; background-color: #f9f9f9;">
             <h2 style="color: #1a5b3f;">Vehicle Inquiry: ${data.vehicleName}</h2>
@@ -166,7 +166,7 @@ export async function sendVehicleInquiryEmail(data: VehicleInquiryData): Promise
               </tr>
             </table>
             <div style="margin-top: 20px; padding: 15px; background-color: #e8f5e8; border-left: 4px solid #1a5b3f;">
-              <p style="margin: 0; color: #1a5b3f;"><strong>Sent from:</strong> EVolution NEV Vehicle Detail Page</p>
+              <p style="margin: 0; color: #1a5b3f;"><strong>Sent from:</strong> EVOLUTION NEV Vehicle Detail Page</p>
               <p style="margin: 5px 0 0 0; color: #666; font-size: 14px;">Please respond directly to ${data.email}</p>
             </div>
           </div>
@@ -186,7 +186,7 @@ ${data.phone ? `Phone: ${data.phone}` : ''}
 Inquiry:
 ${data.message}
 
-Sent from: EVolution NEV Vehicle Detail Page
+Sent from: EVOLUTION NEV Vehicle Detail Page
 Please respond directly to ${data.email}
       `
     };
@@ -208,14 +208,14 @@ export async function sendDealershipApplicationEmail(data: DealershipApplication
     }
 
     const mailOptions = {
-      from: `"EVolution NEV Website" <${process.env.SMTP_USER}>`,
+      from: `"EVOLUTION NEV Website" <${process.env.SMTP_USER}>`,
       to: 'sales@tigongolfcarts.com',
       replyTo: data.email,
       subject: `Dealership Application: ${data.businessName} - ${data.city}, ${data.state}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
           <div style="background-color: #1a5b3f; padding: 20px; text-align: center;">
-            <h1 style="color: white; margin: 0;">EVolution NEV Dealership Application</h1>
+            <h1 style="color: white; margin: 0;">EVOLUTION NEV Dealership Application</h1>
           </div>
           <div style="padding: 20px; background-color: #f9f9f9;">
             <h2 style="color: #1a5b3f;">New Dealership Application</h2>
