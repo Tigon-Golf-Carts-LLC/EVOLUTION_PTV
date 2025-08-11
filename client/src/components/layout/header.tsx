@@ -11,6 +11,7 @@ import {
   NavigationMenuTrigger 
 } from "@/components/ui/navigation-menu";
 import { Menu, ChevronDown, Car, MapPin, Phone } from "lucide-react";
+import evolutionLogo from "@assets/EVOLUTIONNEV_1754933377350.png";
 
 export function Header() {
   const [location] = useLocation();
@@ -25,9 +26,15 @@ export function Header() {
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center">
             <Link href="/">
-              <div className="text-2xl font-bold text-ev-green flex items-center">
-                <Car className="mr-2" />
-                EVolution NEV
+              <div className="flex items-center">
+                <img 
+                  src={evolutionLogo} 
+                  alt="EVolution NEV - Neighborhood Electric Vehicles" 
+                  className="h-12 w-auto mr-3"
+                />
+                <div className="text-2xl font-bold text-ev-green">
+                  EVolution NEV
+                </div>
               </div>
             </Link>
           </div>
@@ -198,7 +205,17 @@ export function Header() {
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-80">
-                <div className="flex flex-col space-y-4 mt-8">
+                <div className="flex items-center mb-6 pt-4">
+                  <img 
+                    src={evolutionLogo} 
+                    alt="EVolution NEV" 
+                    className="h-10 w-auto mr-3"
+                  />
+                  <div className="text-xl font-bold text-ev-green">
+                    EVolution NEV
+                  </div>
+                </div>
+                <div className="flex flex-col space-y-4">
                   <Link href="/" onClick={() => setMobileMenuOpen(false)}>
                     <div className="block px-3 py-2 text-base font-medium text-ev-green hover:text-ev-green">
                       Home

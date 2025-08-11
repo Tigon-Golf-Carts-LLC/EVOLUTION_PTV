@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { Car, Phone, Mail, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
+import evolutionLogo from "@assets/EVOLUTIONNEV_1754933377350.png";
 
 export function Footer() {
   return (
@@ -9,7 +10,11 @@ export function Footer() {
           {/* Company Info */}
           <div>
             <h3 className="text-xl font-bold mb-4 text-ev-orange flex items-center">
-              <Car className="mr-2" />
+              <img 
+                src={evolutionLogo} 
+                alt="EVolution NEV" 
+                className="h-8 w-auto mr-3"
+              />
               EVolution NEV
             </h3>
             <p className="text-gray-300 mb-4">

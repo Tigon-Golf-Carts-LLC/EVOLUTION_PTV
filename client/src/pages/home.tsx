@@ -27,7 +27,7 @@ export default function Home() {
     "name": "EVolution Neighborhood Electric Vehicles",
     "alternateName": "EVolution NEV",
     "url": "https://evolutionnev.com",
-    "logo": "https://evolutionnev.com/logo.png",
+    "logo": "https://evolutionnev.com/attached_assets/EVOLUTIONNEV_1754933377350.png",
     "description": "Premier dealership network specializing in neighborhood electric vehicles (NEV) and low speed vehicles (LSV). Offering eco-friendly transportation solutions across all 50 US states.",
     "slogan": "Premium Neighborhood Electric Vehicles for Sustainable Communities",
     "address": {
