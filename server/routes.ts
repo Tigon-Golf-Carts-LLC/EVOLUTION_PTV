@@ -91,72 +91,167 @@ export async function registerRoutes(app: Express): Promise<Server> {
     try {
       const vehicles = await storage.getVehicles();
       const states = await storage.getStates();
-      const baseUrl = req.protocol + "://" + req.get("host");
+      const baseUrl = "https://evolutionnev.com";
+      const currentDate = new Date().toISOString();
       
       let sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Main Pages -->
   <url>
-    <loc>${baseUrl}</loc>
-    <changefreq>weekly</changefreq>
+    <loc>${baseUrl}/</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
+  
   <url>
     <loc>${baseUrl}/inventory</loc>
+    <lastmod>${currentDate}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
+  
   <url>
     <loc>${baseUrl}/dealerships</loc>
+    <lastmod>${currentDate}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>${baseUrl}/usa</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  
   <url>
     <loc>${baseUrl}/states</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>${baseUrl}/usa</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>${baseUrl}/contact</loc>
+    <lastmod>${currentDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  
   <url>
-    <loc>${baseUrl}/contact</loc>
+    <loc>${baseUrl}/financing</loc>
+    <lastmod>${currentDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  
+  <url>
+    <loc>${baseUrl}/add-dealership</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
   <url>
     <loc>${baseUrl}/privacy-policy</loc>
+    <lastmod>${currentDate}</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  
   <url>
     <loc>${baseUrl}/terms-of-service</loc>
+    <lastmod>${currentDate}</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-  </url>`;
+  </url>
+  
+  <url>
+    <loc>${baseUrl}/thank-you</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
 
-      // Add vehicle pages
+  <!-- Vehicle Category Pages -->
+  <url>
+    <loc>${baseUrl}/inventory/2-seater</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>${baseUrl}/inventory/4-seater</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>${baseUrl}/inventory/6-seater</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>${baseUrl}/inventory/8-seater</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>${baseUrl}/inventory/4x4-awd</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>${baseUrl}/inventory/utility</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Individual Vehicle Pages with Images -->`;
+
       vehicles.forEach(vehicle => {
         sitemap += `
   <url>
-    <loc>${baseUrl}/inventory/${vehicle.slug}</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>`;
-      });
-
-      // Add state pages
-      states.forEach(state => {
-        sitemap += `
-  <url>
-    <loc>${baseUrl}/states/${state.slug}</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>${baseUrl}/vehicles/${vehicle.slug}</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>${baseUrl}${vehicle.imageUrl}</image:loc>
+      <image:title>${vehicle.name}</image:title>
+      <image:caption>${vehicle.description}</image:caption>
+    </image:image>
   </url>`;
       });
 
       sitemap += `
+
+  <!-- State Pages -->`;
+
+      states.forEach(state => {
+        sitemap += `
+  <url>
+    <loc>${baseUrl}/states/${state.slug}</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>`;
+      });
+
+      sitemap += `
+
 </urlset>`;
 
       res.set("Content-Type", "application/xml");
@@ -169,7 +264,15 @@ export async function registerRoutes(app: Express): Promise<Server> {
   app.get("/robots.txt", (req, res) => {
     const robots = `User-agent: *
 Allow: /
+Disallow:
 
+# Sitemap location
+Sitemap: https://evolutionnev.com/sitemap.xml
+
+# Crawl-delay (helps with server load)
+Crawl-delay: 1
+
+# Allow all common search engine bots
 User-agent: Googlebot
 Allow: /
 
@@ -177,6 +280,15 @@ User-agent: Bingbot
 Allow: /
 
 User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
 Allow: /
 
 User-agent: facebookexternalhit
@@ -188,6 +300,23 @@ Allow: /
 User-agent: LinkedInBot
 Allow: /
 
+User-agent: WhatsApp
+Allow: /
+
+# SEO and analytics bots
+User-agent: AhrefsBot
+Allow: /
+
+User-agent: MJ12bot
+Allow: /
+
+User-agent: DotBot
+Allow: /
+
+User-agent: SemrushBot
+Allow: /
+
+# AI and LLM bots
 User-agent: ChatGPT-User
 Allow: /
 
@@ -197,7 +326,21 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: ${req.protocol}://${req.get("host")}/sitemap.xml`;
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Common archiving bots
+User-agent: ia_archiver
+Allow: /
+
+User-agent: archive.org_bot
+Allow: /`;
 
     res.set("Content-Type", "text/plain");
     res.send(robots);
@@ -214,35 +357,129 @@ Sitemap: ${req.protocol}://${req.get("host")}/sitemap.xml`;
 ## Company Information
 - Name: EVolution Neighborhood Electric Vehicles
 - Website: https://evolutionnev.com
-- Industry: Automotive Dealership - Electric Vehicles
-- Specialization: Neighborhood Electric Vehicles (NEV), Low Speed Vehicles (LSV)
+- Industry: Automotive Dealership - Neighborhood Electric Vehicles (NEV)
+- Specialization: Street Legal Electric Vehicles, Low Speed Vehicles (LSV), Golf Carts
 - Service Area: United States (All 50 States)
+- Primary Phone: 1-844-844-6638
+- Sales Email: sales@tigongolfcarts.com
+- Website Contact: evolutionnev.com/contact
 
-## Vehicle Models
-${vehicles.map(vehicle => `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} mile range, ${vehicle.category} category`).join('\n')}
+## Complete Vehicle Inventory (33 Models)
 
-## State Coverage
-${states.map(state => `- ${state.name} (${state.abbreviation}): ${state.dealerCount} dealers`).join('\n')}
+### CLASSIC Series (2 Models)
+${vehicles.filter(v => v.series === 'CLASSIC').map(vehicle => 
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+).join('\n')}
 
-## Dealership Locations
-${dealerships.map(dealership => `- ${dealership.name}: ${dealership.city}, ${dealership.state} - ${dealership.phone}`).join('\n')}
+### MAVERICK Series (6 Models)
+${vehicles.filter(v => v.series === 'MAVERICK').map(vehicle => 
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+).join('\n')}
 
-## Key Features
-- Zero emissions electric vehicles
-- NEV/LSV certified for street legal operation
-- Ranges from 25-65 miles per charge
-- Prices starting from $24,999
-- Comprehensive warranty coverage
-- Nationwide dealer network
-- Service and parts support
+### CARRIER Series (2 Models)
+${vehicles.filter(v => v.series === 'CARRIER').map(vehicle => 
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+).join('\n')}
 
-## Contact Information
-- Phone: 1-800-EVOLUTION
-- Email: info@evolutionnev.com
-- Customer Service: Available at all dealer locations
+### D6 MAX Series (4 Models)
+${vehicles.filter(v => v.series === 'D6 MAX').map(vehicle => 
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+).join('\n')}
 
-## SEO Keywords
-electric vehicles, neighborhood electric vehicles, NEV, LSV, eco-friendly transportation, electric cars, sustainable mobility, urban transportation, residential electric vehicles, low speed vehicles, street legal electric vehicles`;
+### FORESTER Series (4 Models)
+${vehicles.filter(v => v.series === 'FORESTER').map(vehicle => 
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+).join('\n')}
+
+### RANGER Series (6 Models)
+${vehicles.filter(v => v.series === 'RANGER').map(vehicle => 
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+).join('\n')}
+
+### TURFMAN Series (5 Models)
+${vehicles.filter(v => v.series === 'TURFMAN').map(vehicle => 
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+).join('\n')}
+
+### D3 Series (4 Models)
+${vehicles.filter(v => v.series === 'D3').map(vehicle => 
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+).join('\n')}
+
+## Vehicle Categories by Passenger Capacity
+- 2 Seater: CLASSIC 2 PLUS, CLASSIC 2 PRO (true passenger vehicles)
+- 4 Seater: CLASSIC 4-seaters, MAVERICK models, RANGER models, FORESTER 4 Plus, D6 MAX GT4, XT4
+- 6 Seater: MAVERICK 6/4+2 models, CARRIER 6 Plus, RANGER 6 models, FORESTER 6 Plus, D6 MAX GT6, XT6
+- 8 Seater: CARRIER 8 Plus
+- 4X4 AWD: XT4 and XT6 models (exclusive off-road category)
+- Utility Vehicles: D3 models, TURFMAN models (work/maintenance vehicles)
+
+## Price Range
+- Starting Price: $6,695 (EVOLUTION® CLASSIC 2 PLUS)
+- Highest Price: $17,995 (EVOLUTION® XT6 AWD)
+- Average Price: ~$12,000
+- Total Models: 33 complete vehicles
+
+## State Coverage (All 50 States)
+${states.map(state => `- ${state.name} (${state.abbreviation}): ${state.dealerCount} authorized dealers`).join('\n')}
+
+## Dealership Network (${dealerships.length} Locations)
+${dealerships.map(dealership => `- ${dealership.name}: ${dealership.address}, ${dealership.city}, ${dealership.state} | Phone: ${dealership.phone} | Email: ${dealership.email}`).join('\n')}
+
+## Key Vehicle Features & Specifications
+- Battery Types: 48V Lithium, 72V Lithium systems
+- Range: 25-65 miles per charge
+- Top Speed: 25 mph (NEV/LSV compliant)
+- Street Legal: All models NEV certified
+- Seating Capacity: 2-8 passengers depending on model
+- Charging: Standard 110V and fast charging options
+- Brakes: Hydraulic disc brakes across all models
+- Suspension: Independent front and rear on premium models
+- Display: Touchscreen infotainment systems
+- Lighting: Full LED lighting packages
+- Warranty: 8-year comprehensive warranty
+
+## Website Pages & Structure
+- Homepage: evolutionnev.com/
+- Vehicle Inventory: evolutionnev.com/inventory
+- Vehicle Categories: /inventory/2-seater, /inventory/4-seater, /inventory/6-seater, /inventory/8-seater, /inventory/4x4-awd, /inventory/utility
+- Individual Vehicles: evolutionnev.com/vehicles/{vehicle-slug}
+- Dealership Locator: evolutionnev.com/dealerships
+- State Pages: evolutionnev.com/states/{state-slug}
+- Contact Forms: evolutionnev.com/contact
+- Financing Calculator: evolutionnev.com/financing
+- Add Dealership: evolutionnev.com/add-dealership
+- Legal Pages: evolutionnev.com/privacy-policy, evolutionnev.com/terms-of-service
+
+## Vehicle Images & Media
+- All vehicles include authentic product photography
+- Images stored at: /src/assets/vehicles/{model-name}.jpg
+- High-resolution product shots for each of 33 models
+- Professional dealership and location photography
+
+## Contact Information & Lead Generation
+- Primary Sales Line: 1-844-844-6638
+- Sales Email: sales@tigongolfcarts.com
+- Website Forms: Vehicle-specific contact forms on each model page
+- Contact Form: General inquiry form at /contact
+- Dealership Applications: Dealer recruitment form at /add-dealership
+- Customer Service: Available through all dealer locations nationwide
+
+## SEO Focus & Keywords
+Primary Target: "Neighborhood Electric Vehicle" - This is the main SEO term
+Secondary Keywords: electric vehicles, NEV, LSV, street legal electric cars, golf carts, low speed vehicles, eco-friendly transportation, electric utility vehicles, residential electric vehicles, neighborhood transportation, sustainable mobility, electric fleet vehicles, zero emission vehicles
+
+## External Product Links
+All 33 vehicle models link to corresponding tigongolfcarts.com product pages:
+${vehicles.map(vehicle => `- ${vehicle.name}: ${vehicle.externalUrl}`).join('\n')}
+
+## Legal Disclaimer
+EVolution NEV website is operated by an EVolution Golf Cart Dealership and is not directly affiliated with EVOLUTION ELECTRIC VEHICLES manufacturer. All product information, pricing, and specifications are provided by authorized dealership network.
+
+## Data Updated: ${new Date().toLocaleDateString()}
+Total Vehicles: ${vehicles.length} models
+Total States: ${states.length} states
+Total Dealerships: ${dealerships.length} locations`;
 
       res.set("Content-Type", "text/plain");
       res.send(llmsContent);
