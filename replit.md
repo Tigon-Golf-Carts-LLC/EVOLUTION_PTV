@@ -20,6 +20,7 @@ EVolution is a full-stack web application for a neighborhood electric vehicle (N
 - **Enhanced Product Specifications**: Detailed specifications for all 33 vehicle models with authentic technical details and imagery
 - **Personalized Financing Recommendation Engine**: Advanced financing calculator with intelligent recommendations based on credit score, budget, and usage patterns
 - **Major SEO Branding Update**: Implemented comprehensive "EVolution Neighborhood Electric Vehicles" branding across all pages with "Neighborhood Electric Vehicle" as primary SEO target term
+- **External Product Links**: Added third button to vehicle detail pages linking to corresponding tigongolfcarts.com product pages with corrected D6 Max series URLs
 
 ## User Preferences
 

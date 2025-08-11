@@ -484,6 +484,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D-MAX GT4.jpg",
         category: "4-seater",
         series: "D-MAX",
+        externalUrl: "https://tigongolfcarts.com/evolution/d-max/gt4/",
         isAvailable: true,
         isFeatured: true,
         specifications: {
@@ -1139,6 +1140,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D-MAX GT6.jpg",
         category: "6-seater",
         series: "D6-MAX",
+        externalUrl: "https://tigongolfcarts.com/evolution/d-max/gt6/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -1177,6 +1179,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D-MAX XT4.jpg",
         category: "4x4-awd",
         series: "D6-MAX",
+        externalUrl: "https://tigongolfcarts.com/evolution/d-max/xt4/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -1216,6 +1219,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D-MAX XT6.jpg",
         category: "4x4-awd",
         series: "D6-MAX",
+        externalUrl: "https://tigongolfcarts.com/evolution/d-max/xt6/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -1256,6 +1260,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D-MAX XT4.jpg",
         category: "4-seater",
         series: "D6-MAX",
+        externalUrl: "https://tigongolfcarts.com/evolution/d-max/xt4/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -1296,6 +1301,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D-MAX XT6.jpg",
         category: "6-seater",
         series: "D6-MAX",
+        externalUrl: "https://tigongolfcarts.com/evolution/d-max/xt6/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
