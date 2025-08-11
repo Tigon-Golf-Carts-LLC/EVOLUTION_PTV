@@ -12,13 +12,13 @@ export function Footer() {
             <h3 className="text-xl font-bold mb-4 text-ev-orange flex items-center">
               <img 
                 src={evolutionLogo} 
-                alt="EVolution NEV" 
+                alt="EVOLUTION NEV" 
                 className="h-8 w-auto mr-3"
               />
-              EVolution NEV
+              EVOLUTION NEV
             </h3>
             <p className="text-gray-300 mb-4">
-              Leading provider of premium EVolution neighborhood electric vehicles for sustainable urban mobility across the United States.
+              Leading provider of premium EVOLUTION neighborhood electric vehicles for sustainable urban mobility across the United States.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors" aria-label="Facebook">
@@ -69,7 +69,7 @@ export function Footer() {
                 <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Service & Support</a>
               </li>
               <li>
-                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">About EVolution NEV</a>
+                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">About EVOLUTION NEV</a>
               </li>
               <li>
                 <Link href="/contact">
@@ -176,7 +176,7 @@ export function Footer() {
         <div className="border-t border-gray-700 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center text-gray-300">
             <div className="mb-4 md:mb-0">
-              <p>&copy; 2024 EVolution Neighborhood Electric Vehicles. All rights reserved.</p>
+              <p>&copy; 2024 EVOLUTION Neighborhood Electric Vehicles. All rights reserved.</p>
               <p className="text-sm">Authorized dealer for premium electric vehicles nationwide. EPA and DOT certified LSV vehicles.</p>
             </div>
             <div className="flex flex-wrap gap-4 text-sm">
