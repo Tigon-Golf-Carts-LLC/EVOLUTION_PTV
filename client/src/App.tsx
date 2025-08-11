@@ -12,6 +12,7 @@ import Home from "@/pages/home";
 import Inventory from "@/pages/inventory";
 import VehicleDetail from "@/pages/vehicle-detail";
 import Dealerships from "@/pages/dealerships";
+import AddDealership from "@/pages/add-dealership";
 import States from "@/pages/states";
 import StateDetail from "@/pages/state-detail";
 import USA from "@/pages/usa";
@@ -31,6 +32,7 @@ function Router() {
           <Route path="/inventory" component={Inventory} />
           <Route path="/inventory/:slug" component={VehicleDetail} />
           <Route path="/dealerships" component={Dealerships} />
+          <Route path="/add-dealership" component={AddDealership} />
           <Route path="/states" component={States} />
           <Route path="/states/:slug" component={StateDetail} />
           <Route path="/usa" component={USA} />

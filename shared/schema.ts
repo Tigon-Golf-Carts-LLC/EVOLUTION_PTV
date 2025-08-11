@@ -63,9 +63,10 @@ export const dealerships = pgTable("dealerships", {
   address: text("address").notNull(),
   city: text("city").notNull(),
   state: text("state").notNull(),
-  zipCode: text("zip_code").notNull(),
+  zipCode: text("zip_code"),
   phone: text("phone").notNull(),
   email: text("email").notNull(),
+  membershipId: text("membership_id"),
   latitude: text("latitude"),
   longitude: text("longitude"),
 });
@@ -101,11 +102,9 @@ export const insertDealershipSchema = createInsertSchema(dealerships).pick({
   address: true,
   city: true,
   state: true,
-  zipCode: true,
   phone: true,
   email: true,
-  latitude: true,
-  longitude: true,
+  membershipId: true,
 });
 
 export const insertStateSchema = createInsertSchema(states).pick({

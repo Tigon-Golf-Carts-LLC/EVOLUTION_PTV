@@ -126,6 +126,22 @@ export default function Dealerships() {
             </Card>
           </div>
 
+          {/* Join Network CTA */}
+          <div className="bg-ev-green rounded-lg p-6 mb-8 text-center">
+            <h2 className="text-2xl font-bold text-white mb-4">
+              Join Our Dealership Network
+            </h2>
+            <p className="text-green-100 mb-6">
+              Become an authorized EVolution dealer and bring neighborhood electric vehicles to your community
+            </p>
+            <Link href="/add-dealership">
+              <Button size="lg" className="bg-white text-ev-green hover:bg-gray-100">
+                <Building2 className="w-4 h-4 mr-2" />
+                Add Your Dealership
+              </Button>
+            </Link>
+          </div>
+
           {/* Dealership Grid */}
           {isLoading ? (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

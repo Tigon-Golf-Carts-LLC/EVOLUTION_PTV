@@ -1400,6 +1400,7 @@ export class MemStorage implements IStorage {
         zipCode: "18350",
         phone: "1-844-844-6638",
         email: "info@evolutionnev.com",
+        membershipId: "TIGON-001",
         latitude: "41.1156",
         longitude: "-75.4274",
       },
@@ -1412,6 +1413,7 @@ export class MemStorage implements IStorage {
         zipCode: "19901",
         phone: "1-844-844-6638",
         email: "dover@evolutionnev.com",
+        membershipId: "DOV-002",
         latitude: "39.1573",
         longitude: "-75.5277",
       },
@@ -1595,8 +1597,9 @@ export class MemStorage implements IStorage {
     const dealership: Dealership = { 
       ...insertDealership, 
       id,
-      latitude: insertDealership.latitude || null,
-      longitude: insertDealership.longitude || null
+      zipCode: null,
+      latitude: null,
+      longitude: null
     };
     this.dealerships.set(id, dealership);
     return dealership;

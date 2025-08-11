@@ -53,6 +53,16 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  app.post("/api/dealerships", async (req, res) => {
+    try {
+      const dealershipData = req.body;
+      const newDealership = await storage.createDealership(dealershipData);
+      res.status(201).json(newDealership);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to create dealership" });
+    }
+  });
+
   // States
   app.get("/api/states", async (req, res) => {
     try {
