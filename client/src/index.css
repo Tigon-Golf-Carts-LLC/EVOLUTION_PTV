@@ -74,6 +74,18 @@
     color: var(--ev-green);
   }
   
+  .bg-ev-orange {
+    background-color: var(--ev-orange);
+  }
+  
+  .hover\:bg-ev-orange:hover {
+    background-color: var(--ev-orange);
+  }
+  
+  .hover\:border-ev-orange:hover {
+    border-color: var(--ev-orange);
+  }
+  
   .text-ev-orange {
     color: var(--ev-orange);
   }

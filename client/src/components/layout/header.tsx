@@ -139,7 +139,7 @@ export function Header() {
 
                 <NavigationMenuItem>
                   <Link href="/contact">
-                    <Button className="bg-ev-green text-white hover:bg-green-700">
+                    <Button className="bg-white text-ev-green hover:bg-ev-orange hover:text-white border border-ev-green hover:border-ev-orange">
                       <Phone className="w-4 h-4 mr-2" />
                       Contact
                     </Button>
@@ -185,7 +185,7 @@ export function Header() {
                     </div>
                   </Link>
                   <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
-                    <Button className="bg-ev-green text-white hover:bg-green-700 w-full mt-4">
+                    <Button className="bg-white text-ev-green hover:bg-ev-orange hover:text-white border border-ev-green hover:border-ev-orange w-full mt-4">
                       Contact
                     </Button>
                   </Link>

@@ -64,7 +64,7 @@ export default function Home() {
           <div className="lg:grid lg:grid-cols-2 lg:gap-12 items-center">
             <div className="mb-12 lg:mb-0">
               <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
-                EVolution <span className="text-ev-orange">Neighborhood</span> 
+                EVolution <span className="text-ev-green">Neighborhood</span> 
                 Electric Vehicles
               </h1>
               <p className="text-xl lg:text-2xl mb-8 text-gray-200 leading-relaxed">
@@ -72,13 +72,13 @@ export default function Home() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory">
-                  <Button size="lg" className="bg-ev-green text-white hover:bg-green-700 text-lg px-8 py-4">
+                  <Button size="lg" className="bg-white text-ev-green hover:bg-ev-orange hover:text-white text-lg px-8 py-4 border-2 border-white">
                     <Car className="mr-2" />
                     Browse Inventory
                   </Button>
                 </Link>
                 <Link href="/dealerships">
-                  <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-ev-green text-lg px-8 py-4">
+                  <Button size="lg" variant="outline" className="border-2 border-white text-ev-green hover:bg-ev-orange hover:text-white hover:border-ev-orange text-lg px-8 py-4">
                     <MapPin className="mr-2" />
                     Find Dealers
                   </Button>
