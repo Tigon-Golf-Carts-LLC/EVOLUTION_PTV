@@ -197,7 +197,7 @@ export default function VehicleDetail() {
                       size="lg" 
                       variant="outline"
                       className="w-full text-ev-green hover:text-ev-orange border-ev-green"
-                      onClick={() => window.open(vehicle.externalUrl, '_blank')}
+                      onClick={() => window.open(vehicle.externalUrl!, '_blank')}
                     >
                       <ExternalLink className="w-4 h-4 mr-2" />
                       View {vehicle.name} Details

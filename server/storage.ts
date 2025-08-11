@@ -250,7 +250,8 @@ export class MemStorage implements IStorage {
         features: ["4-Passenger", "All-Terrain Tires", "Rugged Performance", "Premium Design"],
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 4.jpg",
         category: "4-seater",
-        series: "MAVERICK", 
+        series: "MAVERICK",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/4/",
         isAvailable: true,
         isFeatured: true,
         specifications: {
@@ -293,6 +294,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION CARRIER 6 PLUS.jpg",
         category: "6-seater",
         series: "CARRIER",
+        externalUrl: "https://tigongolfcarts.com/evolution/carrier/6-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -330,6 +332,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION CARRIER 8 PLUS.jpg",
         category: "8-seater",
         series: "CARRIER",
+        externalUrl: "https://tigongolfcarts.com/evolution/carrier/8-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -368,6 +371,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 2+2 PLUS.jpg",
         category: "4-seater",
         series: "MAVERICK",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/2-plus-2-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -407,6 +411,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 4 PLUS.jpg",
         category: "4-seater",
         series: "MAVERICK",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/4-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -445,6 +450,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 6.jpg",
         category: "6-seater",
         series: "MAVERICK",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/6/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -523,6 +529,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION FORESTER 4 PLUS.jpg",
         category: "4-seater",
         series: "FORESTER",
+        externalUrl: "https://tigongolfcarts.com/evolution/forester/4-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -563,6 +570,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 4+2 PLUS.jpg",
         category: "6-seater",
         series: "MAVERICK",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/4-plus-2-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -601,6 +609,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 MAVERICK 6 PLUS.jpg",
         category: "6-seater",
         series: "MAVERICK",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/6-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -716,6 +725,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 RANGER 4.jpg",
         category: "4-seater",
         series: "RANGER",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-ranger/4/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -754,6 +764,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION FORESTER 6 PLUS.jpg",
         category: "6-seater",
         series: "FORESTER",
+        externalUrl: "https://tigongolfcarts.com/evolution/forester/6-plus/",
         isAvailable: true,
         isFeatured: true,
         specifications: {
@@ -794,6 +805,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION TURFMAN 200.jpg",
         category: "utility",
         series: "TURFMAN",
+        externalUrl: "https://tigongolfcarts.com/evolution/turfman/200/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -832,6 +844,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION TURFMAN 800.jpg",
         category: "utility",
         series: "TURFMAN",
+        externalUrl: "https://tigongolfcarts.com/evolution/turfman/800/",
         isAvailable: true,
         isFeatured: true,
         specifications: {
@@ -870,6 +883,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION TURFMAN 1000.jpg",
         category: "utility",
         series: "TURFMAN",
+        externalUrl: "https://tigongolfcarts.com/evolution/turfman/1000/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -909,6 +923,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D3 STANDARD.png",
         category: "2-seater",
         series: "D3",
+        externalUrl: "https://tigongolfcarts.com/evolution/d3/standard/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -947,6 +962,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D3 LIFTED.png",
         category: "2-seater",
         series: "D3",
+        externalUrl: "https://tigongolfcarts.com/evolution/d3/lifted/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -987,6 +1003,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 RANGER 4 PLUS.jpg",
         category: "4-seater",
         series: "RANGER",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-ranger/4-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -1025,6 +1042,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 RANGER 4 + 2 PLUS (9).jpg",
         category: "6-seater",
         series: "RANGER",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-ranger/4-plus-2-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -1063,6 +1081,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 RANGER 6.jpg",
         category: "6-seater",
         series: "RANGER",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-ranger/6/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
@@ -1101,6 +1120,7 @@ export class MemStorage implements IStorage {
         imageUrl: "/src/assets/vehicles/EVOLUTION D5 RANGER 6 PLUS.jpg",
         category: "6-seater",
         series: "RANGER",
+        externalUrl: "https://tigongolfcarts.com/evolution/d5-ranger/6-plus/",
         isAvailable: true,
         isFeatured: false,
         specifications: {
