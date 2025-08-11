@@ -1,7 +1,7 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
-import { sendContactEmail } from "./email";
+import { sendContactEmail, sendVehicleInquiryEmail, sendDealershipApplicationEmail } from "./email";
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // Vehicles
@@ -83,6 +83,108 @@ export async function registerRoutes(app: Express): Promise<Server> {
       res.json(state);
     } catch (error) {
       res.status(500).json({ error: "Failed to fetch state" });
+    }
+  });
+
+  // Email endpoints
+  app.post("/api/contact", async (req, res) => {
+    try {
+      const { name, email, phone, message, subject } = req.body;
+      
+      if (!name || !email || !message) {
+        return res.status(400).json({ error: "Name, email, and message are required" });
+      }
+
+      const emailSent = await sendContactEmail({
+        name,
+        email,
+        phone,
+        message,
+        subject
+      });
+
+      if (emailSent) {
+        res.json({ success: true, message: "Email sent successfully" });
+      } else {
+        res.status(500).json({ error: "Failed to send email" });
+      }
+    } catch (error) {
+      console.error("Contact form error:", error);
+      res.status(500).json({ error: "Failed to process contact form" });
+    }
+  });
+
+  app.post("/api/vehicle-inquiry", async (req, res) => {
+    try {
+      const { name, email, phone, message, vehicleName, vehiclePrice } = req.body;
+      
+      if (!name || !email || !message || !vehicleName) {
+        return res.status(400).json({ error: "Name, email, message, and vehicle name are required" });
+      }
+
+      const emailSent = await sendVehicleInquiryEmail({
+        name,
+        email,
+        phone,
+        message,
+        vehicleName,
+        vehiclePrice: vehiclePrice || "N/A"
+      });
+
+      if (emailSent) {
+        res.json({ success: true, message: "Vehicle inquiry sent successfully" });
+      } else {
+        res.status(500).json({ error: "Failed to send vehicle inquiry" });
+      }
+    } catch (error) {
+      console.error("Vehicle inquiry error:", error);
+      res.status(500).json({ error: "Failed to process vehicle inquiry" });
+    }
+  });
+
+  app.post("/api/dealership-application", async (req, res) => {
+    try {
+      const { name, businessName, email, phone, address, city, state, zipCode, experience } = req.body;
+      
+      if (!name || !businessName || !email || !phone || !address || !city || !state || !zipCode || !experience) {
+        return res.status(400).json({ error: "All fields are required for dealership application" });
+      }
+
+      const emailSent = await sendDealershipApplicationEmail({
+        name,
+        businessName,
+        email,
+        phone,
+        address,
+        city,
+        state,
+        zipCode,
+        experience
+      });
+
+      if (emailSent) {
+        // Also save to storage
+        const dealershipData = {
+          name: businessName,
+          address,
+          city,
+          state,
+          zipCode,
+          phone,
+          email,
+          membershipId: null,
+          latitude: null,
+          longitude: null
+        };
+        await storage.createDealership(dealershipData);
+        
+        res.json({ success: true, message: "Dealership application sent successfully" });
+      } else {
+        res.status(500).json({ error: "Failed to send dealership application" });
+      }
+    } catch (error) {
+      console.error("Dealership application error:", error);
+      res.status(500).json({ error: "Failed to process dealership application" });
     }
   });
 

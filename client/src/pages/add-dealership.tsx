@@ -57,9 +57,19 @@ export default function AddDealership() {
 
   const addDealershipMutation = useMutation({
     mutationFn: async (data: AddDealershipForm) => {
-      return apiRequest('/api/dealerships', {
+      return apiRequest('/api/dealership-application', {
         method: 'POST',
-        body: JSON.stringify(data)
+        body: JSON.stringify({
+          name: data.name,
+          businessName: data.businessName,
+          email: data.email,
+          phone: data.phone,
+          address: data.address,
+          city: data.city,
+          state: data.state,
+          zipCode: data.zipCode,
+          experience: data.experience
+        })
       });
     },
     onSuccess: () => {
@@ -70,7 +80,7 @@ export default function AddDealership() {
     onError: (error) => {
       toast({
         title: "Error",
-        description: "Failed to add dealership. Please try again.",
+        description: "Failed to submit dealership application. Please try again.",
         variant: "destructive"
       });
     }

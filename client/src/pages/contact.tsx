@@ -55,13 +55,34 @@ export default function Contact() {
   const onSubmit = async (data: ContactFormValues) => {
     setIsSubmitting(true);
     
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 2000));
-    
-    console.log("Contact form submitted:", data);
-    
-    // Redirect to thank you page
-    setLocation("/thank-you");
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: data.name,
+          email: data.email,
+          phone: data.phone,
+          message: data.message,
+          subject: data.subject
+        }),
+      });
+
+      if (response.ok) {
+        // Redirect to thank you page
+        setLocation("/thank-you");
+      } else {
+        const errorData = await response.json();
+        throw new Error(errorData.error || 'Failed to send email');
+      }
+    } catch (error) {
+      console.error("Contact form error:", error);
+      // You could add toast notification here
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const structuredData = {

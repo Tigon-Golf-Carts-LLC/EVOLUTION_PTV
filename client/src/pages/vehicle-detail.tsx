@@ -52,10 +52,17 @@ export default function VehicleDetail() {
   });
 
   const contactMutation = useMutation({
-    mutationFn: async (data: ContactForm & { vehicleName: string }) => {
-      return apiRequest("/api/contact/vehicle", {
+    mutationFn: async (data: ContactForm & { vehicleName: string, vehiclePrice: string }) => {
+      return apiRequest("/api/vehicle-inquiry", {
         method: "POST",
-        body: JSON.stringify(data),
+        body: JSON.stringify({
+          name: `${data.firstName} ${data.lastName}`,
+          email: data.email,
+          phone: data.phone,
+          message: data.message || "I'm interested in learning more about this vehicle.",
+          vehicleName: data.vehicleName,
+          vehiclePrice: data.vehiclePrice
+        }),
       });
     },
     onSuccess: () => {
@@ -86,7 +93,8 @@ export default function VehicleDetail() {
 
     contactMutation.mutate({
       ...formData,
-      vehicleName: vehicle.name
+      vehicleName: vehicle.name,
+      vehiclePrice: `$${vehicle.price.toLocaleString()}`
     });
   };
 
