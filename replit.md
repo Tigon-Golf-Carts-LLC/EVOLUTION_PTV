@@ -25,6 +25,7 @@ EVolution is a full-stack web application for a neighborhood electric vehicle (N
 - **Fixed Vehicle Count Display**: State detail pages now correctly show total vehicle inventory count (33 models) instead of featured vehicles count (3)
 - **Footer Enhancement**: Replaced "Popular States" section with "Popular Vehicles" featuring all D6 MAX models (GT4, GT6, XT4, XT6) for better product visibility
 - **Legal Disclaimer Added**: Added prominent disclaimer to Terms of Service clarifying the site is not affiliated with EVOLUTION ELECTRIC VEHICLES manufacturer and is operated by an EVolution Golf Cart Dealership
+- **Enhanced Privacy Policy**: Comprehensive privacy policy update with GDPR/CCPA compliance, data retention policies, liability limitations, and manufacturer disclaimer for complete legal protection
 
 ## User Preferences
 
