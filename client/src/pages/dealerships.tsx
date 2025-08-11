@@ -252,20 +252,20 @@ export default function Dealerships() {
           </div>
 
           {/* CTA Section */}
-          <div className="mt-8 bg-gradient-to-r from-ev-blue to-blue-600 rounded-xl p-8 text-center text-white">
-            <h2 className="text-2xl font-bold mb-4">Can't Find a Dealer Near You?</h2>
-            <p className="text-lg mb-6 text-gray-200">
-              We're expanding our dealer network nationwide. Contact us to learn about upcoming locations.
+          <div className="mt-8 bg-ev-dark rounded-xl p-8 text-center">
+            <h2 className="text-2xl font-bold mb-4 text-white">Can't Find a Dealer Near You?</h2>
+            <p className="text-lg mb-6 text-gray-300">
+              We're expanding our neighborhood electric vehicle dealer network nationwide. Contact us to learn about upcoming locations in your area.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-ev-orange hover:bg-orange-600">
+                <Button size="lg" className="bg-ev-orange hover:bg-orange-600 text-white">
                   <Phone className="w-4 h-4 mr-2" />
                   Contact Us
                 </Button>
               </Link>
               <Link href="/states">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-ev-blue">
+                <Button size="lg" className="bg-ev-green hover:bg-green-600 text-white">
                   <MapPin className="w-4 h-4 mr-2" />
                   View by State
                 </Button>
