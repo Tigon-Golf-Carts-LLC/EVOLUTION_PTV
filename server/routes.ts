@@ -193,7 +193,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
     try {
       const vehicles = await storage.getVehicles();
       const states = await storage.getStates();
-      const baseUrl = "https://evolutionnev.com";
+      const baseUrl = "https://evolutionmsv.com";
       const currentDate = new Date().toISOString();
       
       let sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -369,7 +369,7 @@ Allow: /
 Disallow:
 
 # Sitemap location
-Sitemap: https://evolutionnev.com/sitemap.xml
+Sitemap: https://evolutionmsv.com/sitemap.xml
 
 # Crawl-delay (helps with server load)
 Crawl-delay: 1
@@ -531,8 +531,8 @@ ${dealerships.map(dealership => `- ${dealership.name}: ${dealership.address}, ${
 ## Key Vehicle Features & Specifications
 - Battery Types: 48V Lithium, 72V Lithium systems
 - Range: 25-65 miles per charge
-- Top Speed: 25 mph (NEV/LSV compliant)
-- Street Legal: All models NEV certified
+- Top Speed: 25 mph (MSV/LSV compliant)
+- Street Legal: All models MSV certified
 - Seating Capacity: 2-8 passengers depending on model
 - Charging: Standard 110V and fast charging options
 - Brakes: Hydraulic disc brakes across all models
@@ -542,16 +542,16 @@ ${dealerships.map(dealership => `- ${dealership.name}: ${dealership.address}, ${
 - Warranty: 8-year comprehensive warranty
 
 ## Website Pages & Structure
-- Homepage: evolutionnev.com/
-- Vehicle Inventory: evolutionnev.com/inventory
+- Homepage: evolutionmsv.com/
+- Vehicle Inventory: evolutionmsv.com/inventory
 - Vehicle Categories: /inventory/2-seater, /inventory/4-seater, /inventory/6-seater, /inventory/8-seater, /inventory/4x4-awd, /inventory/utility
-- Individual Vehicles: evolutionnev.com/vehicles/{vehicle-slug}
-- Dealership Locator: evolutionnev.com/dealerships
-- State Pages: evolutionnev.com/states/{state-slug}
-- Contact Forms: evolutionnev.com/contact
-- Financing Calculator: evolutionnev.com/financing
-- Add Dealership: evolutionnev.com/add-dealership
-- Legal Pages: evolutionnev.com/privacy-policy, evolutionnev.com/terms-of-service
+- Individual Vehicles: evolutionmsv.com/vehicles/{vehicle-slug}
+- Dealership Locator: evolutionmsv.com/dealerships
+- State Pages: evolutionmsv.com/states/{state-slug}
+- Contact Forms: evolutionmsv.com/contact
+- Financing Calculator: evolutionmsv.com/financing
+- Add Dealership: evolutionmsv.com/add-dealership
+- Legal Pages: evolutionmsv.com/privacy-policy, evolutionmsv.com/terms-of-service
 
 ## Vehicle Images & Media
 - All vehicles include authentic product photography
@@ -568,7 +568,7 @@ ${dealerships.map(dealership => `- ${dealership.name}: ${dealership.address}, ${
 - Customer Service: Available through all dealer locations nationwide
 
 ## SEO Focus & Keywords
-Primary Target: "Neighborhood Electric Vehicle" - This is the main SEO term
+Primary Target: "Medium Speed Vehicle" - This is the main SEO term
 Secondary Keywords: electric vehicles, NEV, LSV, street legal electric cars, golf carts, low speed vehicles, eco-friendly transportation, electric utility vehicles, residential electric vehicles, neighborhood transportation, sustainable mobility, electric fleet vehicles, zero emission vehicles
 
 ## External Product Links
@@ -576,7 +576,7 @@ All 33 vehicle models link to corresponding tigongolfcarts.com product pages:
 ${vehicles.map(vehicle => `- ${vehicle.name}: ${vehicle.externalUrl}`).join('\n')}
 
 ## Legal Disclaimer
-EVolution NEV website is operated by an EVolution Golf Cart Dealership and is not directly affiliated with EVOLUTION ELECTRIC VEHICLES manufacturer. All product information, pricing, and specifications are provided by authorized dealership network.
+EVolution MSV website is operated by an EVolution Golf Cart Dealership and is not directly affiliated with EVOLUTION ELECTRIC VEHICLES manufacturer. All product information, pricing, and specifications are provided by authorized dealership network.
 
 ## Data Updated: ${new Date().toLocaleDateString()}
 Total Vehicles: ${vehicles.length} models

@@ -94,8 +94,8 @@ export default function Contact() {
     "url": "https://evolutionmsv.com/contact",
     "mainEntity": {
       "@type": "AutoDealer",
-      "name": "EVolution Neighborhood Electric Vehicles",
-      "url": "https://evolutionnev.com",
+      "name": "EVolution Medium Speed Vehicles",
+      "url": "https://evolutionmsv.com",
       "contactPoint": [
         {
           "@type": "ContactPoint",
@@ -129,7 +129,7 @@ export default function Contact() {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Product",
-          "category": "Neighborhood Electric Vehicle"
+          "category": "Medium Speed Vehicle"
         }
       }
     },
@@ -137,7 +137,7 @@ export default function Contact() {
       "@type": "CommunicateAction",
       "target": {
         "@type": "EntryPoint",
-        "urlTemplate": "https://evolutionnev.com/contact",
+        "urlTemplate": "https://evolutionmsv.com/contact",
         "inLanguage": "en"
       }
     }
@@ -158,10 +158,10 @@ export default function Contact() {
         <div className="bg-white shadow-sm border-b">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div className="text-center">
-              <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Contact EVolution Neighborhood Electric Vehicles</h1>
+              <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Contact EVolution Medium Speed Vehicles</h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Ready to experience neighborhood electric vehicle technology? Get in touch with our team for sales, service, and support. 
-                We're here to help you find the perfect neighborhood electric vehicle solution.
+                Ready to experience medium speed vehicle technology? Get in touch with our team for sales, service, and support. 
+                We're here to help you find the perfect medium speed vehicle solution.
               </p>
             </div>
           </div>
@@ -352,8 +352,8 @@ export default function Contact() {
                     <Mail className="w-5 h-5 text-ev-green" />
                     <div>
                       <div className="font-semibold">Email</div>
-                      <a href="mailto:info@evolutionnev.com" className="text-gray-600 hover:text-ev-blue">
-                        info@evolutionnev.com
+                      <a href="mailto:info@evolutionmsv.com" className="text-gray-600 hover:text-ev-blue">
+                        info@evolutionmsv.com
                       </a>
                     </div>
                   </div>

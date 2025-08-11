@@ -13,6 +13,12 @@ EVolution is a full-stack web application for a medium speed vehicle (MSV) deale
   - Updated FAQ content to reflect MSV terminology
   - Updated policy pages and footer branding
   - Changed canonical URLs from evolutionnev.com to evolutionmsv.com
+  - Converted all "Neighborhood Electric Vehicle" references to "Medium Speed Vehicle" across all pages
+  - Updated all NEV abbreviations to MSV throughout the site
+  - Changed all evolutionnev.com URLs to evolutionmsv.com in sitemap, robots.txt, and all page references
+  - Updated all dealer email addresses from @evolutionnev.com to @evolutionmsv.com
+  - Updated vehicle certification references from "NEV Certified" to "MSV Certified"
+  - Updated footer copyright and dealer descriptions to reflect MSV branding
 - **Complete Vehicle Inventory Expansion**: Expanded from 8 to 33 complete vehicle models (100% of Evolution lineup)
 - **Passenger-Based Category System**: Replaced series-based categories with passenger capacity categories:
   - 2 Seater: CLASSIC 2 PLUS and CLASSIC 2 PRO only (true passenger vehicles)

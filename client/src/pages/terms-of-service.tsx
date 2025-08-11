@@ -12,7 +12,7 @@ export default function TermsOfService() {
     "dateModified": "2024-01-01",
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Neighborhood Electric Vehicles"
+      "name": "EVolution Medium Speed Vehicles"
     }
   };
 
@@ -318,7 +318,7 @@ export default function TermsOfService() {
               </p>
               <div className="bg-ev-light p-4 rounded-lg space-y-2">
                 <div><strong>EVolution Dealership Directory Website</strong></div>
-                <div>Email: legal@evolutionnev.com</div>
+                <div>Email: legal@evolutionmsv.com</div>
                 <div>Phone: 1-844-844-6638</div>
                 <div>Mail: Legal Department, EVolution Dealership Directory, United States</div>
                 <div className="text-sm text-gray-600 mt-2">

@@ -12,7 +12,7 @@ export default function PrivacyPolicy() {
     "dateModified": "2024-01-01",
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Neighborhood Electric Vehicles"
+      "name": "EVolution Medium Speed Vehicles"
     }
   };
 
@@ -450,7 +450,7 @@ export default function PrivacyPolicy() {
               </p>
               <div className="bg-ev-light p-4 rounded-lg space-y-2">
                 <div><strong>EVolution Dealership Directory Website</strong></div>
-                <div>Privacy Officer Email: privacy@evolutionnev.com</div>
+                <div>Privacy Officer Email: privacy@evolutionmsv.com</div>
                 <div>General Contact: 1-844-844-6638</div>
                 <div>Mail: Privacy Department, EVolution Dealership Directory, United States</div>
                 <div className="text-sm text-gray-600 mt-3">

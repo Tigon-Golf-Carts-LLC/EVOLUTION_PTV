@@ -138,20 +138,20 @@ export default function VehicleDetail() {
     "model": vehicle.model,
     "description": vehicle.description,
     "image": [
-      `https://evolutionnev.com${vehicle.imageUrl}`,
-      `https://evolutionnev.com${vehicle.imageUrl}`
+      `https://evolutionmsv.com${vehicle.imageUrl}`,
+      `https://evolutionmsv.com${vehicle.imageUrl}`
     ],
     "brand": {
       "@type": "Brand",
       "name": "EVolution",
-      "url": "https://evolutionnev.com"
+      "url": "https://evolutionmsv.com"
     },
     "manufacturer": {
       "@type": "Organization",
       "name": "EVolution Electric Vehicles",
-      "url": "https://evolutionnev.com"
+      "url": "https://evolutionmsv.com"
     },
-    "category": "Neighborhood Electric Vehicle",
+    "category": "Medium Speed Vehicle",
     "productID": vehicle.id,
     "sku": vehicle.slug,
     "gtin": vehicle.id,
@@ -162,13 +162,13 @@ export default function VehicleDetail() {
       "availability": vehicle.isAvailable ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
       "seller": {
         "@type": "Organization",
-        "name": "EVolution Neighborhood Electric Vehicles",
-        "url": "https://evolutionnev.com",
+        "name": "EVolution Medium Speed Vehicles",
+        "url": "https://evolutionmsv.com",
         "telephone": "+1-844-844-6638",
         "email": "sales@tigongolfcarts.com"
       },
       "validFrom": "2025-01-01",
-      "url": `https://evolutionnev.com/vehicles/${vehicle.slug}`,
+      "url": `https://evolutionmsv.com/vehicles/${vehicle.slug}`,
       "priceValidUntil": "2025-12-31"
     },
     "additionalProperty": [
@@ -195,7 +195,7 @@ export default function VehicleDetail() {
       {
         "@type": "PropertyValue",
         "name": "Street Legal",
-        "value": "Yes - NEV Certified"
+        "value": "Yes - MSV Certified"
       }
     ],
     "aggregateRating": {
@@ -217,7 +217,7 @@ export default function VehicleDetail() {
           "@type": "Person",
           "name": "Customer Review"
         },
-        "reviewBody": "Excellent neighborhood electric vehicle with great range and reliability."
+        "reviewBody": "Excellent medium speed vehicle with great range and reliability."
       }
     ]
   };

@@ -167,7 +167,7 @@ export function Footer() {
               </div>
               <div className="text-gray-300 text-sm flex items-center">
                 <Mail className="w-3 h-3 mr-2" />
-                info@evolutionnev.com
+                info@evolutionmsv.com
               </div>
             </div>
           </div>
@@ -176,8 +176,8 @@ export function Footer() {
         <div className="border-t border-gray-700 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center text-gray-300">
             <div className="mb-4 md:mb-0">
-              <p>&copy; 2024 EVOLUTION Neighborhood Electric Vehicles. All rights reserved.</p>
-              <p className="text-sm">Authorized dealer for premium electric vehicles nationwide. EPA and DOT certified LSV vehicles.</p>
+              <p>&copy; 2024 EVOLUTION Medium Speed Vehicles. All rights reserved.</p>
+              <p className="text-sm">Authorized dealer for premium medium speed vehicles nationwide. EPA and DOT certified MSV vehicles.</p>
             </div>
             <div className="flex flex-wrap gap-4 text-sm">
               <Link href="/privacy-policy">

@@ -8,9 +8,9 @@ export default function ThankYou() {
   return (
     <>
       <SEOHead
-        title="Thank You - EVolution Neighborhood Electric Vehicles"
-        description="Thank you for your interest in EVolution Neighborhood Electric Vehicles. We'll be in touch soon with more information about our electric vehicles."
-        keywords="thank you, EVolution NEV, electric vehicles, neighborhood electric vehicles, contact confirmation"
+        title="Thank You - EVolution Medium Speed Vehicles"
+        description="Thank you for your interest in EVolution Medium Speed Vehicles. We'll be in touch soon with more information about our electric vehicles."
+        keywords="thank you, EVolution MSV, electric vehicles, medium speed vehicles, contact confirmation"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-gray-100">
@@ -21,7 +21,7 @@ export default function ThankYou() {
               <CheckCircle className="w-20 h-20 text-ev-green mx-auto mb-4" />
               <h1 className="text-4xl font-bold text-gray-900 mb-4">Thank You!</h1>
               <p className="text-xl text-gray-600">
-                We've received your message and appreciate your interest in EVolution Neighborhood Electric Vehicles.
+                We've received your message and appreciate your interest in EVolution Medium Speed Vehicles.
               </p>
             </div>
 

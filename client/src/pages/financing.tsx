@@ -310,11 +310,11 @@ export default function Financing() {
             <div className="text-center">
               <h1 className="text-3xl font-bold text-ev-dark flex items-center justify-center">
                 <Calculator className="mr-3" />
-                Neighborhood Electric Vehicle Financing Recommendation Engine
+                Medium Speed Vehicle Financing Recommendation Engine
               </h1>
               <p className="text-gray-600 mt-2 max-w-2xl mx-auto">
                 Get personalized financing recommendations based on your financial profile and preferences. 
-                Find the best loan, lease, or payment option for your EVolution neighborhood electric vehicle.
+                Find the best loan, lease, or payment option for your EVolution medium speed vehicle.
               </p>
             </div>
           </div>
