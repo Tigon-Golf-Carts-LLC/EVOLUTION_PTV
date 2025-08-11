@@ -53,23 +53,43 @@ export const US_STATES = [
 
 export const FAQ_DATA = [
   {
-    question: "What is the range of EVolution vehicles?",
-    answer: "EVolution vehicles offer ranges from 25 to 65 miles per charge, depending on the model. Our Urban Cruiser provides 45 miles, Sport Plus offers 65 miles, and Family Pro delivers 55 miles per charge."
+    question: "What is an Evolution Neighborhood Vehicle (NEV)?",
+    answer: "An Evolution Neighborhood Vehicle is a fully electric, low-speed vehicle designed for local roads and community use. These vehicles are street-legal under federal guidelines with a maximum speed of 25mph and are equipped with features that allow navigation in neighborhoods, resorts, and campuses."
   },
   {
-    question: "How long does it take to charge an EVolution vehicle?",
-    answer: "Charging times vary by model and charging method. Using a standard 110V outlet, full charging takes 6-8 hours. With a 220V level 2 charger, vehicles can be fully charged in 3-4 hours."
+    question: "Are Evolution NEVs street legal?",
+    answer: "Yes, most Evolution NEVs come with all required safety features such as headlights, taillights, turn signals, mirrors, seat belts, and VIN numbers, making them street legal in areas where posted speed limits are 35mph or lower."
   },
   {
-    question: "Are EVolution vehicles street legal?",
-    answer: "Yes, all EVolution vehicles are LSV (Low Speed Vehicle) certified and street legal on roads with speed limits of 35 mph or less. They meet all federal safety standards for neighborhood electric vehicles."
+    question: "How far can I drive on a full charge?",
+    answer: "Depending on the battery pack, load, and terrain, the range can be as low as 25 miles or as high as 60-75 miles on a full charge for Evolution NEVs. Factors such as model, battery type, and driving conditions affect this range."
   },
   {
-    question: "What warranty is included with EVolution vehicles?",
-    answer: "All EVolution vehicles come with a comprehensive 3-year/36,000-mile limited warranty covering the vehicle and a 5-year/50,000-mile warranty on the battery system and electric drivetrain components."
+    question: "How long does it take to charge an Evolution NEV?",
+    answer: "Charging typically takes about 6-8 hours using a standard 110V household outlet. Some models feature smart chargers for faster and more reliable charging."
   },
   {
-    question: "Where can I service my EVolution vehicle?",
-    answer: "EVolution vehicles can be serviced at any of our authorized dealerships across all 50 states. Use our dealer locator to find the nearest service center for maintenance, repairs, and warranty work."
+    question: "What sets Evolution NEVs apart?",
+    answer: "Evolution NEVs feature lithium-ion batteries (standard across their models), street-legal safety features (LED lights, seat belts, turn signals), modern tech (digital dashboards, Bluetooth, touch-screen controls), customization options (paint color, seat materials, accessories), and eco-friendly operation with zero emissions."
+  },
+  {
+    question: "Can I customize my Evolution NEV?",
+    answer: "Yes, customization options include paint schemes, seat materials, wheel types, storage accessories, and tech upgrades like sound systems and touchscreens."
+  },
+  {
+    question: "What type of terrain can Evolution NEVs handle?",
+    answer: "Standard models are suitable for flat ground and paved roads. However, Evolution also offers lifted models with off-road tires for hilly or rough terrains, making them versatile for both urban and outdoor environments."
+  },
+  {
+    question: "Are Evolution NEVs reliable?",
+    answer: "Evolution NEVs are known for their reliability and durability. They use high-quality materials, feature advanced safety measures, and undergo thorough quality control during manufacturing."
+  },
+  {
+    question: "What maintenance is required for Evolution NEVs?",
+    answer: "Maintenance is minimal compared to gas-powered carts. Key tasks include battery care, brake checks, regular cleaning, and occasional software updates if equipped with digital controls."
+  },
+  {
+    question: "Are Evolution NEVs environmentally friendly?",
+    answer: "Yes, they produce zero emissions and are considered eco-friendly. They are a preferred choice in gated communities, resorts, and urban areas concerned with environmental impact."
   }
 ];
