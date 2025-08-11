@@ -57,7 +57,7 @@ export function Footer() {
                 <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Service & Support</a>
               </li>
               <li>
-                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">About EVolution</a>
+                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">About EVolution NEV</a>
               </li>
               <li>
                 <Link href="/contact">
