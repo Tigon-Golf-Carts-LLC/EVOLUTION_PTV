@@ -43,6 +43,30 @@ export default function TermsOfService() {
         </div>
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          {/* Important Disclaimer */}
+          <Card className="mb-8 border-2 border-amber-300 bg-amber-50">
+            <CardHeader>
+              <CardTitle className="flex items-center text-amber-800">
+                <AlertTriangle className="mr-3" />
+                Important Disclaimer - Website Ownership
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="bg-amber-100 border border-amber-300 rounded-lg p-4 mb-4">
+                <p className="text-amber-900 font-semibold leading-relaxed">
+                  <strong>DISCLAIMER:</strong> This website is NOT affiliated with EVOLUTION ELECTRIC VEHICLES, 
+                  the manufacturer. This site is owned and operated by an EVolution Golf Cart Dealership for 
+                  dealership listings so the public can find their local EVolution Dealership.
+                </p>
+              </div>
+              <p className="text-amber-800 leading-relaxed">
+                This website serves as an independent dealership directory to help customers locate authorized 
+                EVolution vehicle dealers in their area. All vehicle sales, service, and warranty matters are 
+                handled directly by individual authorized dealers, not by the manufacturer.
+              </p>
+            </CardContent>
+          </Card>
+
           {/* Introduction */}
           <Card className="mb-8">
             <CardHeader>
@@ -53,9 +77,9 @@ export default function TermsOfService() {
             </CardHeader>
             <CardContent>
               <p className="text-gray-600 leading-relaxed">
-                These Terms of Service ("Terms") constitute a legal agreement between you and EVolution Neighborhood 
-                Electric Vehicles ("EVolution," "we," "us," or "our") governing your use of our website, products, 
-                and services. By accessing or using our services, you agree to be bound by these Terms. If you do not 
+                These Terms of Service ("Terms") constitute a legal agreement between you and this EVolution 
+                dealership directory website ("we," "us," or "our") governing your use of our website and 
+                services. By accessing or using our services, you agree to be bound by these Terms. If you do not 
                 agree to these Terms, please do not use our services.
               </p>
             </CardContent>
@@ -68,11 +92,12 @@ export default function TermsOfService() {
             </CardHeader>
             <CardContent>
               <ul className="space-y-3 text-gray-600">
-                <li><strong>"Service"</strong> refers to the EVolution website, mobile applications, and all related services.</li>
+                <li><strong>"Service"</strong> refers to this dealership directory website, mobile applications, and all related services.</li>
                 <li><strong>"User"</strong> refers to any individual who accesses or uses our Service.</li>
-                <li><strong>"Dealer"</strong> refers to authorized EVolution vehicle dealers and service centers.</li>
-                <li><strong>"Vehicle"</strong> refers to electric vehicles manufactured or distributed by EVolution.</li>
+                <li><strong>"Dealer"</strong> refers to authorized EVolution vehicle dealers and service centers listed on this site.</li>
+                <li><strong>"Vehicle"</strong> refers to electric vehicles manufactured by EVolution and sold through authorized dealers.</li>
                 <li><strong>"Content"</strong> refers to text, images, videos, and other materials available through our Service.</li>
+                <li><strong>"Manufacturer"</strong> refers to EVOLUTION ELECTRIC VEHICLES, which is a separate entity from this website.</li>
               </ul>
             </CardContent>
           </Card>
@@ -292,10 +317,14 @@ export default function TermsOfService() {
                 If you have any questions about these Terms of Service, please contact us:
               </p>
               <div className="bg-ev-light p-4 rounded-lg space-y-2">
-                <div><strong>EVolution Neighborhood Electric Vehicles</strong></div>
+                <div><strong>EVolution Dealership Directory Website</strong></div>
                 <div>Email: legal@evolutionnev.com</div>
                 <div>Phone: 1-844-844-6638</div>
-                <div>Mail: Legal Department, EVolution NEV, United States</div>
+                <div>Mail: Legal Department, EVolution Dealership Directory, United States</div>
+                <div className="text-sm text-gray-600 mt-2">
+                  <em>Note: This contact information is for the dealership directory website only, 
+                  not for EVOLUTION ELECTRIC VEHICLES the manufacturer.</em>
+                </div>
               </div>
             </CardContent>
           </Card>
