@@ -32,7 +32,8 @@ const addDealershipSchema = z.object({
   phone: z.string().min(10, "Phone number must be at least 10 digits"),
   city: z.string().min(1, "City is required"),
   state: z.string().min(1, "State is required"),
-  membershipId: z.string().min(1, "EVolution dealership member ID is required")
+  zipCode: z.string().min(5, "ZIP code is required"),
+  membershipId: z.string().optional()
 });
 
 type AddDealershipForm = z.infer<typeof addDealershipSchema>;
@@ -51,36 +52,40 @@ export default function AddDealership() {
       phone: "",
       city: "",
       state: "",
+      zipCode: "",
       membershipId: ""
     }
   });
 
   const addDealershipMutation = useMutation({
     mutationFn: async (data: AddDealershipForm) => {
-      return apiRequest('/api/dealership-application', {
+      return apiRequest('/api/dealerships', {
         method: 'POST',
         body: JSON.stringify({
           name: data.name,
-          businessName: data.businessName,
-          email: data.email,
-          phone: data.phone,
           address: data.address,
           city: data.city,
           state: data.state,
           zipCode: data.zipCode,
-          experience: data.experience
+          phone: data.phone,
+          email: data.email,
+          membershipId: data.membershipId || null
         })
       });
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['/api/dealerships'] });
       queryClient.invalidateQueries({ queryKey: ['/api/states'] });
-      setLocation('/thank-you');
+      toast({
+        title: "Success!",
+        description: "Dealership added successfully!",
+      });
+      setLocation('/dealerships');
     },
     onError: (error) => {
       toast({
         title: "Error",
-        description: "Failed to submit dealership application. Please try again.",
+        description: "Failed to add dealership. Please try again.",
         variant: "destructive"
       });
     }
@@ -172,8 +177,8 @@ export default function AddDealership() {
                     )}
                   />
 
-                  {/* City and State */}
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {/* City, State, and ZIP Code */}
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                     <FormField
                       control={form.control}
                       name="city"
@@ -211,6 +216,23 @@ export default function AddDealership() {
                               ))}
                             </SelectContent>
                           </Select>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+
+                    <FormField
+                      control={form.control}
+                      name="zipCode"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>ZIP Code *</FormLabel>
+                          <FormControl>
+                            <Input 
+                              placeholder="12345"
+                              {...field}
+                            />
+                          </FormControl>
                           <FormMessage />
                         </FormItem>
                       )}
@@ -262,10 +284,10 @@ export default function AddDealership() {
                     name="membershipId"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>EVolution Dealership Member ID *</FormLabel>
+                        <FormLabel>EVolution Dealership Member ID</FormLabel>
                         <FormControl>
                           <Input 
-                            placeholder="Enter your member ID"
+                            placeholder="Enter your member ID (optional)"
                             {...field}
                           />
                         </FormControl>
