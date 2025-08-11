@@ -56,7 +56,14 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Financing Options</a>
+                <Link href="/financing">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Financing Options</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/faq">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">FAQ</div>
+                </Link>
               </li>
               <li>
                 <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Service & Support</a>

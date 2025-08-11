@@ -28,6 +28,7 @@ import CorrectionsPolicy from "@/pages/corrections-policy";
 import DiversityPolicy from "@/pages/diversity-policy";
 import EthicsPolicy from "@/pages/ethics-policy";
 import StaffingReport from "@/pages/staffing-report";
+import FAQ from "@/pages/faq";
 import NotFound from "@/pages/not-found";
 
 function ScrollToTop() {
@@ -71,6 +72,7 @@ function Router() {
           <Route path="/diversity-policy" component={DiversityPolicy} />
           <Route path="/ethics-policy" component={EthicsPolicy} />
           <Route path="/staffing-report" component={StaffingReport} />
+          <Route path="/faq" component={FAQ} />
           <Route component={NotFound} />
         </Switch>
       </main>
