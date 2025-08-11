@@ -46,6 +46,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/add-dealership">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Add Your Dealership</div>
+                </Link>
+              </li>
+              <li>
                 <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Financing Options</a>
               </li>
               <li>

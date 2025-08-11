@@ -126,22 +126,6 @@ export default function Dealerships() {
             </Card>
           </div>
 
-          {/* Join Network CTA */}
-          <div className="bg-ev-green rounded-lg p-6 mb-8 text-center">
-            <h2 className="text-2xl font-bold text-white mb-4">
-              Join Our Dealership Network
-            </h2>
-            <p className="text-green-100 mb-6">
-              Become an authorized EVolution dealer and bring neighborhood electric vehicles to your community
-            </p>
-            <Link href="/add-dealership">
-              <Button size="lg" className="bg-white text-ev-green hover:bg-gray-100">
-                <Building2 className="w-4 h-4 mr-2" />
-                Add Your Dealership
-              </Button>
-            </Link>
-          </div>
-
           {/* Dealership Grid */}
           {isLoading ? (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -251,8 +235,24 @@ export default function Dealerships() {
             </div>
           )}
 
+          {/* Join Network CTA */}
+          <div className="mt-16 bg-ev-green rounded-lg p-8 text-center">
+            <h2 className="text-3xl font-bold text-white mb-4">
+              Join Our Dealership Network
+            </h2>
+            <p className="text-xl text-green-100 mb-6">
+              Become an authorized EVolution dealer and bring neighborhood electric vehicles to your community
+            </p>
+            <Link href="/add-dealership">
+              <Button size="lg" className="bg-white text-ev-green hover:bg-gray-100">
+                <Building2 className="w-4 h-4 mr-2" />
+                Add Your Dealership
+              </Button>
+            </Link>
+          </div>
+
           {/* CTA Section */}
-          <div className="mt-16 bg-gradient-to-r from-ev-blue to-blue-600 rounded-xl p-8 text-center text-white">
+          <div className="mt-8 bg-gradient-to-r from-ev-blue to-blue-600 rounded-xl p-8 text-center text-white">
             <h2 className="text-2xl font-bold mb-4">Can't Find a Dealer Near You?</h2>
             <p className="text-lg mb-6 text-gray-200">
               We're expanding our dealer network nationwide. Contact us to learn about upcoming locations.
