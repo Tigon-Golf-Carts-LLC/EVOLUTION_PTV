@@ -49,6 +49,16 @@ function ScrollToTop() {
 function Router() {
   return (
     <div className="min-h-screen flex flex-col">
+      {/* Google Tag Manager (noscript) */}
+      <noscript>
+        <iframe 
+          src="https://www.googletagmanager.com/ns.html?id=GTM-55D5R33Q"
+          height="0" 
+          width="0" 
+          style={{display:"none", visibility:"hidden"}}
+        />
+      </noscript>
+      
       <ScrollToTop />
       <Header />
       <main className="flex-1">
