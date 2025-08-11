@@ -129,9 +129,6 @@ export function Footer() {
               <li>
                 <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Warranty Info</a>
               </li>
-              <li>
-                <a href="/sitemap.xml" className="text-gray-300 hover:text-ev-orange transition-colors">Sitemap</a>
-              </li>
             </ul>
           </div>
         </div>
