@@ -1,5 +1,6 @@
-import { useQuery } from "@tanstack/react-query";
+import { useQuery, useMutation } from "@tanstack/react-query";
 import { useParams, Link } from "wouter";
+import { useState } from "react";
 import { type Vehicle } from "@shared/schema";
 import { SEOHead } from "@/components/seo-head";
 import { VehicleCard } from "@/components/vehicle-card";
@@ -7,6 +8,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { useToast } from "@/hooks/use-toast";
+import { apiRequest } from "@/lib/queryClient";
 import { 
   ArrowLeft, 
   Battery, 
@@ -16,11 +21,26 @@ import {
   DollarSign,
   Phone,
   MapPin,
-  ExternalLink
+  ExternalLink,
+  Mail
 } from "lucide-react";
+
+interface ContactForm {
+  firstName: string;
+  lastName: string;
+  phone: string;
+  email: string;
+}
 
 export default function VehicleDetail() {
   const { slug } = useParams();
+  const { toast } = useToast();
+  const [formData, setFormData] = useState<ContactForm>({
+    firstName: "",
+    lastName: "",
+    phone: "",
+    email: ""
+  });
   
   const { data: vehicle, isLoading, error } = useQuery<Vehicle>({
     queryKey: ["/api/vehicles", slug],
@@ -29,6 +49,52 @@ export default function VehicleDetail() {
   const { data: allVehicles } = useQuery<Vehicle[]>({
     queryKey: ["/api/vehicles"],
   });
+
+  const contactMutation = useMutation({
+    mutationFn: async (data: ContactForm & { vehicleName: string }) => {
+      return apiRequest("/api/contact/vehicle", {
+        method: "POST",
+        body: JSON.stringify(data),
+      });
+    },
+    onSuccess: () => {
+      toast({
+        title: "Message Sent!",
+        description: "Thank you for your interest. We'll contact you soon!",
+      });
+      setFormData({ firstName: "", lastName: "", phone: "", email: "" });
+    },
+    onError: () => {
+      toast({
+        title: "Error",
+        description: "Failed to send message. Please try again.",
+        variant: "destructive",
+      });
+    },
+  });
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!vehicle) return;
+    
+    if (!formData.firstName || !formData.lastName || !formData.phone || !formData.email) {
+      toast({
+        title: "Please fill all fields",
+        description: "All form fields are required.",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    contactMutation.mutate({
+      ...formData,
+      vehicleName: vehicle.name
+    });
+  };
+
+  const handleInputChange = (field: keyof ContactForm, value: string) => {
+    setFormData(prev => ({ ...prev, [field]: value }));
+  };
 
   if (isLoading) {
     return (
@@ -203,6 +269,69 @@ export default function VehicleDetail() {
                       View {vehicle.name} Details
                     </Button>
                   )}
+
+                  {/* Contact Form */}
+                  <Card className="mt-6">
+                    <CardHeader>
+                      <CardTitle className="flex items-center">
+                        <Mail className="w-5 h-5 mr-2 text-ev-blue" />
+                        Get More Information
+                      </CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <form onSubmit={handleSubmit} className="space-y-4">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                          <div>
+                            <Label htmlFor="firstName">First Name</Label>
+                            <Input
+                              id="firstName"
+                              type="text"
+                              value={formData.firstName}
+                              onChange={(e) => handleInputChange("firstName", e.target.value)}
+                              required
+                            />
+                          </div>
+                          <div>
+                            <Label htmlFor="lastName">Last Name</Label>
+                            <Input
+                              id="lastName"
+                              type="text"
+                              value={formData.lastName}
+                              onChange={(e) => handleInputChange("lastName", e.target.value)}
+                              required
+                            />
+                          </div>
+                        </div>
+                        <div>
+                          <Label htmlFor="phone">Phone Number</Label>
+                          <Input
+                            id="phone"
+                            type="tel"
+                            value={formData.phone}
+                            onChange={(e) => handleInputChange("phone", e.target.value)}
+                            required
+                          />
+                        </div>
+                        <div>
+                          <Label htmlFor="email">Email Address</Label>
+                          <Input
+                            id="email"
+                            type="email"
+                            value={formData.email}
+                            onChange={(e) => handleInputChange("email", e.target.value)}
+                            required
+                          />
+                        </div>
+                        <Button 
+                          type="submit" 
+                          className="w-full bg-ev-blue hover:bg-blue-700"
+                          disabled={contactMutation.isPending}
+                        >
+                          {contactMutation.isPending ? "Sending..." : "Send Information Request"}
+                        </Button>
+                      </form>
+                    </CardContent>
+                  </Card>
                 </div>
               </div>
             </div>

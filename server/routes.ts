@@ -1,6 +1,7 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
+import { sendContactEmail } from "./email";
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // Vehicles
@@ -247,6 +248,35 @@ electric vehicles, neighborhood electric vehicles, NEV, LSV, eco-friendly transp
       res.send(llmsContent);
     } catch (error) {
       res.status(500).json({ error: "Failed to generate LLMs content" });
+    }
+  });
+
+  // Contact form email endpoint
+  app.post("/api/contact/vehicle", async (req, res) => {
+    try {
+      const { firstName, lastName, phone, email, vehicleName } = req.body;
+      
+      // Validate required fields
+      if (!firstName || !lastName || !phone || !email || !vehicleName) {
+        return res.status(400).json({ error: "All fields are required" });
+      }
+
+      // Basic email validation
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        return res.status(400).json({ error: "Invalid email format" });
+      }
+
+      // Send email
+      await sendContactEmail({ firstName, lastName, phone, email, vehicleName });
+      
+      res.json({ 
+        success: true, 
+        message: "Your inquiry has been sent successfully. We'll contact you soon!" 
+      });
+    } catch (error) {
+      console.error('Contact form error:', error);
+      res.status(500).json({ error: "Failed to send your inquiry. Please try again." });
     }
   });
 
