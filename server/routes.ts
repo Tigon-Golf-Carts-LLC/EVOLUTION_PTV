@@ -454,17 +454,17 @@ Allow: /`;
       const states = await storage.getStates();
       const dealerships = await storage.getDealerships();
       
-      const llmsContent = `# EVolution Neighborhood Electric Vehicles - LLM Information
+      const llmsContent = `# EVolution Medium Speed Vehicles - LLM Information
 
 ## Company Information
-- Name: EVolution Neighborhood Electric Vehicles
-- Website: https://evolutionnev.com
-- Industry: Automotive Dealership - Neighborhood Electric Vehicles (NEV)
+- Name: EVolution Medium Speed Vehicles
+- Website: https://evolutionmsv.com
+- Industry: Automotive Dealership - Medium Speed Vehicles (MSV)
 - Specialization: Street Legal Electric Vehicles, Low Speed Vehicles (LSV), Golf Carts
 - Service Area: United States (All 50 States)
 - Primary Phone: 1-844-844-6638
 - Sales Email: sales@tigongolfcarts.com
-- Website Contact: evolutionnev.com/contact
+- Website Contact: evolutionmsv.com/contact
 
 ## Complete Vehicle Inventory (33 Models)
 

@@ -225,11 +225,11 @@ export default function VehicleDetail() {
   return (
     <>
       <SEOHead
-        title={`${vehicle.name} | EVolution Neighborhood Electric Vehicle Details & Specifications`}
-        description={`${vehicle.description} Starting at $${vehicle.price.toLocaleString()} with ${vehicle.range} mile range. Learn more about this premium neighborhood electric vehicle.`}
-        keywords={`${vehicle.name}, ${vehicle.model}, neighborhood electric vehicle, NEV, ${vehicle.category} electric car`}
+        title={`${vehicle.name} | EVolution Medium Speed Vehicle Details & Specifications`}
+        description={`${vehicle.description} Starting at $${vehicle.price.toLocaleString()} with ${vehicle.range} mile range. Learn more about this premium medium speed vehicle.`}
+        keywords={`${vehicle.name}, ${vehicle.model}, medium speed vehicle, MSV, ${vehicle.category} electric car`}
         structuredData={structuredData}
-        canonical={`https://evolutionnev.com/inventory/${vehicle.slug}`}
+        canonical={`https://evolutionmsv.com/inventory/${vehicle.slug}`}
       />
 
       <div className="min-h-screen bg-gray-50">

@@ -146,11 +146,11 @@ export default function Contact() {
   return (
     <>
       <SEOHead
-        title="Contact EVolution Neighborhood Electric Vehicles | Sales, Service & Support"
-        description="Contact EVolution for neighborhood electric vehicle sales, service, and support. Get in touch with our team for quotes, dealer information, and customer service."
-        keywords="contact EVolution, neighborhood electric vehicle support, NEV customer service, dealer contact, electric car sales"
+        title="Contact EVolution Medium Speed Vehicles | Sales, Service & Support"
+        description="Contact EVolution for medium speed vehicle sales, service, and support. Get in touch with our team for quotes, dealer information, and customer service."
+        keywords="contact EVolution, medium speed vehicle support, MSV customer service, dealer contact, electric car sales"
         structuredData={structuredData}
-        canonical="https://evolutionnev.com/contact"
+        canonical="https://evolutionmsv.com/contact"
       />
 
       <div className="min-h-screen bg-gray-50">

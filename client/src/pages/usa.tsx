@@ -65,11 +65,11 @@ export default function USA() {
   return (
     <>
       <SEOHead
-        title="EVolution Neighborhood Electric Vehicles USA | Nationwide NEV Dealer Network"
-        description="Discover EVolution's nationwide neighborhood electric vehicle network across all 50 US states. Find authorized dealers, service centers, and premium NEVs nationwide."
-        keywords="USA neighborhood electric vehicle dealers, nationwide NEV network, electric cars America, EVolution USA dealers"
+        title="EVolution Medium Speed Vehicles USA | Nationwide MSV Dealer Network"
+        description="Discover EVolution's nationwide medium speed vehicle network across all 50 US states. Find authorized dealers, service centers, and premium MSVs nationwide."
+        keywords="USA medium speed vehicle dealers, nationwide MSV network, electric cars America, EVolution USA dealers"
         structuredData={structuredData}
-        canonical="https://evolutionnev.com/usa"
+        canonical="https://evolutionmsv.com/usa"
       />
 
       <div className="min-h-screen bg-gray-50">

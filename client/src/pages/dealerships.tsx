@@ -62,11 +62,11 @@ export default function Dealerships() {
   return (
     <>
       <SEOHead
-        title="EVolution Neighborhood Electric Vehicle Dealerships | Find Authorized NEV Dealers"
-        description="Find authorized EVolution neighborhood electric vehicle dealerships near you. Get contact information, addresses, and directions to NEV dealers across the United States."
-        keywords="EVolution dealers, neighborhood electric vehicle dealerships, NEV dealers, authorized dealers, electric car dealers"
+        title="EVolution Medium Speed Vehicle Dealerships | Find Authorized MSV Dealers"
+        description="Find authorized EVolution medium speed vehicle dealerships near you. Get contact information, addresses, and directions to MSV dealers across the United States."
+        keywords="EVolution dealers, medium speed vehicle dealerships, MSV dealers, authorized dealers, electric car dealers"
         structuredData={structuredData}
-        canonical="https://evolutionnev.com/dealerships"
+        canonical="https://evolutionmsv.com/dealerships"
       />
 
       <div className="min-h-screen bg-gray-50">

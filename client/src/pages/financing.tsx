@@ -53,13 +53,13 @@ export default function Financing() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "FinancialService",
-    "name": "EVolution Neighborhood Electric Vehicle Financing",
-    "description": "Comprehensive financing solutions for neighborhood electric vehicles with personalized recommendations and competitive rates",
-    "url": "https://evolutionnev.com/financing",
+    "name": "EVolution Medium Speed Vehicle Financing",
+    "description": "Comprehensive financing solutions for medium speed vehicles with personalized recommendations and competitive rates",
+    "url": "https://evolutionmsv.com/financing",
     "provider": {
       "@type": "AutoDealer",
-      "name": "EVolution Neighborhood Electric Vehicles",
-      "url": "https://evolutionnev.com",
+      "name": "EVolution Medium Speed Vehicles",
+      "url": "https://evolutionmsv.com",
       "telephone": "+1-844-844-6638",
       "email": "sales@tigongolfcarts.com"
     },
@@ -107,7 +107,7 @@ export default function Financing() {
         }
       ]
     },
-    "termsOfService": "https://evolutionnev.com/terms-of-service",
+    "termsOfService": "https://evolutionmsv.com/terms-of-service",
     "featureList": [
       "Personalized financing recommendations",
       "Competitive interest rates",
@@ -119,7 +119,7 @@ export default function Financing() {
     "financialProduct": {
       "@type": "LoanOrCredit",
       "name": "Electric Vehicle Financing",
-      "description": "Specialized financing for neighborhood electric vehicles",
+      "description": "Specialized financing for medium speed vehicles",
       "loanType": "Auto Loan",
       "currency": "USD",
       "amount": {
@@ -177,7 +177,7 @@ export default function Financing() {
           monthlyPayment: calculateMonthlyPayment(loanAmount, apr, profile.preferredTerm),
           totalCost: profile.vehiclePrice + (calculateMonthlyPayment(loanAmount, apr, profile.preferredTerm) * profile.preferredTerm - loanAmount),
           downPayment: profile.downPayment,
-          provider: 'NEV Financial Services',
+          provider: 'MSV Financial Services',
           features: ['Flexible terms', '24/7 customer support', 'Gap insurance available'],
           bestFor: ['Good credit', 'Flexible payments', 'Additional protection'],
           score: calculateScore(profile, apr, profile.preferredTerm, loanAmount)
@@ -296,11 +296,11 @@ export default function Financing() {
   return (
     <>
       <SEOHead
-        title="Neighborhood Electric Vehicle Financing Calculator | EVolution NEV"
-        description="Get personalized financing recommendations for your neighborhood electric vehicle purchase. Compare loans, leases, and payment options with our intelligent financing calculator."
-        keywords="neighborhood electric vehicle financing, NEV loans, auto financing calculator, lease options, electric car payments"
+        title="Medium Speed Vehicle Financing Calculator | EVolution MSV"
+        description="Get personalized financing recommendations for your medium speed vehicle purchase. Compare loans, leases, and payment options with our intelligent financing calculator."
+        keywords="medium speed vehicle financing, MSV loans, auto financing calculator, lease options, electric car payments"
         structuredData={structuredData}
-        canonical="https://evolutionnev.com/financing"
+        canonical="https://evolutionmsv.com/financing"
       />
 
       <div className="min-h-screen bg-gray-50">
