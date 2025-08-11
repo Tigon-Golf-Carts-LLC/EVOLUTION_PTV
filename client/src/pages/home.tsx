@@ -116,14 +116,14 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button 
                   size="lg" 
-                  className="bg-white text-ev-green hover:text-ev-orange text-lg px-8 py-4 border-2 border-white"
+                  className="btn-wide bg-white text-ev-green hover:text-ev-orange text-lg px-8 py-4 border-2 border-white"
                   onClick={() => window.location.href = 'tel:1-844-844-6638'}
                 >
                   <Phone className="mr-2" />
                   Call Now
                 </Button>
                 <Link href="/inventory">
-                  <Button size="lg" variant="outline" className="border-2 border-white text-ev-green hover:text-ev-orange text-lg px-8 py-4">
+                  <Button size="lg" variant="outline" className="btn-wide border-2 border-white text-ev-green hover:text-ev-orange text-lg px-8 py-4">
                     <Car className="mr-2" />
                     Browse Inventory
                   </Button>
@@ -145,7 +145,7 @@ export default function Home() {
           </div>
 
           {vehiclesLoading ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid-mobile-3 gap-4 sm:gap-6 lg:gap-8">
               {[1, 2, 3].map((i) => (
                 <div key={i} className="bg-white rounded-xl shadow-lg overflow-hidden animate-pulse">
                   <div className="aspect-square bg-gray-300"></div>
@@ -158,7 +158,7 @@ export default function Home() {
               ))}
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid-mobile-3 gap-4 sm:gap-6 lg:gap-8">
               {featuredVehicles?.map((vehicle) => (
                 <VehicleCard key={vehicle.id} vehicle={vehicle} />
               ))}
@@ -167,7 +167,7 @@ export default function Home() {
 
           <div className="text-center mt-12">
             <Link href="/inventory">
-              <Button size="lg" className="bg-white text-ev-green hover:text-ev-orange border border-ev-green px-8 py-4">
+              <Button size="lg" className="btn-wide bg-white text-ev-green hover:text-ev-orange border border-ev-green px-8 py-4">
                 <Car className="mr-2" />
                 View All Inventory
               </Button>
@@ -186,7 +186,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid-mobile-4 gap-6 sm:gap-8">
             <div className="text-center">
               <div className="bg-ev-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Leaf className="w-8 h-8" />

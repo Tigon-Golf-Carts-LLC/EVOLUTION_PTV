@@ -111,7 +111,7 @@ export default function Inventory() {
               
               <div className="flex flex-col sm:flex-row gap-4">
                 <Select value={urlCategory || categoryFilter} onValueChange={setCategoryFilter}>
-                  <SelectTrigger className="w-40">
+                  <SelectTrigger className="w-full sm:w-40">
                     <SelectValue placeholder="Category" />
                   </SelectTrigger>
                   <SelectContent>
@@ -126,7 +126,7 @@ export default function Inventory() {
                 </Select>
 
                 <Select value={priceFilter} onValueChange={setPriceFilter}>
-                  <SelectTrigger className="w-40">
+                  <SelectTrigger className="w-full sm:w-40">
                     <SelectValue placeholder="Price Range" />
                   </SelectTrigger>
                   <SelectContent>
@@ -139,7 +139,7 @@ export default function Inventory() {
 
                 <Button 
                   variant="outline" 
-                  className="text-ev-green hover:text-ev-orange border-ev-green"
+                  className="btn-standard text-ev-green hover:text-ev-orange border-ev-green"
                   onClick={() => {
                     setSearchTerm("");
                     setCategoryFilter("all");
@@ -155,7 +155,7 @@ export default function Inventory() {
 
           {/* Vehicle Grid */}
           {isLoading ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid-mobile-3 gap-4 sm:gap-6 lg:gap-8">
               {[1, 2, 3, 4, 5, 6].map((i) => (
                 <div key={i} className="bg-white rounded-xl shadow-lg overflow-hidden animate-pulse">
                   <div className="aspect-square bg-gray-300"></div>
@@ -180,13 +180,13 @@ export default function Inventory() {
                   setCategoryFilter("all");
                   setPriceFilter("all");
                 }}
-                className="bg-ev-green hover:bg-green-700"
+                className="btn-standard bg-ev-green hover:bg-ev-orange text-white"
               >
                 View All Vehicles
               </Button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid-mobile-3 gap-4 sm:gap-6 lg:gap-8">
               {filteredVehicles.map((vehicle) => (
                 <VehicleCard key={vehicle.id} vehicle={vehicle} />
               ))}

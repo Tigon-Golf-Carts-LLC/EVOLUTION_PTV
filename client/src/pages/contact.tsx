@@ -166,8 +166,8 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+        <div className="max-w-7xl mx-auto container-mobile py-8 sm:py-12">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-12">
             {/* Contact Form */}
             <div className="lg:col-span-2">
               <Card>
@@ -180,7 +180,7 @@ export default function Contact() {
                 <CardContent>
                   <Form {...form}>
                     <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div className="grid-mobile-2 gap-4">
                         <FormField
                           control={form.control}
                           name="firstName"
@@ -209,7 +209,7 @@ export default function Contact() {
                         />
                       </div>
 
-                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div className="grid-mobile-2 gap-4">
                         <FormField
                           control={form.control}
                           name="email"
@@ -238,7 +238,7 @@ export default function Contact() {
                         />
                       </div>
 
-                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div className="grid-mobile-2 gap-4">
                         <FormField
                           control={form.control}
                           name="state"
@@ -313,7 +313,7 @@ export default function Contact() {
                       <Button 
                         type="submit" 
                         size="lg" 
-                        className="w-full bg-white text-ev-green hover:text-ev-orange border border-ev-green"
+                        className="btn-full bg-white text-ev-green hover:text-ev-orange border border-ev-green"
                         disabled={isSubmitting}
                       >
                         {isSubmitting ? (

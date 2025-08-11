@@ -153,13 +153,13 @@ export default function Dealerships() {
               </p>
               <Button 
                 onClick={() => setSearchTerm("")}
-                className="bg-white text-ev-green hover:text-ev-orange border border-ev-green"
+                className="btn-standard bg-white text-ev-green hover:text-ev-orange border border-ev-green"
               >
                 View All Dealerships
               </Button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid-mobile-3 gap-4 sm:gap-6">
               {filteredDealerships.map((dealership) => (
                 <Card key={dealership.id} className="hover:shadow-lg transition-shadow">
                   <CardHeader>

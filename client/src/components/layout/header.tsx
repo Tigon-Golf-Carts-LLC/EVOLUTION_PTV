@@ -186,7 +186,7 @@ export function Header() {
 
                 <NavigationMenuItem>
                   <Link href="/contact">
-                    <Button className="bg-white text-ev-green hover:text-ev-orange border border-ev-green">
+                    <Button className="btn-standard bg-white text-ev-green hover:text-ev-orange border border-ev-green">
                       <Phone className="w-4 h-4 mr-2" />
                       Contact
                     </Button>

@@ -246,7 +246,7 @@ export default function VehicleDetail() {
           </div>
         </div>
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="max-w-7xl mx-auto container-mobile py-8">
           {/* Vehicle Header */}
           <div className="mb-8">
             <Link href="/inventory">
@@ -256,7 +256,7 @@ export default function VehicleDetail() {
               </Button>
             </Link>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
               {/* Vehicle Image */}
               <div className="aspect-square overflow-hidden rounded-xl shadow-lg">
                 <img 
@@ -322,14 +322,14 @@ export default function VehicleDetail() {
                   <div className="flex flex-col sm:flex-row gap-4">
                     <Button 
                       size="lg" 
-                      className="bg-white text-ev-green hover:text-ev-orange border border-ev-green flex-1"
+                      className="btn-wide bg-white text-ev-green hover:text-ev-orange border border-ev-green"
                       onClick={() => window.location.href = 'tel:1-844-844-6638'}
                     >
                       <Phone className="w-4 h-4 mr-2" />
                       Request Quote
                     </Button>
                     <Link href="/dealerships">
-                      <Button size="lg" variant="outline" className="flex-1 text-ev-green hover:text-ev-orange border-ev-green">
+                      <Button size="lg" variant="outline" className="btn-wide text-ev-green hover:text-ev-orange border-ev-green">
                         <MapPin className="w-4 h-4 mr-2" />
                         Find Dealer
                       </Button>
@@ -339,7 +339,7 @@ export default function VehicleDetail() {
                     <Button 
                       size="lg" 
                       variant="outline"
-                      className="w-full text-ev-green hover:text-ev-orange border-ev-green"
+                      className="btn-full text-ev-green hover:text-ev-orange border-ev-green"
                       onClick={() => window.open(vehicle.externalUrl!, '_blank')}
                     >
                       <ExternalLink className="w-4 h-4 mr-2" />
@@ -357,7 +357,7 @@ export default function VehicleDetail() {
                     </CardHeader>
                     <CardContent>
                       <form onSubmit={handleSubmit} className="space-y-4">
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div className="grid-mobile-2 gap-4">
                           <div>
                             <Label htmlFor="firstName">First Name</Label>
                             <Input
@@ -401,7 +401,7 @@ export default function VehicleDetail() {
                         </div>
                         <Button 
                           type="submit" 
-                          className="w-full bg-ev-blue hover:bg-blue-700"
+                          className="btn-full bg-ev-blue hover:bg-blue-700"
                           disabled={contactMutation.isPending}
                         >
                           {contactMutation.isPending ? "Sending..." : "Send Information Request"}
@@ -417,7 +417,7 @@ export default function VehicleDetail() {
           <Separator className="my-8" />
 
           {/* Vehicle Specifications */}
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+          <div className="grid-mobile-3 gap-4 sm:gap-6 lg:gap-8 mb-12">
             <Card>
               <CardHeader>
                 <CardTitle className="flex items-center">

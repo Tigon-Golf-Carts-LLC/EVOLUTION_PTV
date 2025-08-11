@@ -145,4 +145,55 @@
   .hover\:text-ev-yellow:hover {
     color: var(--ev-yellow);
   }
+
+  /* Standard Button Widths */
+  .btn-standard {
+    @apply w-full sm:w-auto min-w-[160px];
+  }
+  
+  .btn-wide {
+    @apply w-full sm:w-auto min-w-[200px];
+  }
+  
+  .btn-full {
+    @apply w-full;
+  }
+
+  /* Mobile-friendly spacing */
+  .container-mobile {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-mobile {
+    @apply py-8 sm:py-12 lg:py-16;
+  }
+  
+  .text-mobile {
+    @apply text-sm sm:text-base;
+  }
+  
+  .heading-mobile {
+    @apply text-xl sm:text-2xl lg:text-3xl;
+  }
+  
+  .card-mobile {
+    @apply p-4 sm:p-6 lg:p-8;
+  }
+  
+  /* Grid responsiveness */
+  .grid-mobile-1 {
+    @apply grid grid-cols-1;
+  }
+  
+  .grid-mobile-2 {
+    @apply grid grid-cols-1 sm:grid-cols-2;
+  }
+  
+  .grid-mobile-3 {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3;
+  }
+  
+  .grid-mobile-4 {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4;
+  }
 }

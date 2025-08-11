@@ -301,7 +301,7 @@ export default function AddDealership() {
                     <Button 
                       type="submit" 
                       size="lg" 
-                      className="w-full bg-ev-green hover:bg-ev-orange text-white"
+                      className="btn-full bg-ev-green hover:bg-ev-orange text-white"
                       disabled={addDealershipMutation.isPending}
                     >
                       {addDealershipMutation.isPending ? "Adding Dealership..." : "Add Dealership"}
@@ -318,7 +318,7 @@ export default function AddDealership() {
               <h2 className="text-2xl font-bold text-ev-dark mb-4">
                 Benefits of Joining EVolution
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+              <div className="grid-mobile-3 gap-4 sm:gap-6 mt-6">
                 <div>
                   <h3 className="font-semibold text-ev-green mb-2">Quality Products</h3>
                   <p className="text-gray-600">Premium neighborhood electric vehicles with advanced technology</p>
