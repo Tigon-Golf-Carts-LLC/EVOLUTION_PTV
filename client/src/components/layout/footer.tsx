@@ -6,7 +6,7 @@ export function Footer() {
   return (
     <footer className="bg-ev-dark text-white py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
           {/* Company Info */}
           <div>
             <h3 className="text-xl font-bold mb-4 text-ev-orange flex items-center">
@@ -109,38 +109,79 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Contact & Legal */}
+          {/* Content Policies */}
           <div>
-            <h4 className="text-lg font-semibold mb-4">Contact & Legal</h4>
+            <h4 className="text-lg font-semibold mb-4">Content Policies</h4>
             <ul className="space-y-2">
-              <li className="text-gray-300 flex items-center">
-                <Phone className="w-4 h-4 mr-2" />
-                1-844-844-6638
-              </li>
-              <li className="text-gray-300 flex items-center">
-                <Mail className="w-4 h-4 mr-2" />
-                info@evolutionnev.com
-              </li>
               <li>
-                <Link href="/privacy-policy">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Privacy Policy</div>
+                <Link href="/publishing-policy">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Publishing Policy</div>
                 </Link>
               </li>
               <li>
-                <Link href="/terms-of-service">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Terms of Service</div>
+                <Link href="/feedback-policy">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Feedback Policy</div>
                 </Link>
               </li>
               <li>
-                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Warranty Info</a>
+                <Link href="/corrections-policy">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Corrections Policy</div>
+                </Link>
               </li>
             </ul>
           </div>
+
+          {/* Work Policies & Contact */}
+          <div>
+            <h4 className="text-lg font-semibold mb-4">Work Policies</h4>
+            <ul className="space-y-2">
+              <li>
+                <Link href="/diversity-policy">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Diversity Policy</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/ethics-policy">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Ethics Policy</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/staffing-report">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">Staffing Report</div>
+                </Link>
+              </li>
+            </ul>
+            
+            <div className="mt-6">
+              <h5 className="text-sm font-semibold mb-2 text-ev-orange">Contact</h5>
+              <div className="text-gray-300 text-sm flex items-center mb-1">
+                <Phone className="w-3 h-3 mr-2" />
+                1-844-844-6638
+              </div>
+              <div className="text-gray-300 text-sm flex items-center">
+                <Mail className="w-3 h-3 mr-2" />
+                info@evolutionnev.com
+              </div>
+            </div>
+          </div>
         </div>
 
-        <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
-          <p>&copy; 2024 EVolution Neighborhood Electric Vehicles. All rights reserved.</p>
-          <p className="mt-2 text-sm">Authorized dealer for premium electric vehicles nationwide. EPA and DOT certified LSV vehicles.</p>
+        <div className="border-t border-gray-700 mt-8 pt-8">
+          <div className="flex flex-col md:flex-row justify-between items-center text-gray-300">
+            <div className="mb-4 md:mb-0">
+              <p>&copy; 2024 EVolution Neighborhood Electric Vehicles. All rights reserved.</p>
+              <p className="text-sm">Authorized dealer for premium electric vehicles nationwide. EPA and DOT certified LSV vehicles.</p>
+            </div>
+            <div className="flex flex-wrap gap-4 text-sm">
+              <Link href="/privacy-policy">
+                <div className="text-gray-300 hover:text-ev-orange transition-colors">Privacy</div>
+              </Link>
+              <Link href="/terms-of-service">
+                <div className="text-gray-300 hover:text-ev-orange transition-colors">Terms</div>
+              </Link>
+              <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Warranty</a>
+            </div>
+          </div>
         </div>
       </div>
     </footer>

@@ -22,6 +22,12 @@ import Financing from "@/pages/financing";
 import PrivacyPolicy from "@/pages/privacy-policy";
 import TermsOfService from "@/pages/terms-of-service";
 import ThankYou from "@/pages/thank-you";
+import PublishingPolicy from "@/pages/publishing-policy";
+import FeedbackPolicy from "@/pages/feedback-policy";
+import CorrectionsPolicy from "@/pages/corrections-policy";
+import DiversityPolicy from "@/pages/diversity-policy";
+import EthicsPolicy from "@/pages/ethics-policy";
+import StaffingReport from "@/pages/staffing-report";
 import NotFound from "@/pages/not-found";
 
 function ScrollToTop() {
@@ -59,6 +65,12 @@ function Router() {
           <Route path="/privacy-policy" component={PrivacyPolicy} />
           <Route path="/terms-of-service" component={TermsOfService} />
           <Route path="/thank-you" component={ThankYou} />
+          <Route path="/publishing-policy" component={PublishingPolicy} />
+          <Route path="/feedback-policy" component={FeedbackPolicy} />
+          <Route path="/corrections-policy" component={CorrectionsPolicy} />
+          <Route path="/diversity-policy" component={DiversityPolicy} />
+          <Route path="/ethics-policy" component={EthicsPolicy} />
+          <Route path="/staffing-report" component={StaffingReport} />
           <Route component={NotFound} />
         </Switch>
       </main>
