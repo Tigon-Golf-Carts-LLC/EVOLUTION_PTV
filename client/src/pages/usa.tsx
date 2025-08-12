@@ -32,8 +32,8 @@ export default function USA() {
   });
 
   const featuredVehicles = vehicles?.filter(v => v.isFeatured) || [];
-  const totalDealers = states?.reduce((sum, state) => sum + state.dealerCount, 0) || 0;
-  const topStates = states?.sort((a, b) => b.dealerCount - a.dealerCount).slice(0, 8) || [];
+  const totalDealers = states?.reduce((sum, state) => sum + (state.dealerCount || 0), 0) || 0;
+  const topStates = states?.sort((a, b) => (b.dealerCount || 0) - (a.dealerCount || 0)).slice(0, 8) || [];
 
   const structuredData = {
     "@context": "https://schema.org",
