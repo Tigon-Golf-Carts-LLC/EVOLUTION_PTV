@@ -47,6 +47,8 @@ EVolution is a full-stack web application for a medium speed vehicle (MSV) deale
 - **Dedicated FAQ Page**: Created comprehensive FAQ page with 47 detailed questions covering all aspects of Evolution MSV ownership, maintenance, purchasing, and support with structured data for search engines
 - **Google Tag Manager & Analytics Integration**: Implemented complete Google Tag Manager (GTM-55D5R33Q) and Google Analytics (G-90WXB905MF) tracking across all website pages with proper head and noscript fallback implementation
 - **Self-Hosted Email System**: Implemented complete email functionality using nodemailer with SMTP configuration for contact forms, vehicle inquiries, and dealership applications - all emails sent to sales@tigongolfcarts.com
+- **Complete Color Theme Conversion to Blue (August 12, 2025)**: Converted entire website theme from green to blue color scheme across all components, buttons, navigation, and accent colors while maintaining brand consistency
+- **New Hero Background Image**: Updated homepage hero section with stunning Evolution XT6 red vehicle in desert landscape with blue LED lighting effects to showcase flagship MSV model
 
 ## User Preferences
 

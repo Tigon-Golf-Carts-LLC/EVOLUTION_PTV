@@ -27,7 +27,7 @@ export default function Home() {
     "name": "EVolution Medium Speed Vehicles",
     "alternateName": "EVolution MSV",
     "url": "https://evolutionmsv.com",
-    "logo": "https://evolutionmsv.com/attached_assets/evolution-msv-logo.png",
+    "logo": "https://evolutionmsv.com/attached_assets/EVOLUTIONMSV_1755000830377.png",
     "description": "Premier dealership network specializing in medium speed vehicles (MSV) and electric transportation solutions. Offering eco-friendly vehicles across all 50 US states.",
     "slogan": "Premium Medium Speed Vehicles for Sustainable Communities",
     "address": {

@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Car, Phone, Mail, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
-const evolutionLogo = "/attached_assets/evolution-msv-logo.png";
+const evolutionLogo = "/attached_assets/EVOLUTIONMSV_1755000830377.png";
 
 export function Footer() {
   return (
