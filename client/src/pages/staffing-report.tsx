@@ -192,17 +192,17 @@ export default function StaffingReport() {
                 <div className="grid md:grid-cols-3 gap-4">
                   <div className="bg-ev-light p-4 rounded-lg text-center">
                     <h4 className="font-semibold text-ev-dark mb-2">Senior Level</h4>
-                    <p className="text-2xl font-bold text-ev-green">12</p>
+                    <p className="text-2xl font-bold text-ev-blue">12</p>
                     <p className="text-sm text-gray-600">5+ years experience</p>
                   </div>
                   <div className="bg-ev-light p-4 rounded-lg text-center">
                     <h4 className="font-semibold text-ev-dark mb-2">Mid Level</h4>
-                    <p className="text-2xl font-bold text-ev-green">18</p>
+                    <p className="text-2xl font-bold text-ev-blue">18</p>
                     <p className="text-sm text-gray-600">2-5 years experience</p>
                   </div>
                   <div className="bg-ev-light p-4 rounded-lg text-center">
                     <h4 className="font-semibold text-ev-dark mb-2">Entry Level</h4>
-                    <p className="text-2xl font-bold text-ev-green">15</p>
+                    <p className="text-2xl font-bold text-ev-blue">15</p>
                     <p className="text-sm text-gray-600">0-2 years experience</p>
                   </div>
                 </div>
@@ -270,7 +270,7 @@ export default function StaffingReport() {
                 </div>
                 <p className="text-gray-700 mt-4">
                   For career opportunities, visit our careers page or contact HR at{" "}
-                  <a href="mailto:careers@evolutionmsv.com" className="text-ev-green hover:text-ev-orange">
+                  <a href="mailto:careers@evolutionmsv.com" className="text-ev-blue hover:text-ev-orange">
                     careers@evolutionmsv.com
                   </a>.
                 </p>

@@ -91,7 +91,7 @@ export default function PublishingPolicy() {
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Contact</h2>
                 <p className="text-gray-700">
                   For questions about our publishing standards or to report inaccuracies, contact us at{" "}
-                  <a href="mailto:info@evolutionmsv.com" className="text-ev-green hover:text-ev-orange">
+                  <a href="mailto:info@evolutionmsv.com" className="text-ev-blue hover:text-ev-orange">
                     info@evolutionmsv.com
                   </a>
                   {" "}or call 1-844-844-6638.

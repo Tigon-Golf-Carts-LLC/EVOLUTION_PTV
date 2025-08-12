@@ -281,7 +281,7 @@ export default function VehicleDetail() {
                       key={index} 
                       variant="secondary"
                       className={`${
-                        feature.toLowerCase().includes('eco') ? 'bg-ev-green text-white' :
+                        feature.toLowerCase().includes('eco') ? 'bg-ev-blue text-white' :
                         feature.toLowerCase().includes('performance') ? 'bg-ev-orange text-white' :
                         feature.toLowerCase().includes('lithium') ? 'bg-ev-blue text-white' :
                         feature.toLowerCase().includes('hydraulic') ? 'bg-ev-orange text-white' :
@@ -307,10 +307,10 @@ export default function VehicleDetail() {
                     </div>
                     <div>
                       <div className="flex items-center mb-2">
-                        <Battery className="w-5 h-5 text-ev-green mr-2" />
+                        <Battery className="w-5 h-5 text-ev-blue mr-2" />
                         <span className="text-sm text-gray-600">Range</span>
                       </div>
-                      <div className="text-3xl font-bold text-ev-green">
+                      <div className="text-3xl font-bold text-ev-blue">
                         {vehicle.range}
                       </div>
                       <div className="text-sm text-gray-500">per charge</div>
@@ -322,14 +322,14 @@ export default function VehicleDetail() {
                   <div className="flex flex-col sm:flex-row gap-4">
                     <Button 
                       size="lg" 
-                      className="btn-wide bg-white text-ev-green hover:text-ev-orange border border-ev-green"
+                      className="btn-wide bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
                       onClick={() => window.location.href = 'tel:1-844-844-6638'}
                     >
                       <Phone className="w-4 h-4 mr-2" />
                       Request Quote
                     </Button>
                     <Link href="/dealerships">
-                      <Button size="lg" variant="outline" className="btn-wide text-ev-green hover:text-ev-orange border-ev-green">
+                      <Button size="lg" variant="outline" className="btn-wide text-ev-blue hover:text-ev-orange border-ev-blue">
                         <MapPin className="w-4 h-4 mr-2" />
                         Find Dealer
                       </Button>
@@ -339,7 +339,7 @@ export default function VehicleDetail() {
                     <Button 
                       size="lg" 
                       variant="outline"
-                      className="btn-full text-ev-green hover:text-ev-orange border-ev-green"
+                      className="btn-full text-ev-blue hover:text-ev-orange border-ev-blue"
                       onClick={() => window.open(vehicle.externalUrl!, '_blank')}
                     >
                       <ExternalLink className="w-4 h-4 mr-2" />
@@ -452,7 +452,7 @@ export default function VehicleDetail() {
             <Card>
               <CardHeader>
                 <CardTitle className="flex items-center">
-                  <Shield className="w-5 h-5 mr-2 text-ev-green" />
+                  <Shield className="w-5 h-5 mr-2 text-ev-blue" />
                   Safety & Features
                 </CardTitle>
               </CardHeader>
@@ -471,7 +471,7 @@ export default function VehicleDetail() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-gray-600">Street Legal</span>
-                  <span className="font-semibold text-ev-green">✓ Yes</span>
+                  <span className="font-semibold text-ev-blue">✓ Yes</span>
                 </div>
               </CardContent>
             </Card>
@@ -498,7 +498,7 @@ export default function VehicleDetail() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-gray-600">Dealership based</span>
-                  <span className="font-semibold text-ev-green">
+                  <span className="font-semibold text-ev-blue">
                     {vehicle.specifications?.features?.assembly || "USA"}
                   </span>
                 </div>

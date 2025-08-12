@@ -110,7 +110,7 @@ export default function AddDealership() {
             <Button
               variant="ghost"
               onClick={() => setLocation('/dealerships')}
-              className="mb-4 text-ev-green hover:text-ev-orange"
+              className="mb-4 text-ev-blue hover:text-ev-orange"
             >
               <ArrowLeft className="w-4 h-4 mr-2" />
               Back to Dealerships
@@ -118,7 +118,7 @@ export default function AddDealership() {
             
             <div className="text-center">
               <div className="flex items-center justify-center mb-4">
-                <Store className="w-12 h-12 text-ev-green" />
+                <Store className="w-12 h-12 text-ev-blue" />
               </div>
               <h1 className="text-4xl font-bold text-ev-dark mb-4">
                 Join Our Dealership Network
@@ -301,7 +301,7 @@ export default function AddDealership() {
                     <Button 
                       type="submit" 
                       size="lg" 
-                      className="btn-full bg-ev-green hover:bg-ev-orange text-white"
+                      className="btn-full bg-ev-blue hover:bg-ev-orange text-white"
                       disabled={addDealershipMutation.isPending}
                     >
                       {addDealershipMutation.isPending ? "Adding Dealership..." : "Add Dealership"}
@@ -320,15 +320,15 @@ export default function AddDealership() {
               </h2>
               <div className="grid-mobile-3 gap-4 sm:gap-6 mt-6">
                 <div>
-                  <h3 className="font-semibold text-ev-green mb-2">Quality Products</h3>
+                  <h3 className="font-semibold text-ev-blue mb-2">Quality Products</h3>
                   <p className="text-gray-600">Premium neighborhood electric vehicles with advanced technology</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-ev-green mb-2">Marketing Support</h3>
+                  <h3 className="font-semibold text-ev-blue mb-2">Marketing Support</h3>
                   <p className="text-gray-600">Comprehensive marketing materials and online presence</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-ev-green mb-2">Training & Support</h3>
+                  <h3 className="font-semibold text-ev-blue mb-2">Training & Support</h3>
                   <p className="text-gray-600">Ongoing training and technical support for your team</p>
                 </div>
               </div>

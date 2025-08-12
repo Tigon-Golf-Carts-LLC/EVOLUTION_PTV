@@ -34,7 +34,7 @@ export default function States() {
   // Sort states alphabetically
   const sortedStates = filteredStates.sort((a, b) => a.name.localeCompare(b.name));
 
-  const totalDealers = states?.reduce((sum, state) => sum + state.dealerCount, 0) || 0;
+  const totalDealers = states?.reduce((sum, state) => sum + (state.dealerCount || 0), 0) || 0;
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -111,7 +111,7 @@ export default function States() {
 
             <Card>
               <CardContent className="p-6 text-center">
-                <div className="text-2xl font-bold text-ev-green mb-1">
+                <div className="text-2xl font-bold text-ev-blue mb-1">
                   {totalDealers}
                 </div>
                 <div className="text-sm text-gray-600">Total Dealers</div>
@@ -141,7 +141,7 @@ export default function States() {
               </p>
               <Button 
                 onClick={() => setSearchTerm("")}
-                className="bg-white text-ev-green hover:text-ev-orange border border-ev-green"
+                className="bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
               >
                 View All States
               </Button>
@@ -184,7 +184,7 @@ export default function States() {
                 <h2 className="text-2xl font-bold text-ev-dark mb-6">Most Popular States</h2>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                   {states
-                    .sort((a, b) => b.dealerCount - a.dealerCount)
+                    .sort((a, b) => (b.dealerCount || 0) - (a.dealerCount || 0))
                     .slice(0, 6)
                     .map((state) => (
                       <Link key={state.id} href={`/states/${state.slug}`}>
@@ -192,7 +192,7 @@ export default function States() {
                           <CardContent className="p-6">
                             <div className="flex items-center justify-between mb-4">
                               <div className="text-3xl">{state.emoji}</div>
-                              <Badge className="bg-ev-green text-white">
+                              <Badge className="bg-ev-blue text-white">
                                 Top {states.findIndex(s => s.id === state.id) + 1}
                               </Badge>
                             </div>
@@ -220,13 +220,13 @@ export default function States() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/dealerships">
-                <Button size="lg" className="bg-ev-green hover:bg-green-600 text-white">
+                <Button size="lg" className="bg-ev-blue hover:bg-blue-600 text-white">
                   <Building2 className="w-4 h-4 mr-2" />
                   Find All Dealers
                 </Button>
               </Link>
               <Link href="/usa">
-                <Button size="lg" variant="outline" className="border-white text-ev-green hover:text-ev-orange">
+                <Button size="lg" variant="outline" className="border-white text-ev-blue hover:text-ev-orange">
                   <MapPin className="w-4 h-4 mr-2" />
                   National Coverage
                 </Button>

@@ -100,7 +100,7 @@ export default function USA() {
             </Card>
             <Card>
               <CardContent className="p-6 text-center">
-                <div className="text-3xl font-bold text-ev-green mb-2">
+                <div className="text-3xl font-bold text-ev-blue mb-2">
                   {statesLoading ? "..." : totalDealers}
                 </div>
                 <div className="text-gray-600">Authorized Dealers</div>
@@ -137,7 +137,7 @@ export default function USA() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <Card className="text-center">
                 <CardContent className="p-8">
-                  <div className="bg-ev-green text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <div className="bg-ev-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                     <Leaf className="w-8 h-8" />
                   </div>
                   <h3 className="text-xl font-bold text-ev-dark mb-4">Environmental Leadership</h3>
@@ -209,7 +209,7 @@ export default function USA() {
                             {state.emoji}
                           </div>
                           <Badge variant={index < 3 ? "default" : "secondary"} className={
-                            index < 3 ? "bg-ev-green text-white" : ""
+                            index < 3 ? "bg-ev-blue text-white" : ""
                           }>
                             #{index + 1}
                           </Badge>
@@ -290,7 +290,7 @@ export default function USA() {
                     </div>
                   </div>
                   <Link href="/states">
-                    <Button size="lg" className="bg-ev-green hover:bg-green-700">
+                    <Button size="lg" className="bg-ev-blue hover:bg-blue-700">
                       <MapPin className="w-4 h-4 mr-2" />
                       Explore All States
                     </Button>
@@ -309,13 +309,13 @@ export default function USA() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/dealerships">
-                <Button size="lg" className="bg-ev-green hover:bg-green-700 text-lg px-8">
+                <Button size="lg" className="bg-ev-blue hover:bg-blue-700 text-lg px-8">
                   <Building2 className="w-5 h-5 mr-2" />
                   Find Your Dealer
                 </Button>
               </Link>
               <Link href="/contact">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-ev-green text-lg px-8">
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-ev-blue text-lg px-8">
                   <Phone className="w-5 h-5 mr-2" />
                   Get Started Today
                 </Button>

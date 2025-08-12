@@ -139,7 +139,7 @@ export default function Inventory() {
 
                 <Button 
                   variant="outline" 
-                  className="btn-standard text-ev-green hover:text-ev-orange border-ev-green"
+                  className="btn-standard text-ev-blue hover:text-ev-orange border-ev-blue"
                   onClick={() => {
                     setSearchTerm("");
                     setCategoryFilter("all");
@@ -180,7 +180,7 @@ export default function Inventory() {
                   setCategoryFilter("all");
                   setPriceFilter("all");
                 }}
-                className="btn-standard bg-ev-green hover:bg-ev-orange text-white"
+                className="btn-standard bg-ev-blue hover:bg-ev-orange text-white"
               >
                 View All Vehicles
               </Button>

@@ -289,7 +289,7 @@ export default function FAQ() {
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Quick Navigation</h2>
                 <div className="grid md:grid-cols-3 gap-4 text-sm">
                   <div>
-                    <h3 className="font-semibold text-ev-green mb-2">Vehicle Basics</h3>
+                    <h3 className="font-semibold text-ev-blue mb-2">Vehicle Basics</h3>
                     <ul className="space-y-1 text-gray-700">
                       <li>• What is an Evolution NEV?</li>
                       <li>• Street legal requirements</li>
@@ -298,7 +298,7 @@ export default function FAQ() {
                     </ul>
                   </div>
                   <div>
-                    <h3 className="font-semibold text-ev-green mb-2">Ownership</h3>
+                    <h3 className="font-semibold text-ev-blue mb-2">Ownership</h3>
                     <ul className="space-y-1 text-gray-700">
                       <li>• Maintenance requirements</li>
                       <li>• Warranty coverage</li>
@@ -307,7 +307,7 @@ export default function FAQ() {
                     </ul>
                   </div>
                   <div>
-                    <h3 className="font-semibold text-ev-green mb-2">Purchase & Support</h3>
+                    <h3 className="font-semibold text-ev-blue mb-2">Purchase & Support</h3>
                     <ul className="space-y-1 text-gray-700">
                       <li>• Where to buy</li>
                       <li>• Financing options</li>
@@ -321,7 +321,7 @@ export default function FAQ() {
               <Accordion type="single" collapsible className="w-full">
                 {faqData.map((faq, index) => (
                   <AccordionItem key={index} value={`item-${index}`}>
-                    <AccordionTrigger className="text-left hover:text-ev-green">
+                    <AccordionTrigger className="text-left hover:text-ev-blue">
                       {faq.question}
                     </AccordionTrigger>
                     <AccordionContent className="text-gray-600">
@@ -340,17 +340,17 @@ export default function FAQ() {
               <div className="grid md:grid-cols-3 gap-4">
                 <div className="text-center">
                   <h4 className="font-semibold text-ev-dark mb-2">Phone Support</h4>
-                  <p className="text-ev-green font-semibold">1-844-844-6638</p>
+                  <p className="text-ev-blue font-semibold">1-844-844-6638</p>
                   <p className="text-sm text-gray-600">Mon-Fri 8AM-8PM EST</p>
                 </div>
                 <div className="text-center">
                   <h4 className="font-semibold text-ev-dark mb-2">Email Support</h4>
-                  <p className="text-ev-green font-semibold">info@evolutionnev.com</p>
+                  <p className="text-ev-blue font-semibold">info@evolutionnev.com</p>
                   <p className="text-sm text-gray-600">24/7 Response</p>
                 </div>
                 <div className="text-center">
                   <h4 className="font-semibold text-ev-dark mb-2">Find a Dealer</h4>
-                  <a href="/dealerships" className="text-ev-green hover:text-ev-orange font-semibold">
+                  <a href="/dealerships" className="text-ev-blue hover:text-ev-orange font-semibold">
                     Locate Dealers
                   </a>
                   <p className="text-sm text-gray-600">Nationwide Network</p>

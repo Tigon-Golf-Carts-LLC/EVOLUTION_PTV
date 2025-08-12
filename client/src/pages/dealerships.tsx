@@ -114,7 +114,7 @@ export default function Dealerships() {
             </Card>
             <Card>
               <CardContent className="p-6 text-center">
-                <div className="text-3xl font-bold text-ev-green mb-2">50</div>
+                <div className="text-3xl font-bold text-ev-blue mb-2">50</div>
                 <div className="text-gray-600">States Covered</div>
               </CardContent>
             </Card>
@@ -153,7 +153,7 @@ export default function Dealerships() {
               </p>
               <Button 
                 onClick={() => setSearchTerm("")}
-                className="btn-standard bg-white text-ev-green hover:text-ev-orange border border-ev-green"
+                className="btn-standard bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
               >
                 View All Dealerships
               </Button>
@@ -180,7 +180,7 @@ export default function Dealerships() {
                     </div>
 
                     <div className="flex items-center space-x-3">
-                      <Phone className="w-5 h-5 text-ev-green flex-shrink-0" />
+                      <Phone className="w-5 h-5 text-ev-blue flex-shrink-0" />
                       <a 
                         href={`tel:${dealership.phone}`}
                         className="text-sm text-gray-600 hover:text-ev-blue transition-colors"
@@ -219,7 +219,7 @@ export default function Dealerships() {
                         )}
                         <Button 
                           size="sm"
-                          className="flex-1 bg-white text-ev-green hover:text-ev-orange border border-ev-green"
+                          className="flex-1 bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
                           onClick={() => {
                             window.location.href = `tel:${dealership.phone}`;
                           }}
@@ -236,15 +236,15 @@ export default function Dealerships() {
           )}
 
           {/* Join Network CTA */}
-          <div className="mt-16 bg-ev-green rounded-lg p-8 text-center">
+          <div className="mt-16 bg-ev-blue rounded-lg p-8 text-center">
             <h2 className="text-3xl font-bold text-white mb-4">
               Join Our Dealership Network
             </h2>
-            <p className="text-xl text-green-100 mb-6">
+            <p className="text-xl text-blue-100 mb-6">
               Become an authorized EVolution dealer and bring medium speed vehicles to your community
             </p>
             <Link href="/add-dealership">
-              <Button size="lg" className="bg-white text-ev-green hover:bg-gray-100">
+              <Button size="lg" className="bg-white text-ev-blue hover:bg-gray-100">
                 <Building2 className="w-4 h-4 mr-2" />
                 Add Your Dealership
               </Button>
@@ -265,7 +265,7 @@ export default function Dealerships() {
                 </Button>
               </Link>
               <Link href="/states">
-                <Button size="lg" className="bg-ev-green hover:bg-green-600 text-white">
+                <Button size="lg" className="bg-ev-blue hover:bg-blue-600 text-white">
                   <MapPin className="w-4 h-4 mr-2" />
                   View by State
                 </Button>

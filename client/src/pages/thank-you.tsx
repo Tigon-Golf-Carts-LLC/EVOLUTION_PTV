@@ -18,7 +18,7 @@ export default function ThankYou() {
           <div className="max-w-2xl mx-auto text-center">
             {/* Success Icon */}
             <div className="mb-8">
-              <CheckCircle className="w-20 h-20 text-ev-green mx-auto mb-4" />
+              <CheckCircle className="w-20 h-20 text-ev-blue mx-auto mb-4" />
               <h1 className="text-4xl font-bold text-gray-900 mb-4">Thank You!</h1>
               <p className="text-xl text-gray-600">
                 We've received your message and appreciate your interest in EVolution Medium Speed Vehicles.
@@ -65,7 +65,7 @@ export default function ThankYou() {
               <h2 className="text-lg font-semibold text-gray-900 mb-4">Need Immediate Assistance?</h2>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 
-                  className="bg-ev-green hover:bg-green-700"
+                  className="bg-ev-blue hover:bg-blue-700"
                   onClick={() => window.location.href = 'tel:1-844-844-6638'}
                 >
                   <Phone className="w-4 h-4 mr-2" />

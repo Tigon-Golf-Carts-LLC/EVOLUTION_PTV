@@ -108,7 +108,7 @@ export default function Home() {
             <div className="mb-12 lg:mb-0">
               <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
                 EVolution<br/>
-                <span className="text-ev-green">Medium Speed</span><br/>
+                <span className="text-ev-blue">Medium Speed</span><br/>
                 Vehicles
               </h1>
               <p className="text-xl lg:text-2xl mb-8 text-gray-200 leading-relaxed">
@@ -117,14 +117,14 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button 
                   size="lg" 
-                  className="btn-wide bg-white text-ev-green hover:text-ev-orange text-lg px-8 py-4 border-2 border-white"
+                  className="btn-wide bg-white text-ev-blue hover:text-ev-orange text-lg px-8 py-4 border-2 border-white"
                   onClick={() => window.location.href = 'tel:1-844-844-6638'}
                 >
                   <Phone className="mr-2" />
                   Call Now
                 </Button>
                 <Link href="/inventory">
-                  <Button size="lg" variant="outline" className="btn-wide border-2 border-white text-ev-green hover:text-ev-orange text-lg px-8 py-4">
+                  <Button size="lg" variant="outline" className="btn-wide border-2 border-white text-ev-blue hover:text-ev-orange text-lg px-8 py-4">
                     <Car className="mr-2" />
                     Browse Inventory
                   </Button>
@@ -168,7 +168,7 @@ export default function Home() {
 
           <div className="text-center mt-12">
             <Link href="/inventory">
-              <Button size="lg" className="btn-wide bg-white text-ev-green hover:text-ev-orange border border-ev-green px-8 py-4">
+              <Button size="lg" className="btn-wide bg-white text-ev-blue hover:text-ev-orange border border-ev-blue px-8 py-4">
                 <Car className="mr-2" />
                 View All Inventory
               </Button>
@@ -197,7 +197,7 @@ export default function Home() {
             </div>
 
             <div className="text-center">
-              <div className="bg-ev-green text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="bg-ev-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <DollarSign className="w-8 h-8" />
               </div>
               <h3 className="text-xl font-bold text-ev-dark mb-2">Cost Effective</h3>
@@ -312,7 +312,7 @@ export default function Home() {
               </Button>
             </Link>
             <Link href="/inventory">
-              <Button size="lg" className="bg-ev-green hover:bg-green-600 text-white px-8 py-4">
+              <Button size="lg" className="bg-ev-blue hover:bg-blue-600 text-white px-8 py-4">
                 <Search className="mr-2" />
                 Browse Inventory
               </Button>

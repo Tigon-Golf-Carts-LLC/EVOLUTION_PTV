@@ -281,7 +281,7 @@ export default function Financing() {
   };
 
   const getScoreColor = (score: number): string => {
-    if (score >= 85) return "text-green-600";
+    if (score >= 85) return "text-blue-600";
     if (score >= 70) return "text-yellow-600";
     return "text-red-600";
   };
@@ -428,7 +428,7 @@ export default function Financing() {
 
                   <Button 
                     onClick={calculateFinancingOptions} 
-                    className="w-full bg-white text-ev-green hover:text-ev-orange border border-ev-green"
+                    className="w-full bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
                     disabled={isCalculating}
                   >
                     {isCalculating ? (
@@ -478,7 +478,7 @@ export default function Financing() {
                         <div className="flex items-center justify-between">
                           <div>
                             <CardTitle className="flex items-center">
-                              {index === 0 && <CheckCircle className="mr-2 text-green-500" />}
+                              {index === 0 && <CheckCircle className="mr-2 text-blue-500" />}
                               {option.name}
                               {index === 0 && <Badge className="ml-2 bg-ev-blue">Recommended</Badge>}
                             </CardTitle>
@@ -519,7 +519,7 @@ export default function Financing() {
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                           <div>
                             <h4 className="font-semibold mb-2 flex items-center">
-                              <CheckCircle className="mr-1 h-4 w-4 text-green-500" />
+                              <CheckCircle className="mr-1 h-4 w-4 text-blue-500" />
                               Key Features
                             </h4>
                             <ul className="text-sm space-y-1">

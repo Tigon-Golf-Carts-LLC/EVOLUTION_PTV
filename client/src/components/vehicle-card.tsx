@@ -30,7 +30,7 @@ export function VehicleCard({ vehicle }: VehicleCardProps) {
             <p className="text-sm text-gray-500">Starting MSRP</p>
           </div>
           <div className="text-right">
-            <p className="text-sm text-ev-green font-semibold">{vehicle.range}</p>
+            <p className="text-sm text-ev-blue font-semibold">{vehicle.range}</p>
             <p className="text-xs text-gray-500">Range per charge</p>
           </div>
         </div>
@@ -41,7 +41,7 @@ export function VehicleCard({ vehicle }: VehicleCardProps) {
               key={index} 
               variant="secondary"
               className={`text-xs ${
-                feature.toLowerCase().includes('eco') ? 'bg-ev-green text-white' :
+                feature.toLowerCase().includes('eco') ? 'bg-ev-blue text-white' :
                 feature.toLowerCase().includes('performance') ? 'bg-ev-orange text-white' :
                 feature.toLowerCase().includes('lithium') ? 'bg-ev-blue text-white' :
                 feature.toLowerCase().includes('hydraulic') ? 'bg-ev-orange text-white' :
@@ -54,7 +54,7 @@ export function VehicleCard({ vehicle }: VehicleCardProps) {
         </div>
         
         <Link href={`/inventory/${vehicle.slug}`}>
-          <Button className="btn-full bg-white text-ev-green hover:text-ev-orange border border-ev-green">
+          <Button className="btn-full bg-white text-ev-blue hover:text-ev-orange border border-ev-blue">
             View Details
           </Button>
         </Link>

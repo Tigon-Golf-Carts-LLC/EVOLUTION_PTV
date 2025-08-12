@@ -314,7 +314,7 @@ export default function Contact() {
                       <Button 
                         type="submit" 
                         size="lg" 
-                        className="btn-full bg-white text-ev-green hover:text-ev-orange border border-ev-green"
+                        className="btn-full bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
                         disabled={isSubmitting}
                       >
                         {isSubmitting ? (
@@ -349,7 +349,7 @@ export default function Contact() {
                   </div>
 
                   <div className="flex items-center space-x-3">
-                    <Mail className="w-5 h-5 text-ev-green" />
+                    <Mail className="w-5 h-5 text-ev-blue" />
                     <div>
                       <div className="font-semibold">Email</div>
                       <a href="mailto:info@evolutionmsv.com" className="text-gray-600 hover:text-ev-blue">
@@ -391,7 +391,7 @@ export default function Contact() {
                 <CardContent className="space-y-3">
                   <Button 
                     variant="outline" 
-                    className="w-full justify-start text-ev-green hover:text-ev-orange border-ev-green"
+                    className="w-full justify-start text-ev-blue hover:text-ev-orange border-ev-blue"
                     onClick={() => window.location.href = "/dealerships"}
                   >
                     <Building2 className="w-4 h-4 mr-2" />
@@ -400,7 +400,7 @@ export default function Contact() {
                   
                   <Button 
                     variant="outline" 
-                    className="w-full justify-start text-ev-green hover:text-ev-orange border-ev-green"
+                    className="w-full justify-start text-ev-blue hover:text-ev-orange border-ev-blue"
                     onClick={() => window.location.href = "/inventory"}
                   >
                     <Car className="w-4 h-4 mr-2" />
@@ -409,7 +409,7 @@ export default function Contact() {
                   
                   <Button 
                     variant="outline" 
-                    className="w-full justify-start text-ev-green hover:text-ev-orange border-ev-green"
+                    className="w-full justify-start text-ev-blue hover:text-ev-orange border-ev-blue"
                     onClick={() => window.location.href = "tel:1-844-844-6638"}
                   >
                     <Phone className="w-4 h-4 mr-2" />
@@ -426,7 +426,7 @@ export default function Contact() {
                 <CardContent>
                   <div className="space-y-3 text-sm text-gray-600">
                     <div className="flex items-center">
-                      <Users className="w-4 h-4 mr-2 text-ev-green" />
+                      <Users className="w-4 h-4 mr-2 text-ev-blue" />
                       <span>Dedicated customer support team</span>
                     </div>
                     <div className="flex items-center">

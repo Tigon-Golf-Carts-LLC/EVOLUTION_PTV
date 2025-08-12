@@ -174,7 +174,7 @@ export default function StateDetail() {
             </Card>
             <Card>
               <CardContent className="p-6 text-center">
-                <div className="text-3xl font-bold text-ev-green mb-2">
+                <div className="text-3xl font-bold text-ev-blue mb-2">
                   {vehicles?.length || 33}
                 </div>
                 <div className="text-gray-600">Vehicle Models</div>
@@ -230,7 +230,7 @@ export default function StateDetail() {
                       </div>
 
                       <div className="flex items-center space-x-3">
-                        <Phone className="w-5 h-5 text-ev-green flex-shrink-0" />
+                        <Phone className="w-5 h-5 text-ev-blue flex-shrink-0" />
                         <a 
                           href={`tel:${dealership.phone}`}
                           className="text-sm text-gray-600 hover:text-ev-blue transition-colors"
@@ -269,7 +269,7 @@ export default function StateDetail() {
                           )}
                           <Button 
                             size="sm"
-                            className="flex-1 bg-white text-ev-green hover:text-ev-orange border border-ev-green"
+                            className="flex-1 bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
                             onClick={() => {
                               window.location.href = `tel:${dealership.phone}`;
                             }}
@@ -342,7 +342,7 @@ export default function StateDetail() {
                 </Button>
               </Link>
               <Link href="/inventory">
-                <Button size="lg" className="bg-ev-green hover:bg-green-600 text-white">
+                <Button size="lg" className="bg-ev-blue hover:bg-blue-600 text-white">
                   <Car className="w-4 h-4 mr-2" />
                   Browse Vehicles
                 </Button>
