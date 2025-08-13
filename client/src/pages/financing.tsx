@@ -727,28 +727,24 @@ export default function Financing() {
                   </a>
                 </div>
               </div>
-            </div>
 
-            {/* Dealer Direct Financing */}
-            <div className="mt-12 bg-white rounded-lg shadow-lg overflow-hidden max-w-2xl mx-auto">
-              <div className="md:flex h-full">
-                <div className="md:w-1/3">
-                  <div className="aspect-video md:h-full overflow-hidden">
-                    <img 
-                      src="https://tigongolfcarts.com/wp-content/uploads/2024/11/trio-capital-leanding-And-TIGON-Golf-Carts.jpg" 
-                      alt="Dealer Direct Financing" 
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
+              {/* Dealer Direct Financing - Now in grid with others */}
+              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                <div className="aspect-[5/3] overflow-hidden">
+                  <img 
+                    src="https://tigongolfcarts.com/wp-content/uploads/2024/11/trio-capital-leanding-And-TIGON-Golf-Carts.jpg" 
+                    alt="Dealer Direct Financing" 
+                    className="w-full h-full object-cover"
+                  />
                 </div>
-                <div className="md:w-2/3 p-6 md:p-8 flex flex-col justify-center">
-                  <h3 className="text-2xl font-semibold text-gray-900 mb-3">Dealer Direct Financing</h3>
-                  <p className="text-gray-600 mb-6">Buy Now, Pay Later With Dealer Direct Financing*</p>
+                <div className="p-6 flex flex-col flex-1">
+                  <h3 className="text-xl font-semibold text-gray-900 mb-2">Dealer Direct Financing</h3>
+                  <p className="text-gray-600 mb-4 flex-1">Buy Now, Pay Later With Dealer Direct Financing*</p>
                   <a
                     href="https://dealerdirect.apptraker.com/my/guest?dealer=10735"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center px-6 py-3 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium text-lg"
+                    className="inline-flex items-center justify-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
                   >
                     Quick Apply →
                   </a>
