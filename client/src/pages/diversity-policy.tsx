@@ -57,7 +57,7 @@ export default function DiversityPolicy() {
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Equal Opportunity Employment</h2>
                 <div className="bg-gray-50 p-6 rounded-lg mb-6">
                   <p className="text-gray-700 mb-4">
-                    EVolution NEV provides equal employment opportunities to all employees and applicants without regard to:
+                    EVolution MSV provides equal employment opportunities to all employees and applicants without regard to:
                   </p>
                   <div className="grid md:grid-cols-2 gap-4">
                     <ul className="space-y-2 text-gray-700">

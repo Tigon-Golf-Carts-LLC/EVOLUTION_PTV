@@ -83,7 +83,7 @@ export default function StaffingReport() {
                       <div>
                         <h4 className="font-semibold text-gray-700 mb-2">Technical Support (4)</h4>
                         <ul className="text-sm text-gray-600">
-                          <li>• NEV specialists</li>
+                          <li>• MSV specialists</li>
                           <li>• Troubleshooting experts</li>
                           <li>• Warranty coordinators</li>
                           <li>• Parts specialists</li>

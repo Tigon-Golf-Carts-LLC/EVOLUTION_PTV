@@ -66,7 +66,7 @@ export default function PublishingPolicy() {
                 <ul className="space-y-3 text-gray-700">
                   <li>• Official Evolution manufacturer specifications</li>
                   <li>• Federal DOT and EPA regulatory guidelines</li>
-                  <li>• State and local NEV regulations</li>
+                  <li>• State and local MSV regulations</li>
                   <li>• Authorized dealer network feedback</li>
                   <li>• Customer surveys and feedback forms</li>
                 </ul>
