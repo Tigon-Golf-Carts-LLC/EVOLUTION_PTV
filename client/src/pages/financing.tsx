@@ -9,6 +9,7 @@ import { Progress } from "@/components/ui/progress";
 import { Separator } from "@/components/ui/separator";
 import { Calculator, DollarSign, CreditCard, TrendingUp, CheckCircle, AlertCircle, Info } from "lucide-react";
 import { SEOHead } from "@/components/seo-head";
+import { useAnalyticsEvents } from "@/hooks/use-analytics";
 
 interface FinancingOption {
   id: string;
@@ -36,6 +37,7 @@ interface CustomerProfile {
 }
 
 export default function Financing() {
+  const analytics = useAnalyticsEvents();
   const [profile, setProfile] = useState<CustomerProfile>({
     vehiclePrice: 8995,
     creditScore: 700,
@@ -139,6 +141,13 @@ export default function Financing() {
 
   const calculateFinancingOptions = () => {
     setIsCalculating(true);
+    
+    // Track financing calculator usage
+    analytics.trackFinancingCalculator(
+      profile.vehiclePrice, 
+      0, // We'll update this with the actual monthly payment after calculation
+      profile.creditScore.toString()
+    );
     
     // Simulate API call delay
     setTimeout(() => {

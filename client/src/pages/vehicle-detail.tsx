@@ -1,6 +1,6 @@
 import { useQuery, useMutation } from "@tanstack/react-query";
 import { useParams, Link, useLocation } from "wouter";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { type Vehicle } from "@shared/schema";
 import { SEOHead } from "@/components/seo-head";
 import { VehicleCard } from "@/components/vehicle-card";
@@ -12,6 +12,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
+import { useAnalyticsEvents } from "@/hooks/use-analytics";
 import { 
   ArrowLeft, 
   Battery, 
@@ -36,6 +37,7 @@ export default function VehicleDetail() {
   const { slug } = useParams();
   const [, setLocation] = useLocation();
   const { toast } = useToast();
+  const analytics = useAnalyticsEvents();
   const [formData, setFormData] = useState<ContactForm>({
     firstName: "",
     lastName: "",
@@ -46,6 +48,14 @@ export default function VehicleDetail() {
   const { data: vehicle, isLoading, error } = useQuery<Vehicle>({
     queryKey: ["/api/vehicles", slug],
   });
+
+  // Track vehicle view when vehicle data loads
+  useEffect(() => {
+    if (vehicle) {
+      analytics.trackVehicleView(vehicle);
+      analytics.trackVehicleInterest(vehicle.name, vehicle.price, 'view_details');
+    }
+  }, [vehicle, analytics]);
 
   const { data: allVehicles } = useQuery<Vehicle[]>({
     queryKey: ["/api/vehicles"],
@@ -66,6 +76,12 @@ export default function VehicleDetail() {
       });
     },
     onSuccess: () => {
+      // Track successful contact form submission
+      if (vehicle) {
+        analytics.trackContactForm('vehicle_inquiry', vehicle.name);
+        analytics.trackConversion('vehicle_inquiry_submitted', vehicle.price, vehicle.name);
+      }
+      
       // Redirect to thank you page
       setLocation("/thank-you");
     },
@@ -323,13 +339,24 @@ export default function VehicleDetail() {
                     <Button 
                       size="lg" 
                       className="btn-wide bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
-                      onClick={() => window.location.href = 'tel:1-844-844-6638'}
+                      onClick={() => {
+                        analytics.trackPhoneCall('1-844-844-6638', 'vehicle_detail_page');
+                        analytics.trackVehicleInterest(vehicle.name, vehicle.price, 'phone_call_clicked');
+                        window.location.href = 'tel:1-844-844-6638';
+                      }}
                     >
                       <Phone className="w-4 h-4 mr-2" />
                       Request Quote
                     </Button>
                     <Link href="/dealerships">
-                      <Button size="lg" variant="outline" className="btn-wide text-ev-blue hover:text-ev-orange border-ev-blue">
+                      <Button 
+                        size="lg" 
+                        variant="outline" 
+                        className="btn-wide text-ev-blue hover:text-ev-orange border-ev-blue"
+                        onClick={() => {
+                          analytics.trackDealerSearch('all', 'find_dealer_clicked');
+                        }}
+                      >
                         <MapPin className="w-4 h-4 mr-2" />
                         Find Dealer
                       </Button>
@@ -340,7 +367,11 @@ export default function VehicleDetail() {
                       size="lg" 
                       variant="outline"
                       className="btn-full text-ev-blue hover:text-ev-orange border-ev-blue"
-                      onClick={() => window.open(vehicle.externalUrl!, '_blank')}
+                      onClick={() => {
+                        analytics.trackExternalLink(vehicle.externalUrl!, vehicle.name);
+                        analytics.trackVehicleInterest(vehicle.name, vehicle.price, 'external_link_clicked');
+                        window.open(vehicle.externalUrl!, '_blank');
+                      }}
                     >
                       <ExternalLink className="w-4 h-4 mr-2" />
                       View {vehicle.name} Details

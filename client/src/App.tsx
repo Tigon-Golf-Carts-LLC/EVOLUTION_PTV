@@ -7,6 +7,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { initializeAnalytics, trackPageView } from "@/lib/analytics";
 
 // Import pages
 import Home from "@/pages/home";
@@ -41,18 +42,76 @@ function ScrollToTop() {
     // Also ensure smooth scroll behavior for better UX
     document.documentElement.scrollTop = 0;
     document.body.scrollTop = 0;
+    
+    // Track page view with analytics
+    const pageTitle = document.title || getPageTitleFromPath(location);
+    trackPageView(location, pageTitle);
   }, [location]);
 
   return null;
 }
 
+// Helper function to generate meaningful page titles from paths
+const getPageTitleFromPath = (path: string): string => {
+  const pathSegments = path.split('/').filter(Boolean);
+  
+  if (pathSegments.length === 0) {
+    return 'EVolution MSV - Medium Speed Vehicles';
+  }
+  
+  // Handle specific routes
+  switch (pathSegments[0]) {
+    case 'inventory':
+      if (pathSegments[1]) {
+        return `${pathSegments[1].replace(/-/g, ' ')} Vehicle - EVolution MSV`;
+      }
+      return 'Vehicle Inventory - EVolution MSV';
+    
+    case 'vehicles':
+      if (pathSegments[1]) {
+        return `${pathSegments[1].replace(/-/g, ' ')} - EVolution MSV`;
+      }
+      return 'Vehicles - EVolution MSV';
+    
+    case 'dealerships':
+      return 'Find Dealers - EVolution MSV';
+    
+    case 'states':
+      if (pathSegments[1]) {
+        return `${pathSegments[1].replace(/-/g, ' ')} Dealers - EVolution MSV`;
+      }
+      return 'State Dealers - EVolution MSV';
+    
+    case 'financing':
+      return 'Vehicle Financing - EVolution MSV';
+    
+    case 'contact':
+      return 'Contact Us - EVolution MSV';
+    
+    case 'faq':
+      return 'FAQ - EVolution MSV';
+    
+    case 'usa':
+      return 'USA Coverage - EVolution MSV';
+    
+    case 'add-dealership':
+      return 'Become a Dealer - EVolution MSV';
+    
+    case 'thank-you':
+      return 'Thank You - EVolution MSV';
+    
+    default:
+      return `${pathSegments[0].replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase())} - EVolution MSV`;
+  }
+}
+
 function Router() {
   return (
     <div className="min-h-screen flex flex-col">
-      {/* Google Tag Manager (noscript) */}
+      {/* Google Tag Manager (noscript) - Updated with correct GTM ID */}
       <noscript>
         <iframe 
-          src="https://www.googletagmanager.com/ns.html?id=GTM-55D5R33Q"
+          src="https://www.googletagmanager.com/ns.html?id=GTM-KGG4MSSS"
           height="0" 
           width="0" 
           style={{display:"none", visibility:"hidden"}}
@@ -92,6 +151,11 @@ function Router() {
 }
 
 function App() {
+  // Initialize analytics when app loads
+  useEffect(() => {
+    initializeAnalytics();
+  }, []);
+
   return (
     <QueryClientProvider client={queryClient}>
       <HelmetProvider>

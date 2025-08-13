@@ -3,12 +3,20 @@ import { type Vehicle } from "@shared/schema";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { useAnalyticsEvents } from "@/hooks/use-analytics";
 
 interface VehicleCardProps {
   vehicle: Vehicle;
 }
 
 export function VehicleCard({ vehicle }: VehicleCardProps) {
+  const analytics = useAnalyticsEvents();
+  
+  const handleViewDetails = () => {
+    // Track vehicle card interaction
+    analytics.trackVehicleInterest(vehicle.name, vehicle.price, 'card_click');
+  };
+
   return (
     <Card className="overflow-hidden hover:shadow-xl transition-shadow group">
       <div className="aspect-square overflow-hidden">
@@ -54,7 +62,10 @@ export function VehicleCard({ vehicle }: VehicleCardProps) {
         </div>
         
         <Link href={`/inventory/${vehicle.slug}`}>
-          <Button className="btn-full bg-white text-ev-blue hover:text-ev-orange border border-ev-blue">
+          <Button 
+            onClick={handleViewDetails}
+            className="btn-full bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
+          >
             View Details
           </Button>
         </Link>

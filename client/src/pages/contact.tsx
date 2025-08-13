@@ -11,6 +11,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
+import { useAnalyticsEvents } from "@/hooks/use-analytics";
 import { 
   Phone, 
   Mail, 
@@ -38,6 +39,7 @@ export default function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [, setLocation] = useLocation();
   const { toast } = useToast();
+  const analytics = useAnalyticsEvents();
 
   const form = useForm<ContactFormValues>({
     resolver: zodResolver(contactFormSchema),
@@ -72,6 +74,10 @@ export default function Contact() {
       });
 
       if (response.ok) {
+        // Track successful contact form submission
+        analytics.trackContactForm('general_contact');
+        analytics.trackConversion('contact_form_submitted');
+        
         // Redirect to thank you page
         setLocation("/thank-you");
       } else {

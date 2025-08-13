@@ -10,6 +10,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
+import { useAnalyticsEvents } from "@/hooks/use-analytics";
 import { SEOHead } from "@/components/seo-head";
 import { ArrowLeft, MapPin, Store } from "lucide-react";
 import { apiRequest } from "@/lib/queryClient";
@@ -42,6 +43,7 @@ export default function AddDealership() {
   const [location, setLocation] = useLocation();
   const { toast } = useToast();
   const queryClient = useQueryClient();
+  const analytics = useAnalyticsEvents();
 
   const form = useForm<AddDealershipForm>({
     resolver: zodResolver(addDealershipSchema),
@@ -74,6 +76,9 @@ export default function AddDealership() {
       });
     },
     onSuccess: () => {
+      // Track successful dealership application
+      analytics.trackConversion('dealership_application_submitted');
+      
       queryClient.invalidateQueries({ queryKey: ['/api/dealerships'] });
       queryClient.invalidateQueries({ queryKey: ['/api/states'] });
       toast({
