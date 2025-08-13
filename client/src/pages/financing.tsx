@@ -208,7 +208,7 @@ export default function Financing() {
         const leasePayment = (profile.vehiclePrice * 0.6) / profile.preferredTerm + (profile.vehiclePrice * 0.025 / 12);
         options.push({
           id: 'business-lease',
-          name: 'NEV Business Lease',
+          name: 'MSV Business Lease',
           type: 'lease',
           apr: 2.5,
           term: profile.preferredTerm,
