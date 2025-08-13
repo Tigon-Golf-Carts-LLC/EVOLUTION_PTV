@@ -98,8 +98,8 @@ export default function AddDealership() {
   return (
     <>
       <SEOHead 
-        title="Add Your Dealership - EVolution Neighborhood Electric Vehicles"
-        description="Join the EVolution dealership network. Submit your dealership information to become an authorized EVolution Neighborhood Electric Vehicle dealer."
+        title="Add Your Dealership - EVolution Medium Speed Vehicles"
+        description="Join the EVolution dealership network. Submit your dealership information to become an authorized EVolution Medium Speed Vehicle dealer."
         canonicalUrl="/add-dealership"
       />
       

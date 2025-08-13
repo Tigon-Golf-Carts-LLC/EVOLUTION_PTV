@@ -86,7 +86,7 @@ export default function FeedbackPolicy() {
                   </div>
                   <div className="bg-white border border-gray-200 p-4 rounded-lg">
                     <h4 className="font-semibold text-ev-dark mb-2">Email</h4>
-                    <p className="text-gray-700">info@evolutionnev.com</p>
+                    <p className="text-gray-700">info@evolutionmsv.com</p>
                     <p className="text-sm text-gray-500">24/7 - Response within 24hrs</p>
                   </div>
                   <div className="bg-white border border-gray-200 p-4 rounded-lg">

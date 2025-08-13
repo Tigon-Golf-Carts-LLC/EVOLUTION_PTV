@@ -179,8 +179,8 @@ export default function DiversityPolicy() {
                 </p>
                 <p className="text-gray-700">
                   For questions about our diversity policy or to report concerns, contact us at{" "}
-                  <a href="mailto:hr@evolutionnev.com" className="text-ev-blue hover:text-ev-orange">
-                    hr@evolutionnev.com
+                  <a href="mailto:hr@evolutionmsv.com" className="text-ev-blue hover:text-ev-orange">
+                    hr@evolutionmsv.com
                   </a>
                   {" "}or 1-844-844-6638.
                 </p>

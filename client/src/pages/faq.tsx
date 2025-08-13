@@ -57,13 +57,13 @@ export default function FAQ() {
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Neighborhood Electric Vehicles"
+      "name": "EVolution Medium Speed Vehicles"
     }
   };
 
   const faqData = [
     {
-      question: "What is an Evolution Neighborhood Vehicle (NEV)?",
+      question: "What is an Evolution Medium Speed Vehicle (MSV)?",
       answer: "An Evolution NEV is a fully electric, low-speed vehicle designed for local roads and communities. These vehicles are built for neighborhood use with street-legal certification for areas where posted speed limits are 35mph or lower."
     },
     {
@@ -116,7 +116,7 @@ export default function FAQ() {
     },
     {
       question: "How do I contact Evolution NEV customer service?",
-      answer: "Customer support is available via phone at 1-844-844-6638, email at info@evolutionnev.com, and through our website contact form. Support hours are Monday-Friday 8AM-8PM EST."
+      answer: "Customer support is available via phone at 1-844-844-6638, email at info@evolutionmsv.com, and through our website contact form. Support hours are Monday-Friday 8AM-8PM EST."
     },
     {
       question: "Are Evolution NEVs suitable for golfing?",
@@ -345,7 +345,7 @@ export default function FAQ() {
                 </div>
                 <div className="text-center">
                   <h4 className="font-semibold text-ev-dark mb-2">Email Support</h4>
-                  <p className="text-ev-blue font-semibold">info@evolutionnev.com</p>
+                  <p className="text-ev-blue font-semibold">info@evolutionmsv.com</p>
                   <p className="text-sm text-gray-600">24/7 Response</p>
                 </div>
                 <div className="text-center">

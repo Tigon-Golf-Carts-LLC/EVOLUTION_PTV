@@ -48,7 +48,7 @@ export default function States() {
       "item": {
         "@type": "Place",
         "name": state.name,
-        "url": `https://evolutionnev.com/states/${state.slug}`,
+        "url": `https://evolutionmsv.com/states/${state.slug}`,
         "description": state.description
       }
     }))
@@ -61,7 +61,7 @@ export default function States() {
         description="Find authorized EVolution neighborhood electric vehicle dealers in all 50 US states. Browse our nationwide network of certified NEV dealerships and service centers."
         keywords="neighborhood electric vehicle dealers by state, NEV dealers USA, state electric car dealers, EVolution dealerships"
         structuredData={structuredData}
-        canonical="https://evolutionnev.com/states"
+        canonical="https://evolutionmsv.com/states"
       />
 
       <div className="min-h-screen bg-gray-50">

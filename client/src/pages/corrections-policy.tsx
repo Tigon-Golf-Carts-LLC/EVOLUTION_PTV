@@ -97,7 +97,7 @@ export default function CorrectionsPolicy() {
                   <div className="bg-ev-light p-6 rounded-lg">
                     <h3 className="text-lg font-semibold text-ev-dark mb-3">Contact Methods</h3>
                     <ul className="space-y-2 text-gray-700">
-                      <li>• <strong>Email:</strong> corrections@evolutionnev.com</li>
+                      <li>• <strong>Email:</strong> corrections@evolutionmsv.com</li>
                       <li>• <strong>Phone:</strong> 1-844-844-6638</li>
                       <li>• <strong>Contact Form:</strong> Use our website contact form</li>
                     </ul>
