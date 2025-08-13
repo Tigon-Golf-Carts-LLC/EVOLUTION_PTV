@@ -215,7 +215,7 @@ export default function Financing() {
           monthlyPayment: leasePayment,
           totalCost: leasePayment * profile.preferredTerm + profile.downPayment,
           downPayment: profile.downPayment,
-          provider: 'Evolution Business Solutions',
+          provider: 'EVolution Business Solutions',
           features: ['Tax deductible', 'Lower monthly payments', 'Warranty included', 'Upgrade options'],
           bestFor: ['Business use', 'Tax benefits', 'Latest technology'],
           score: calculateScore(profile, 2.5, profile.preferredTerm, profile.vehiclePrice * 0.6)
