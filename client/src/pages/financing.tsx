@@ -563,9 +563,15 @@ export default function Financing() {
                             Match Score: {option.score}%
                           </div>
                           <Progress value={option.score} className="flex-1 mx-4" />
-                          <Button variant="outline" size="sm">
-                            Apply Now
-                          </Button>
+                          <a
+                            href="https://tigongolfcarts.com/apply-for-financing/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            <Button variant="outline" size="sm">
+                              Apply Now
+                            </Button>
+                          </a>
                         </div>
                       </CardContent>
                     </Card>
