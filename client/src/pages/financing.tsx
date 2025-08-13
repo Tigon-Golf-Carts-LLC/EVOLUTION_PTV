@@ -203,24 +203,27 @@ export default function Financing() {
         });
       }
       
-      // Lease Options (if usage is business or tax benefits apply)
+      // MSV Business Lease - Always show as an option
+      const leasePayment = (profile.vehiclePrice * 0.6) / profile.preferredTerm + (profile.vehiclePrice * 0.025 / 12);
+      let leaseScore = calculateScore(profile, 2.5, profile.preferredTerm, profile.vehiclePrice * 0.6);
+      // Boost score if business use or tax benefits selected
       if (profile.usage === 'business' || profile.taxBenefit) {
-        const leasePayment = (profile.vehiclePrice * 0.6) / profile.preferredTerm + (profile.vehiclePrice * 0.025 / 12);
-        options.push({
-          id: 'business-lease',
-          name: 'MSV Business Lease',
-          type: 'lease',
-          apr: 2.5,
-          term: profile.preferredTerm,
-          monthlyPayment: leasePayment,
-          totalCost: leasePayment * profile.preferredTerm + profile.downPayment,
-          downPayment: profile.downPayment,
-          provider: 'EVolution Business Solutions',
-          features: ['Tax deductible', 'Lower monthly payments', 'Warranty included', 'Upgrade options'],
-          bestFor: ['Business use', 'Tax benefits', 'Latest technology'],
-          score: calculateScore(profile, 2.5, profile.preferredTerm, profile.vehiclePrice * 0.6)
-        });
+        leaseScore = Math.min(100, leaseScore + 15);
       }
+      options.push({
+        id: 'business-lease',
+        name: 'MSV Business Lease',
+        type: 'lease',
+        apr: 2.5,
+        term: profile.preferredTerm,
+        monthlyPayment: leasePayment,
+        totalCost: leasePayment * profile.preferredTerm + profile.downPayment,
+        downPayment: profile.downPayment,
+        provider: 'EVolution Business Solutions',
+        features: ['Tax deductible', 'Lower monthly payments', 'Warranty included', 'Upgrade options'],
+        bestFor: ['Business use', 'Tax benefits', 'Latest technology'],
+        score: leaseScore
+      });
       
       // Cash Option
       options.push({
