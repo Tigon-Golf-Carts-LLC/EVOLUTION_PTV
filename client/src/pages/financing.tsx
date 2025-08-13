@@ -591,22 +591,22 @@ export default function Financing() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {/* Yard Card */}
-              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                <div className="aspect-video bg-gradient-to-br from-green-50 to-green-100 flex items-center justify-center p-8">
+              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                <div className="aspect-[5/3] overflow-hidden">
                   <img 
                     src="https://tigongolfcarts.com/wp-content/uploads/2024/08/Buy-Now-Pay-Later-With-Yard-Card-And-TIGON-Golf-Carts.jpg" 
                     alt="Yard Card Financing - Buy Now, Pay Later" 
-                    className="w-full h-full object-cover rounded-lg"
+                    className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="p-6">
+                <div className="p-6 flex flex-col flex-1">
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">Get The Yard Card</h3>
-                  <p className="text-gray-600 mb-4">Buy Now, Pay Later With The Yard Card.*</p>
+                  <p className="text-gray-600 mb-4 flex-1">Buy Now, Pay Later With The Yard Card.*</p>
                   <a
                     href="https://finance.consumercreditapp.com/cc/landing/yard_card"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
+                    className="inline-flex items-center justify-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
                   >
                     Quick Apply →
                   </a>
@@ -614,22 +614,22 @@ export default function Financing() {
               </div>
 
               {/* Sheffield Financial */}
-              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                <div className="aspect-video bg-gradient-to-br from-blue-50 to-blue-100 flex items-center justify-center p-8">
+              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                <div className="aspect-[5/3] overflow-hidden">
                   <img 
                     src="https://tigongolfcarts.com/wp-content/uploads/2024/08/Sheffield-BBT-And-TIGON-Golf-Carts.jpg" 
                     alt="Sheffield Financial - Prequalify Now" 
-                    className="w-full h-full object-cover rounded-lg"
+                    className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="p-6">
+                <div className="p-6 flex flex-col flex-1">
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">Prequalify Now!</h3>
-                  <p className="text-gray-600 mb-4">Get prequalify with no impact to your credit.*</p>
+                  <p className="text-gray-600 mb-4 flex-1">Get prequalify with no impact to your credit.*</p>
                   <a
                     href="https://prequalify.sheffieldfinancial.com/Apply/Dealer/56712?source=web"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
+                    className="inline-flex items-center justify-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
                   >
                     Quick Apply →
                   </a>
@@ -637,22 +637,22 @@ export default function Financing() {
               </div>
 
               {/* BLI Heartland */}
-              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                <div className="aspect-video bg-gradient-to-br from-purple-50 to-purple-100 flex items-center justify-center p-8">
+              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                <div className="aspect-[5/3] overflow-hidden">
                   <img 
                     src="https://tigongolfcarts.com/wp-content/uploads/2024/08/RENT-TO-OWN-Golf-Carts-BLI-Heartland-And-TIGON-Golf-Carts.jpg" 
                     alt="BLI Heartland - Rent To Own" 
-                    className="w-full h-full object-cover rounded-lg"
+                    className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="p-6">
+                <div className="p-6 flex flex-col flex-1">
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">Rent To Own</h3>
-                  <p className="text-gray-600 mb-4">Helping Golf Cart Customers Achieve Ownership.*</p>
+                  <p className="text-gray-600 mb-4 flex-1">Helping Golf Cart Customers Achieve Ownership.*</p>
                   <a
                     href="https://blirentals.com/app/TIGON_GOLFCARTS_LLC"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
+                    className="inline-flex items-center justify-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
                   >
                     Quick Apply →
                   </a>
@@ -660,22 +660,22 @@ export default function Financing() {
               </div>
 
               {/* DLL Financial Solutions */}
-              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                <div className="aspect-video bg-gradient-to-br from-orange-50 to-orange-100 flex items-center justify-center p-8">
+              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                <div className="aspect-[5/3] overflow-hidden">
                   <img 
                     src="https://tigongolfcarts.com/wp-content/uploads/2024/08/DLL-Financial-Solutions-And-TIGON-Golf-Carts.jpg" 
                     alt="DLL Financial Solutions" 
-                    className="w-full h-full object-cover rounded-lg"
+                    className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="p-6">
+                <div className="p-6 flex flex-col flex-1">
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">DLL Financial Solutions</h3>
-                  <p className="text-gray-600 mb-4">Get the lowest APR without hidden fees.*</p>
+                  <p className="text-gray-600 mb-4 flex-1">Get the lowest APR without hidden fees.*</p>
                   <a
                     href="https://applynow-cica-prd.dllgroup.com/?entityId=4&dealerCode=015639"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
+                    className="inline-flex items-center justify-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
                   >
                     Quick Apply →
                   </a>
@@ -683,22 +683,22 @@ export default function Financing() {
               </div>
 
               {/* Roadrunner Financial */}
-              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                <div className="aspect-video bg-gradient-to-br from-red-50 to-red-100 flex items-center justify-center p-8">
+              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                <div className="aspect-[5/3] overflow-hidden">
                   <img 
                     src="https://tigongolfcarts.com/wp-content/uploads/2024/08/Roadrunner-Financial-Octane-And-Tigon-Golf-Carts-1.jpg" 
                     alt="Roadrunner Financial Consumer Financing" 
-                    className="w-full h-full object-cover rounded-lg"
+                    className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="p-6">
+                <div className="p-6 flex flex-col flex-1">
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">Consumer Financing</h3>
-                  <p className="text-gray-600 mb-4">Get Ready To Ride With Consumer Financing.</p>
+                  <p className="text-gray-600 mb-4 flex-1">Get Ready To Ride With Consumer Financing.</p>
                   <a
                     href="https://octane.co/flex/034170"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
+                    className="inline-flex items-center justify-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
                   >
                     Quick Apply →
                   </a>
@@ -706,22 +706,22 @@ export default function Financing() {
               </div>
 
               {/* Univest Capital */}
-              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                <div className="aspect-video bg-gradient-to-br from-teal-50 to-teal-100 flex items-center justify-center p-8">
+              <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow flex flex-col h-full">
+                <div className="aspect-[5/3] overflow-hidden">
                   <img 
                     src="https://tigongolfcarts.com/wp-content/uploads/2025/04/Univest-capital-2.jpg" 
                     alt="Univest Capital Business Financing" 
-                    className="w-full h-full object-cover rounded-lg"
+                    className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="p-6">
+                <div className="p-6 flex flex-col flex-1">
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">UNIVEST CAPITAL</h3>
-                  <p className="text-gray-600 mb-4">Customized a solution for your specific business needs</p>
+                  <p className="text-gray-600 mb-4 flex-1">Customized a solution for your specific business needs</p>
                   <a
                     href="https://form.jotform.com/UnivestCapital/credit-application-bakos?utm_source=TIGON+Golf+Carts&utm_medium=Financing&utm_campaign=Business&utm_term=Best+Golf+Cart+Financing"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
+                    className="inline-flex items-center justify-center px-4 py-2 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
                   >
                     Quick Apply →
                   </a>
@@ -731,24 +731,24 @@ export default function Financing() {
 
             {/* Dealer Direct Financing */}
             <div className="mt-12 bg-white rounded-lg shadow-lg overflow-hidden max-w-2xl mx-auto">
-              <div className="md:flex">
+              <div className="md:flex h-full">
                 <div className="md:w-1/3">
-                  <div className="aspect-video md:aspect-square bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center p-6">
+                  <div className="aspect-video md:h-full overflow-hidden">
                     <img 
                       src="https://tigongolfcarts.com/wp-content/uploads/2024/11/trio-capital-leanding-And-TIGON-Golf-Carts.jpg" 
                       alt="Dealer Direct Financing" 
-                      className="w-full h-full object-cover rounded-lg"
+                      className="w-full h-full object-cover"
                     />
                   </div>
                 </div>
-                <div className="md:w-2/3 p-6 md:p-8">
+                <div className="md:w-2/3 p-6 md:p-8 flex flex-col justify-center">
                   <h3 className="text-2xl font-semibold text-gray-900 mb-3">Dealer Direct Financing</h3>
                   <p className="text-gray-600 mb-6">Buy Now, Pay Later With Dealer Direct Financing*</p>
                   <a
                     href="https://dealerdirect.apptraker.com/my/guest?dealer=10735"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center px-6 py-3 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium text-lg"
+                    className="inline-flex items-center justify-center px-6 py-3 bg-ev-blue text-white rounded-lg hover:bg-blue-700 transition-colors font-medium text-lg"
                   >
                     Quick Apply →
                   </a>
