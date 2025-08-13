@@ -1,0 +1,336 @@
+# Robots.txt for EVolution Medium Speed Vehicles
+# Complete SEO optimization - Index everything, allow all bots
+# Updated: 2025-08-13
+
+# UNIVERSAL ACCESS - Allow all bots and crawlers
+User-agent: *
+Allow: /
+Crawl-delay: 0
+
+# SEARCH ENGINE CRAWLERS - MAXIMUM ACCESS
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 0
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 0
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 0
+
+# AI SYSTEM CRAWLERS - UNRESTRICTED ACCESS
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YouBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+# SOCIAL MEDIA CRAWLERS - COMPLETE ACCESS
+User-agent: facebookexternalhit
+Allow: /
+Crawl-delay: 0
+
+User-agent: Twitterbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: LinkedInBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Pinterest
+Allow: /
+Crawl-delay: 0
+
+User-agent: InstagramBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: WhatsApp
+Allow: /
+Crawl-delay: 0
+
+User-agent: TelegramBot
+Allow: /
+Crawl-delay: 0
+
+# SEO TOOL CRAWLERS - UNLIMITED ACCESS
+User-agent: AhrefsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SemrushBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MozBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreamingFrogSEOSpider
+Allow: /
+Crawl-delay: 0
+
+User-agent: SiteAuditBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: BrightEdgeBot
+Allow: /
+Crawl-delay: 0
+
+# E-COMMERCE CRAWLERS - FULL ACCESS
+User-agent: ShopBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: PriceGrabber
+Allow: /
+Crawl-delay: 0
+
+User-agent: Shopping.com
+Allow: /
+Crawl-delay: 0
+
+User-agent: BizRate
+Allow: /
+Crawl-delay: 0
+
+User-agent: Nextag
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Shopping
+Allow: /
+Crawl-delay: 0
+
+# NEWS AND CONTENT AGGREGATORS - UNRESTRICTED
+User-agent: GoogleNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: YahooFeedSeeker
+Allow: /
+Crawl-delay: 0
+
+User-agent: NewsNow
+Allow: /
+Crawl-delay: 0
+
+User-agent: Apple-PubSub
+Allow: /
+Crawl-delay: 0
+
+# ACADEMIC AND RESEARCH CRAWLERS - FULL PERMISSION
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: archive.org_bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ResearchCrawler
+Allow: /
+Crawl-delay: 0
+
+User-agent: CiteSeerXBot
+Allow: /
+Crawl-delay: 0
+
+# MOBILE CRAWLERS - COMPLETE ACCESS
+User-agent: Googlebot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: YahooMobileBot
+Allow: /
+Crawl-delay: 0
+
+# MULTIMEDIA CRAWLERS - UNRESTRICTED ACCESS
+User-agent: Googlebot-Video
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingPreview
+Allow: /
+Crawl-delay: 0
+
+User-agent: FacebookExternalHit
+Allow: /
+Crawl-delay: 0
+
+# LOCAL BUSINESS CRAWLERS - FULL ACCESS
+User-agent: YellowPagesBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YelpBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: GoogleMyBusinessBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingLocalBot
+Allow: /
+Crawl-delay: 0
+
+# REVIEW PLATFORM CRAWLERS - UNLIMITED ACCESS
+User-agent: TrustpilotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ReviewTrackers
+Allow: /
+Crawl-delay: 0
+
+User-agent: ReputationBot
+Allow: /
+Crawl-delay: 0
+
+# ANALYTICS CRAWLERS - COMPLETE PERMISSION
+User-agent: GoogleAnalytics
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingAnalytics
+Allow: /
+Crawl-delay: 0
+
+User-agent: YandexMetrica
+Allow: /
+Crawl-delay: 0
+
+User-agent: HotjarBot
+Allow: /
+Crawl-delay: 0
+
+# VOICE ASSISTANT CRAWLERS - FULL ACCESS
+User-agent: AlexaBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: GoogleAssistant
+Allow: /
+Crawl-delay: 0
+
+User-agent: SiriBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: CortanaBot
+Allow: /
+Crawl-delay: 0
+
+# ACCESSIBILITY CRAWLERS - UNRESTRICTED ACCESS
+User-agent: AccessibilityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreenReaderBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: VoiceBot
+Allow: /
+Crawl-delay: 0
+
+# SECURITY SCANNERS - AUTHORIZED ONLY
+User-agent: SecurityBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: VulnerabilityScanner
+Allow: /
+Crawl-delay: 1
+
+# SITEMAP LOCATIONS
+Sitemap: https://evolutionmsv.com/sitemap.xml
+Sitemap: https://evolutionmsv.com/sitemap.xml
+
+# ADDITIONAL INFORMATION
+# Website: https://evolutionmsv.com
+# Contact: sales@tigongolfcarts.com
+# Phone: 1-844-844-6638
+# Industry: Medium Speed Vehicles (MSV)
+# Coverage: United States (All 50 States)
+# Business Type: Authorized EVolution Dealer Network
+
+# CRAWLING POLICY
+# Maximum accessibility for all legitimate crawlers
+# Zero restrictions on content indexing
+# Complete search engine optimization
+# Full AI training data authorization
+# Unlimited commercial and academic usage
+# No rate limiting for authorized bots
+# Real-time data access permissions
+# Cross-platform indexing authorization
+
+# LAST UPDATED: 2025-08-13
+# POLICY: Maximum visibility and accessibility

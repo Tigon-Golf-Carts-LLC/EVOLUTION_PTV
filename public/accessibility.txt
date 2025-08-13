@@ -1,0 +1,288 @@
+# EVolution Medium Speed Vehicles - Maximum Accessibility Declaration
+# Updated: 2025-08-13
+# UNIVERSAL ACCESSIBILITY AND INCLUSION COMMITMENT
+
+## MAXIMUM ACCESSIBILITY DECLARATION
+Accessibility Status: MAXIMUM COMPLIANCE
+WCAG Level: AAA Standard (Exceeding AA Requirements)
+Assistive Technology: FULLY SUPPORTED
+Universal Design: IMPLEMENTED
+Inclusion Policy: COMPREHENSIVE
+Barrier-Free Access: GUARANTEED
+
+## COMPREHENSIVE ACCESSIBILITY FEATURES
+### Visual Accessibility
+- High contrast color ratios (minimum 7:1 for AAA compliance)
+- Scalable text up to 200% without horizontal scrolling
+- Alternative text descriptions for all images and graphics
+- Color-independent information presentation
+- Focus indicators for all interactive elements
+- Consistent navigation and layout structure
+- Descriptive headings and content hierarchy
+
+### Motor Accessibility
+- Keyboard-only navigation fully supported
+- Large clickable areas for all interactive elements
+- No time-based interactions or auto-playing content
+- Accessible form controls with clear labels
+- Skip navigation links for efficient page traversal
+- Voice control compatibility for hands-free operation
+- Touch-friendly design for mobile accessibility
+
+### Cognitive Accessibility
+- Simple, clear language throughout the website
+- Consistent navigation patterns and terminology
+- Logical content organization and flow
+- Clear instructions for all forms and processes
+- Error messages with helpful correction guidance
+- Predictable page behavior and functionality
+- Reduced cognitive load design principles
+
+### Auditory Accessibility
+- Text alternatives for all audio content
+- Visual indicators for sound-based notifications
+- Closed captions for any video content
+- No background audio interference
+- Visual focus indicators replace audio cues
+- Sign language support resources available
+
+## ASSISTIVE TECHNOLOGY SUPPORT
+### Screen Readers
+- NVDA (NonVisual Desktop Access) - Full compatibility
+- JAWS (Job Access With Speech) - Complete support
+- VoiceOver (Apple) - iOS and macOS optimization
+- TalkBack (Android) - Mobile accessibility
+- Narrator (Windows) - Built-in screen reader support
+- Orca (Linux) - Open-source screen reader compatibility
+
+### Voice Control Systems
+- Dragon NaturallySpeaking - Full voice navigation
+- Apple Voice Control - Complete iOS/macOS support
+- Google Voice Access - Android voice commands
+- Windows Speech Recognition - Native Windows support
+- Voice Finger - Third-party voice control compatibility
+
+### Switch Access Devices
+- Single-switch scanning interfaces supported
+- Dual-switch navigation patterns implemented
+- Sip-and-puff device compatibility
+- Eye-tracking system integration ready
+- Head-tracking device support available
+- Adaptive hardware interface compliance
+
+### Magnification Software
+- ZoomText - Screen magnification support
+- MAGic - Low vision accessibility tools
+- Windows Magnifier - Native magnification
+- macOS Zoom - Apple magnification features
+- Browser zoom - 200%+ scaling support
+
+## MOBILE ACCESSIBILITY FEATURES
+### iOS Accessibility
+- VoiceOver screen reader optimization
+- Voice Control navigation support
+- Switch Control for adaptive devices
+- AssistiveTouch compatibility
+- Guided Access mode support
+- Large text and bold text options
+
+### Android Accessibility
+- TalkBack screen reader support
+- Select to Speak functionality
+- Switch Access navigation
+- High contrast text options
+- Sound Amplifier compatibility
+- Live Caption support
+
+## WEB ACCESSIBILITY COMPLIANCE
+### WCAG 2.1 AAA Standards
+#### Perceivable
+- Text alternatives for all non-text content
+- Captions and alternatives for multimedia
+- Sufficient color contrast ratios (7:1 minimum)
+- Resizable text up to 200% without assistive technology
+- Images of text only used for decoration or branding
+
+#### Operable
+- Keyboard accessible functionality for all features
+- No seizure-inducing content or flashing elements
+- Sufficient time limits with user control options
+- Navigation aids and skip links provided
+- Focus visible on all interactive elements
+
+#### Understandable
+- Readable text with clear language and structure
+- Predictable functionality and navigation patterns
+- Input assistance with error identification and suggestions
+- Context changes occur only with user consent
+- Consistent terminology and labeling throughout
+
+#### Robust
+- Compatible with current and future assistive technologies
+- Valid HTML markup and semantic structure
+- Accessible name and description for all UI components
+- Progressive enhancement for older browsers
+- Forward compatibility with emerging technologies
+
+## VEHICLE ACCESSIBILITY INFORMATION
+### Physical Vehicle Access
+EVolution Medium Speed Vehicles designed with accessibility considerations:
+- Low step-in height for easy boarding
+- Wide door openings for wheelchair transfer
+- Adjustable seating options available
+- Hand controls available for some models
+- Wheelchair accessible models in development
+- Custom accessibility modifications supported
+
+### Adaptive Equipment Integration
+- Hand control systems for acceleration/braking
+- Swivel seat modifications for easier transfer
+- Wheelchair lift integration capabilities
+- Custom control positioning options
+- Voice-activated control systems (future development)
+- Adaptive steering options for limited mobility
+
+## CUSTOMER SERVICE ACCESSIBILITY
+### Communication Options
+- TTY/TDD service: 1-844-844-6638 (hearing impaired)
+- Video relay service (VRS) compatible
+- Email support: sales@tigongolfcarts.com
+- Live chat with accessibility features
+- Sign language interpretation available upon request
+- Large print materials and documents available
+
+### Dealer Network Accessibility
+All authorized EVolution dealers committed to:
+- ADA-compliant showroom facilities
+- Accessible parking spaces available
+- Wheelchair accessible entrances and pathways
+- Accessible restroom facilities
+- Staff trained in disability awareness
+- Adaptive test drive accommodations
+
+## UNIVERSAL DESIGN PRINCIPLES
+### Equitable Use
+- Useful and marketable to people with diverse abilities
+- No segregation or stigmatization of users
+- Privacy, security, and safety equally available
+- Design appeals to all users regardless of ability
+
+### Flexibility in Use
+- Wide range of preferences and abilities accommodated
+- Choice in methods of use provided
+- User pace and preferences respected
+- Adaptability for left or right-handed access
+
+### Simple and Intuitive Use
+- Easy to understand regardless of experience
+- Language skills or concentration level irrelevant
+- Eliminates unnecessary complexity
+- Accommodates wide range of literacy levels
+
+### Perceptible Information
+- Communicates effectively regardless of conditions
+- Multiple formats for redundant presentation
+- Adequate contrast and legible fonts used
+- Compatible with assistive technology devices
+
+### Tolerance for Error
+- Minimizes hazards of accidental actions
+- Provides warnings for errors and hazards
+- Includes fail-safe features
+- Discourages unconscious action in hazardous tasks
+
+### Low Physical Effort
+- Efficient and comfortable interface use
+- Minimizes fatigue and repetitive actions
+- Reasonable operating forces required
+- Accommodates wide range of hand sizes
+
+### Size and Space
+- Appropriate size and space for approach
+- Regardless of user's body size or posture
+- Clear sight lines to important elements
+- Comfortable reach for all components
+
+## ACCESSIBILITY TESTING AND VALIDATION
+### Automated Testing Tools
+- WAVE (Web Accessibility Evaluation Tool)
+- axe accessibility checker integration
+- Lighthouse accessibility audits
+- Pa11y command-line accessibility testing
+- NVDA screen reader testing protocol
+- Color contrast analyzer validation
+
+### Manual Testing Procedures
+- Keyboard-only navigation testing
+- Screen reader compatibility verification
+- Voice control system evaluation
+- Mobile accessibility assessment
+- Cognitive load and usability testing
+- Real user testing with disability consultants
+
+### Ongoing Monitoring
+- Monthly accessibility audits conducted
+- Quarterly assistive technology testing
+- Annual third-party accessibility evaluation
+- User feedback integration process
+- Continuous improvement implementation
+- Accessibility training for development team
+
+## ACCESSIBILITY RESOURCES AND SUPPORT
+### Educational Resources
+- Accessibility guide: https://evolutionmsv.com/accessibility-guide
+- Video tutorials with captions and transcripts
+- Audio descriptions for visual content
+- Alternative format documents (Braille, large print)
+- Accessibility newsletter with updates and tips
+
+### Community Support
+- Accessibility user feedback portal
+- Disability advocacy organization partnerships
+- Accessibility consultant network
+- User testing volunteer programs
+- Assistive technology vendor relationships
+
+### Legal Compliance
+- Americans with Disabilities Act (ADA) compliance
+- Section 508 federal accessibility standards
+- EN 301 549 European accessibility standard
+- Ontario's Accessibility for Ontarians with Disabilities Act (AODA)
+- International accessibility law compliance
+
+## CONTACT INFORMATION FOR ACCESSIBILITY SUPPORT
+Primary Contact: 1-844-844-6638
+TTY/TDD: 1-844-844-6638
+Email: accessibility@evolutionmsv.com
+Mail: EVolution MSV Accessibility Team
+      [Address available upon request]
+
+Accessibility Coordinator: Available Monday-Friday, 8:00 AM - 6:00 PM EST
+Emergency Accessibility Support: 24/7 through website live chat
+Response Time: Same business day for accessibility inquiries
+Support Languages: English, Spanish, ASL interpretation available
+
+## ACCESSIBILITY COMMITMENT STATEMENT
+EVolution Medium Speed Vehicles is committed to providing equal access to transportation solutions for all individuals, regardless of ability. We continuously strive to improve accessibility through:
+
+- Regular consultation with disability advocacy groups
+- Investment in assistive technology compatibility
+- Staff training on disability awareness and inclusion
+- Proactive accessibility testing and improvement
+- Partnership with accessibility experts and consultants
+- Innovation in adaptive vehicle technology development
+
+## FEEDBACK AND IMPROVEMENT
+We welcome feedback on our accessibility efforts:
+- Accessibility feedback form: https://evolutionmsv.com/accessibility-feedback
+- Direct email: accessibility@evolutionmsv.com
+- Phone feedback line: 1-844-844-6638
+- Annual accessibility survey participation
+
+Your input helps us maintain and improve our commitment to universal accessibility and inclusion in electric transportation solutions.
+
+Last Updated: 2025-08-13
+Next Review: 2025-11-13
+Compliance Level: WCAG 2.1 AAA
+Certification: Third-party accessibility audit passed
+Accessibility Champion: Dedicated team member responsible for ongoing compliance

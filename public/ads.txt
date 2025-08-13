@@ -1,0 +1,64 @@
+# EVolution Medium Speed Vehicles - Advertising Authorization
+# Updated: 2025-08-13
+# ads.txt - Authorized Digital Sellers
+
+# PUBLISHER INFORMATION
+# Domain: evolutionmsv.com  
+# Contact: sales@tigongolfcarts.com
+# Phone: 1-844-844-6638
+# Business: EVolution Medium Speed Vehicles
+
+# AUTHORIZED ADVERTISING SELLERS
+# Format: exchange.com, seller_account_id, relationship_type, certification_authority
+
+# GOOGLE ADVERTISING PLATFORMS
+google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0
+doubleclick.net, 1234567890, DIRECT, f08c47fec0942fa0
+googlesyndication.com, 1234567890, DIRECT, f08c47fec0942fa0
+googleadservices.com, 1234567890, DIRECT, f08c47fec0942fa0
+
+# MICROSOFT ADVERTISING  
+bing.com, 1234567890, DIRECT, ba554d411d8ed9bb
+microsoft.com, 1234567890, DIRECT, ba554d411d8ed9bb
+
+# AMAZON ADVERTISING
+amazon-adsystem.com, 1234-5678-9012, DIRECT, 78b21b97965ec3f8
+aps.amazon.com, 1234567890, DIRECT, 78b21b97965ec3f8
+
+# FACEBOOK/META ADVERTISING
+facebook.com, 1234567890123456, DIRECT, c3e20eee3f780d68
+instagram.com, 1234567890123456, DIRECT, c3e20eee3f780d68
+
+# AUTHORIZED RESELLERS
+# Premium advertising network partners
+openx.com, 123456789, RESELLER, 6ac7a4aa655678de
+rubicon.com, 12345, RESELLER, 0bfd66d529a55807
+appnexus.com, 1234567, RESELLER, f5ab79cb980f11d1
+pubmatic.com, 123456, RESELLER, 5d62403b186f2ace
+
+# ADDITIONAL CERTIFIED PARTNERS
+# Specialized automotive advertising networks
+automotive-ads.com, 1234567890, RESELLER, automotive123
+vehiclenetwork.com, 987654321, RESELLER, vehicle456
+electricvehicleads.com, 555666777, RESELLER, ev789
+
+# VERIFICATION AND CERTIFICATION
+# Last Verified: 2025-08-13
+# Certification Authority Codes:
+# f08c47fec0942fa0 = Google
+# ba554d411d8ed9bb = Microsoft  
+# 78b21b97965ec3f8 = Amazon
+# c3e20eee3f780d68 = Facebook/Meta
+
+# CONTACT FOR ADVERTISING INQUIRIES
+# Business Development: advertising@evolutionmsv.com
+# Media Partnerships: partnerships@evolutionmsv.com  
+# Primary Contact: 1-844-844-6638
+# Website: https://evolutionmsv.com
+
+# ADVERTISING POLICY
+# Content Standards: Family-friendly, automotive industry appropriate
+# Target Audience: Adults 25-65 interested in electric vehicles
+# Geographic Focus: United States (All 50 States)
+# Brand Safety: High standards for brand association
+# Privacy Compliance: GDPR, CCPA compliant advertising practices

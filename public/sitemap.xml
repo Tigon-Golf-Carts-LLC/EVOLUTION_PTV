@@ -1,0 +1,810 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://evolutionmsv.com/</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  
+  <!-- Main Service Pages -->
+  <url>
+    <loc>https://evolutionmsv.com/vehicles</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/dealerships</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/financing</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Vehicle Model Pages -->
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/classic-2-plus</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/classic-2-plus.jpg</image:loc>
+      <image:caption>EVOLUTION® CLASSIC 2 PLUS - Street Legal Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® CLASSIC 2 PLUS MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/classic-2-pro</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/classic-2-pro.jpg</image:loc>
+      <image:caption>EVOLUTION® CLASSIC 2 PRO - Premium 2-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® CLASSIC 2 PRO MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/classic-4-plus</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/classic-4-plus.jpg</image:loc>
+      <image:caption>EVOLUTION® CLASSIC 4 PLUS - 4-Seater Family Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® CLASSIC 4 PLUS MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/classic-4-pro</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/classic-4-pro.jpg</image:loc>
+      <image:caption>EVOLUTION® CLASSIC 4 PRO - Premium 4-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® CLASSIC 4 PRO MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/maverick-4-plus</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/maverick-4-plus.jpg</image:loc>
+      <image:caption>EVOLUTION® MAVERICK 4 PLUS - Versatile 4-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® MAVERICK 4 PLUS MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/maverick-6-plus</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/maverick-6-plus.jpg</image:loc>
+      <image:caption>EVOLUTION® MAVERICK 6 PLUS - 6-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® MAVERICK 6 PLUS MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/maverick-4plus2</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/maverick-4plus2.jpg</image:loc>
+      <image:caption>EVOLUTION® MAVERICK 4+2 - Flexible Seating Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® MAVERICK 4+2 MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/carrier-6-plus</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/carrier-6-plus.jpg</image:loc>
+      <image:caption>EVOLUTION® CARRIER 6 PLUS - High-Capacity 6-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® CARRIER 6 PLUS MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/carrier-8-plus</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/carrier-8-plus.jpg</image:loc>
+      <image:caption>EVOLUTION® CARRIER 8 PLUS - Maximum Capacity 8-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® CARRIER 8 PLUS MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/ranger-4-plus</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/ranger-4-plus.jpg</image:loc>
+      <image:caption>EVOLUTION® RANGER 4 PLUS - Rugged 4-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® RANGER 4 PLUS MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/ranger-6-plus</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/ranger-6-plus.jpg</image:loc>
+      <image:caption>EVOLUTION® RANGER 6 PLUS - 6-Seater Utility Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® RANGER 6 PLUS MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/forester-4-plus</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/forester-4-plus.jpg</image:loc>
+      <image:caption>EVOLUTION® FORESTER 4 PLUS - 4-Seater Outdoor Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® FORESTER 4 PLUS MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/forester-6-plus</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/forester-6-plus.jpg</image:loc>
+      <image:caption>EVOLUTION® FORESTER 6 PLUS - 6-Seater Outdoor Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® FORESTER 6 PLUS MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/d3-standard</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/d3-standard.jpg</image:loc>
+      <image:caption>EVOLUTION® D3 STANDARD - Utility Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® D3 STANDARD MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/d3-lifted</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/d3-lifted.jpg</image:loc>
+      <image:caption>EVOLUTION® D3 LIFTED - Lifted Utility Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® D3 LIFTED MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/turfman-1000</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/turfman-1000.jpg</image:loc>
+      <image:caption>EVOLUTION® TURFMAN 1000 - Professional Utility Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® TURFMAN 1000 MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/turfman-1200</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/turfman-1200.jpg</image:loc>
+      <image:caption>EVOLUTION® TURFMAN 1200 - Heavy-Duty Utility Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® TURFMAN 1200 MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/d6-max-gt4</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/d6-max-gt4.jpg</image:loc>
+      <image:caption>EVOLUTION® D6 MAX GT4 - Performance 4-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® D6 MAX GT4 MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/d6-max-gt6</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/d6-max-gt6.jpg</image:loc>
+      <image:caption>EVOLUTION® D6 MAX GT6 - Performance 6-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® D6 MAX GT6 MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/xt4</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/xt4.jpg</image:loc>
+      <image:caption>EVOLUTION® XT4 - 4X4 AWD 4-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® XT4 AWD MSV</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/vehicles/xt6</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionmsv.com/images/xt6.jpg</image:loc>
+      <image:caption>EVOLUTION® XT6 - 4X4 AWD 6-Seater Medium Speed Vehicle</image:caption>
+      <image:title>EVOLUTION® XT6 AWD MSV</image:title>
+    </image:image>
+  </url>
+  
+  <!-- State Pages -->
+  <url>
+    <loc>https://evolutionmsv.com/states/alabama</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/alaska</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/arizona</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/arkansas</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/california</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/colorado</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/connecticut</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/delaware</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/florida</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/georgia</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/hawaii</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/idaho</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/illinois</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/indiana</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/iowa</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/kansas</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/kentucky</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/louisiana</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/maine</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/maryland</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/massachusetts</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/michigan</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/minnesota</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/mississippi</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/missouri</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/montana</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/nebraska</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/nevada</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/new-hampshire</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/new-jersey</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/new-mexico</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/new-york</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/north-carolina</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/north-dakota</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/ohio</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/oklahoma</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/oregon</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/pennsylvania</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/rhode-island</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/south-carolina</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/south-dakota</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/tennessee</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/texas</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/utah</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/vermont</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/virginia</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/washington</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/west-virginia</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/wisconsin</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/states/wyoming</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Contact and Service Pages -->
+  <url>
+    <loc>https://evolutionmsv.com/contact</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/add-dealership</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/faq</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/thank-you</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <!-- Legal Pages -->
+  <url>
+    <loc>https://evolutionmsv.com/privacy-policy</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/terms-of-service</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/ethics-policy</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  
+  <!-- SEO Files -->
+  <url>
+    <loc>https://evolutionmsv.com/robots.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/llms.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/ai.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/gpt.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/seo.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/nlp.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/humans.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/security.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/claude.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/training.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/accessibility.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/bots.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/geo.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/crawlers.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/ads.txt</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/manifest.json</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <url>
+    <loc>https://evolutionmsv.com/browserconfig.xml</loc>
+    <lastmod>2025-08-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>

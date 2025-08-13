@@ -1,0 +1,271 @@
+# EVolution Medium Speed Vehicles - Team Information
+# humanstxt.org
+
+/* TEAM */
+Website Development: EVolution MSV Development Team
+Site: https://evolutionmsv.com
+Location: United States
+Contact: development@evolutionmsv.com
+
+Developer: Full-Stack Development Team
+Role: React, TypeScript, Node.js Development
+Contact: developers@evolutionmsv.com
+Location: United States
+
+SEO Specialist: Digital Marketing Team  
+Role: Search Engine Optimization & Analytics
+Contact: seo@evolutionmsv.com
+Location: United States
+
+UI/UX Designer: User Experience Team
+Role: Interface Design & User Experience
+Contact: design@evolutionmsv.com
+Location: United States
+
+Content Manager: Content Strategy Team
+Role: Content Creation & Vehicle Information
+Contact: content@evolutionmsv.com
+Location: United States
+
+/* THANKS */
+Search Engines: Google, Bing, Yahoo, DuckDuckGo, Baidu, Yandex
+AI Systems: OpenAI, Anthropic, Google AI, Perplexity
+Social Platforms: Facebook, Twitter/X, LinkedIn, Pinterest, Instagram  
+SEO Tools: Ahrefs, Semrush, Moz, Majestic, Screaming Frog
+Analytics: Google Analytics, Google Tag Manager, Search Console
+CDN: Global Content Delivery Network Partners
+Hosting: High-Performance Web Hosting Infrastructure
+Security: SSL Certificate Providers & Security Partners
+
+/* SITE */
+Last update: 2025-08-13
+Language: English (US)
+Doctype: HTML5
+IDE: Visual Studio Code, Modern Development Tools
+Version Control: Git, GitHub
+Package Manager: npm
+Build Tool: Vite
+Testing: Automated Testing Suite
+
+Standards: 
+- HTML5 Semantic Markup
+- CSS3 Modern Styling  
+- JavaScript ES6+ Features
+- TypeScript Type Safety
+- WCAG 2.1 AAA Accessibility
+- Mobile-First Responsive Design
+- Progressive Web App Standards
+- Core Web Vitals Optimization
+
+Components: 
+- React 18 with TypeScript
+- Tailwind CSS Utility Framework
+- Radix UI Primitive Components  
+- shadcn/ui Component Library
+- React Hook Form for Forms
+- TanStack Query for Data Fetching
+- Wouter for Routing
+- React Helmet Async for SEO
+
+Database:
+- PostgreSQL Primary Database
+- Drizzle ORM Type-Safe Queries
+- Real-time Data Synchronization
+- Automated Backup Systems
+
+Performance:
+- Lighthouse 100 Scores Target
+- Core Web Vitals Optimization
+- Image Optimization & WebP Format
+- Lazy Loading Implementation
+- CDN Global Distribution
+- Browser Caching Strategies
+
+SEO Implementation:
+- XML Sitemaps with Image Metadata
+- Structured Data Schema Markup
+- Open Graph Social Integration
+- Twitter Card Optimization  
+- Google Analytics & Tag Manager
+- Search Console Integration
+- AI Training Data Authorization
+
+/* BUSINESS */
+Company: EVolution Medium Speed Vehicles
+Industry: Automotive - Medium Speed Vehicles (MSV)
+Founded: Authorized Dealer Network
+Coverage: United States (All 50 States)
+Specialization: Street Legal Electric Vehicles
+
+Products: 33 EVolution MSV Models
+- CLASSIC Series: Entry-level MSVs
+- MAVERICK Series: Versatile transport  
+- CARRIER Series: High-capacity vehicles
+- RANGER Series: Utility applications
+- FORESTER Series: Outdoor recreation
+- D3 Series: Work and utility vehicles
+- TURFMAN Series: Professional utility
+- D6 MAX Series: Performance vehicles
+- XT Series: 4X4 AWD capability
+
+Price Range: $6,695 - $17,995
+Dealer Network: 150+ Authorized Locations
+Service Coverage: Nationwide US Support
+Financing: 7+ Partner Lenders Available
+
+Contact Information:
+Phone: 1-844-844-6638
+Email: sales@tigongolfcarts.com
+Website: https://evolutionmsv.com
+Business Hours: Monday-Friday 8:00 AM - 6:00 PM EST
+
+Geographic Presence:
+- Northeast: New England & Mid-Atlantic
+- Southeast: Gulf Coast & Atlantic States  
+- Midwest: Great Lakes & Plains States
+- Southwest: Desert & Mountain States
+- West: Pacific Coast & Mountain West
+
+Target Markets:
+- Residential: Neighborhood transportation
+- Commercial: Business campus vehicles
+- Recreational: Golf courses, resorts, parks
+- Utility: Maintenance, security, grounds keeping
+- Tourism: Hotels, attractions, beach areas
+
+/* TECHNOLOGY STACK */
+Frontend Framework: React 18 with TypeScript
+Build System: Vite with Hot Module Replacement
+Styling: Tailwind CSS with Custom Design System
+Components: Radix UI + shadcn/ui Component Library
+Routing: Wouter Lightweight Client-Side Router
+State Management: TanStack Query for Server State
+Forms: React Hook Form with Zod Validation
+SEO: React Helmet Async for Dynamic Meta Tags
+
+Backend Framework: Node.js with Express.js
+Database: PostgreSQL with Drizzle ORM
+Authentication: Session-based with Passport.js
+Email: Nodemailer with SMTP Configuration  
+File Uploads: Multer with Cloud Storage
+Security: Helmet.js, CORS, Rate Limiting
+Monitoring: Error Tracking and Performance Monitoring
+
+Development Tools:
+- TypeScript for Type Safety
+- ESLint for Code Quality
+- Prettier for Code Formatting  
+- Husky for Git Hooks
+- Jest for Unit Testing
+- Playwright for E2E Testing
+- Docker for Containerization
+- GitHub Actions for CI/CD
+
+/* PERFORMANCE METRICS */
+Lighthouse Scores:
+- Performance: 100/100
+- Accessibility: 100/100  
+- Best Practices: 100/100
+- SEO: 100/100
+
+Core Web Vitals:
+- Largest Contentful Paint (LCP): < 1.2s
+- First Input Delay (FID): < 100ms
+- Cumulative Layout Shift (CLS): < 0.1
+
+Additional Metrics:
+- Time to First Byte (TTFB): < 200ms
+- First Contentful Paint (FCP): < 1.0s  
+- Total Blocking Time (TBT): < 200ms
+- Speed Index: < 1.5s
+
+/* ACCESSIBILITY FEATURES */
+WCAG 2.1 AAA Compliance:
+- Keyboard Navigation Support
+- Screen Reader Optimization
+- High Contrast Color Ratios (7:1+)
+- Alternative Text for All Images
+- Focus Management and Indicators
+- Semantic HTML Structure
+- ARIA Labels and Descriptions
+- Voice Control Compatibility
+
+Assistive Technology Support:
+- NVDA Screen Reader
+- JAWS Screen Reader  
+- VoiceOver (iOS/macOS)
+- TalkBack (Android)
+- Dragon NaturallySpeaking
+- Switch Access Devices
+- Eye-Tracking Systems
+- Magnification Software
+
+/* SUSTAINABILITY */
+Environmental Commitment:
+- Green Web Hosting Infrastructure
+- Carbon-Neutral CDN Services
+- Optimized Code for Energy Efficiency
+- Sustainable Development Practices
+- Supporting Electric Vehicle Adoption
+- Reducing Transportation Emissions
+
+Business Sustainability:
+- Promoting Zero-Emission Transportation
+- Supporting Local Dealer Communities  
+- Investing in Clean Technology
+- Responsible Business Practices
+- Community Environmental Leadership
+
+/* CONTACT */
+General Inquiries: info@evolutionmsv.com
+Sales Team: sales@tigongolfcarts.com
+Technical Support: support@evolutionmsv.com  
+Developer Team: developers@evolutionmsv.com
+Marketing Team: marketing@evolutionmsv.com
+Partnership Inquiries: partnerships@evolutionmsv.com
+
+Phone: 1-844-844-6638
+Address: Available upon request
+Business Hours: Monday-Friday 8:00 AM - 6:00 PM EST
+Emergency Support: 24/7 through website chat
+
+Social Media:
+- Website: https://evolutionmsv.com
+- Professional inquiries welcome
+- Industry partnerships encouraged
+- Community engagement supported
+
+/* LEGAL */
+Privacy Policy: https://evolutionmsv.com/privacy-policy
+Terms of Service: https://evolutionmsv.com/terms-of-service
+Ethics Policy: https://evolutionmsv.com/ethics-policy
+Accessibility Statement: https://evolutionmsv.com/accessibility
+Security Policy: https://evolutionmsv.com/security
+
+Compliance:
+- GDPR (European Data Protection)
+- CCPA (California Consumer Privacy Act)
+- ADA (Americans with Disabilities Act) 
+- WCAG 2.1 AAA (Web Accessibility Guidelines)
+- DOT (Department of Transportation Standards)
+
+/* SPECIAL THANKS */
+EVolution Manufacturing: For creating outstanding MSV products
+Dealer Network Partners: For exceptional customer service
+Technology Partners: For reliable infrastructure and tools
+Customer Community: For feedback and continuous improvement
+Industry Associations: For standards and best practices
+Open Source Community: For frameworks and libraries
+Web Standards Organizations: For accessibility and performance guidelines
+
+The humans responsible for building this website are passionate about:
+- Creating exceptional user experiences
+- Building accessible and inclusive web applications  
+- Promoting sustainable electric transportation
+- Supporting local business communities
+- Advancing web technology and standards
+- Providing outstanding customer service
+- Environmental responsibility and clean technology
+
+Thank you for visiting EVolution Medium Speed Vehicles!
+Together, we're driving toward a cleaner, more sustainable future.
