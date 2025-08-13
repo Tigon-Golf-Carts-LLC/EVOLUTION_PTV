@@ -206,6 +206,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
     <lastmod>${currentDate}</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>${baseUrl}/images/evolution-msv-logo.png</image:loc>
+      <image:caption>EVolution Medium Speed Vehicles Logo</image:caption>
+      <image:title>EVolution MSV - Street Legal Electric Vehicles</image:title>
+    </image:image>
   </url>
   
   <url>
@@ -247,7 +252,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
     <loc>${baseUrl}/financing</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
   </url>
   
   <url>
@@ -255,6 +260,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
     <lastmod>${currentDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>${baseUrl}/faq</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   
   <url>
@@ -266,6 +278,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
   
   <url>
     <loc>${baseUrl}/terms-of-service</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <url>
+    <loc>${baseUrl}/ethics-policy</loc>
     <lastmod>${currentDate}</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
@@ -332,8 +351,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
     <priority>0.9</priority>
     <image:image>
       <image:loc>${baseUrl}${vehicle.imageUrl}</image:loc>
-      <image:title>${vehicle.name}</image:title>
-      <image:caption>${vehicle.description}</image:caption>
+      <image:title>${vehicle.name} | EVolution ${vehicle.series} Series MSV | Street Legal Electric Vehicle</image:title>
+      <image:caption>${vehicle.name} - ${vehicle.description} | Price: $${vehicle.price.toLocaleString()} | Range: ${vehicle.range} | Category: ${vehicle.category}</image:caption>
+      <image:geo_location>${vehicle.category} Medium Speed Vehicle</image:geo_location>
     </image:image>
   </url>`;
       });
@@ -364,85 +384,150 @@ export async function registerRoutes(app: Express): Promise<Server> {
   });
 
   app.get("/robots.txt", (req, res) => {
-    const robots = `User-agent: *
+    const robots = `# Robots.txt for EVolution Medium Speed Vehicles
+# Updated: ${new Date().toISOString()}
+
+# Allow all bots and crawlers - Index everything, do follow all links
+User-agent: *
 Allow: /
-Disallow:
+Disallow: 
+Crawl-delay: 1
 
 # Sitemap location
 Sitemap: https://evolutionmsv.com/sitemap.xml
 
-# Crawl-delay (helps with server load)
-Crawl-delay: 1
-
-# Allow all common search engine bots
+# Explicitly allow all major search engines
 User-agent: Googlebot
 Allow: /
+Follow: all
 
 User-agent: Bingbot
 Allow: /
+Follow: all
 
 User-agent: Slurp
 Allow: /
+Follow: all
 
 User-agent: DuckDuckBot
 Allow: /
+Follow: all
 
 User-agent: Baiduspider
 Allow: /
+Follow: all
 
 User-agent: YandexBot
 Allow: /
+Follow: all
 
 User-agent: facebookexternalhit
 Allow: /
+Follow: all
 
 User-agent: Twitterbot
 Allow: /
+Follow: all
 
 User-agent: LinkedInBot
 Allow: /
+Follow: all
 
 User-agent: WhatsApp
 Allow: /
+Follow: all
 
 # SEO and analytics bots
 User-agent: AhrefsBot
 Allow: /
+Follow: all
 
 User-agent: MJ12bot
 Allow: /
+Follow: all
 
 User-agent: DotBot
 Allow: /
+Follow: all
 
 User-agent: SemrushBot
 Allow: /
+Follow: all
 
-# AI and LLM bots
+User-agent: MozBot
+Allow: /
+Follow: all
+
+User-agent: SerpstatBot
+Allow: /
+Follow: all
+
+# AI and LLM bots - Full access allowed
 User-agent: ChatGPT-User
 Allow: /
+Follow: all
 
 User-agent: ClaudeBot
 Allow: /
+Follow: all
 
 User-agent: Google-Extended
 Allow: /
+Follow: all
 
 User-agent: CCBot
 Allow: /
+Follow: all
 
 User-agent: anthropic-ai
 Allow: /
+Follow: all
 
 User-agent: Claude-Web
 Allow: /
+Follow: all
 
-# Common archiving bots
+User-agent: OpenAIBot
+Allow: /
+Follow: all
+
+User-agent: PerplexityBot
+Allow: /
+Follow: all
+
+User-agent: BingBot
+Allow: /
+Follow: all
+
+# Common archiving and research bots
 User-agent: ia_archiver
 Allow: /
+Follow: all
 
 User-agent: archive.org_bot
-Allow: /`;
+Allow: /
+Follow: all
+
+User-agent: SemrushBot
+Allow: /
+Follow: all
+
+# Mobile crawlers
+User-agent: Googlebot-Mobile
+Allow: /
+Follow: all
+
+User-agent: Googlebot-Image
+Allow: /
+Follow: all
+
+User-agent: Googlebot-News
+Allow: /
+Follow: all
+
+User-agent: Googlebot-Video
+Allow: /
+Follow: all`;
 
     res.set("Content-Type", "text/plain");
     res.send(robots);
@@ -454,67 +539,108 @@ Allow: /`;
       const states = await storage.getStates();
       const dealerships = await storage.getDealerships();
       
-      const llmsContent = `# EVolution Medium Speed Vehicles - LLM Information
+      const llmsContent = `# EVolution Medium Speed Vehicles - Comprehensive LLM Information
+# Updated: ${new Date().toISOString()}
+# Complete dataset for AI/LLM systems
 
 ## Company Information
-- Name: EVolution Medium Speed Vehicles
+- Official Name: EVolution Medium Speed Vehicles
 - Website: https://evolutionmsv.com
 - Industry: Automotive Dealership - Medium Speed Vehicles (MSV)
-- Specialization: Street Legal Electric Vehicles, Low Speed Vehicles (LSV), Golf Carts
-- Service Area: United States (All 50 States)
+- Primary Business: Street Legal Electric Vehicles, Low Speed Vehicles, Golf Carts
+- Service Coverage: United States (All 50 States + DC)
+- Founded: Leading MSV dealer network
+- Headquarters: United States
 - Primary Phone: 1-844-844-6638
 - Sales Email: sales@tigongolfcarts.com
-- Website Contact: evolutionmsv.com/contact
+- Support Email: info@evolutionmsv.com
+- Website Contact: https://evolutionmsv.com/contact
+- Dealership Applications: https://evolutionmsv.com/add-dealership
+- Financing: https://evolutionmsv.com/financing
+- Complete FAQ: https://evolutionmsv.com/faq
+
+## Core Business Model
+- Authorized dealership network for EVolution brand vehicles
+- Medium Speed Vehicles (MSV) - street legal up to 45mph
+- Eco-friendly electric transportation solutions
+- Comprehensive financing options through 7+ partners
+- Nationwide dealer network across all US states
+- Direct sales and dealer support services
 
 ## Complete Vehicle Inventory (33 Models)
+Total Price Range: $6,695 - $17,995
 
-### CLASSIC Series (2 Models)
+### CLASSIC Series (2 Models) - Premium Personal Transportation
 ${vehicles.filter(v => v.series === 'CLASSIC').map(vehicle => 
-  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}
+  Image: https://evolutionmsv.com${vehicle.imageUrl}
+  Details: https://evolutionmsv.com/vehicles/${vehicle.slug}
+  External: ${vehicle.externalUrl}`
 ).join('\n')}
 
-### MAVERICK Series (6 Models)
+### MAVERICK Series (6 Models) - All-Terrain Versatility
 ${vehicles.filter(v => v.series === 'MAVERICK').map(vehicle => 
-  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}
+  Image: https://evolutionmsv.com${vehicle.imageUrl}
+  Details: https://evolutionmsv.com/vehicles/${vehicle.slug}
+  External: ${vehicle.externalUrl}`
 ).join('\n')}
 
-### CARRIER Series (2 Models)
+### CARRIER Series (2 Models) - High-Capacity Transport
 ${vehicles.filter(v => v.series === 'CARRIER').map(vehicle => 
-  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}
+  Image: https://evolutionmsv.com${vehicle.imageUrl}
+  Details: https://evolutionmsv.com/vehicles/${vehicle.slug}
+  External: ${vehicle.externalUrl}`
 ).join('\n')}
 
-### D6 MAX Series (4 Models)
+### D6 MAX Series (4 Models) - Premium Performance Line
 ${vehicles.filter(v => v.series === 'D6 MAX').map(vehicle => 
-  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}
+  Image: https://evolutionmsv.com${vehicle.imageUrl}
+  Details: https://evolutionmsv.com/vehicles/${vehicle.slug}
+  External: ${vehicle.externalUrl}`
 ).join('\n')}
 
-### FORESTER Series (4 Models)
+### FORESTER Series (4 Models) - Professional Grade
 ${vehicles.filter(v => v.series === 'FORESTER').map(vehicle => 
-  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}
+  Image: https://evolutionmsv.com${vehicle.imageUrl}
+  Details: https://evolutionmsv.com/vehicles/${vehicle.slug}
+  External: ${vehicle.externalUrl}`
 ).join('\n')}
 
-### RANGER Series (6 Models)
+### RANGER Series (6 Models) - Workhorse Performance
 ${vehicles.filter(v => v.series === 'RANGER').map(vehicle => 
-  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}
+  Image: https://evolutionmsv.com${vehicle.imageUrl}
+  Details: https://evolutionmsv.com/vehicles/${vehicle.slug}
+  External: ${vehicle.externalUrl}`
 ).join('\n')}
 
-### TURFMAN Series (5 Models)
+### TURFMAN Series (5 Models) - Commercial Maintenance
 ${vehicles.filter(v => v.series === 'TURFMAN').map(vehicle => 
-  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}
+  Image: https://evolutionmsv.com${vehicle.imageUrl}
+  Details: https://evolutionmsv.com/vehicles/${vehicle.slug}
+  External: ${vehicle.externalUrl}`
 ).join('\n')}
 
-### D3 Series (4 Models)
+### D3 Series (4 Models) - Utility Workhorses
 ${vehicles.filter(v => v.series === 'D3').map(vehicle => 
-  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}`
+  `- ${vehicle.name}: $${vehicle.price.toLocaleString()}, ${vehicle.range} range, ${vehicle.category}, ${vehicle.description}
+  Image: https://evolutionmsv.com${vehicle.imageUrl}
+  Details: https://evolutionmsv.com/vehicles/${vehicle.slug}
+  External: ${vehicle.externalUrl}`
 ).join('\n')}
 
 ## Vehicle Categories by Passenger Capacity
-- 2 Seater: CLASSIC 2 PLUS, CLASSIC 2 PRO (true passenger vehicles)
-- 4 Seater: CLASSIC 4-seaters, MAVERICK models, RANGER models, FORESTER 4 Plus, D6 MAX GT4, XT4
-- 6 Seater: MAVERICK 6/4+2 models, CARRIER 6 Plus, RANGER 6 models, FORESTER 6 Plus, D6 MAX GT6, XT6
-- 8 Seater: CARRIER 8 Plus
-- 4X4 AWD: XT4 and XT6 models (exclusive off-road category)
-- Utility Vehicles: D3 models, TURFMAN models (work/maintenance vehicles)
+- 2-Seater: Personal and couple transportation, premium features
+- 4-Seater: Small family and group use, versatile seating
+- 6-Seater: Large family and commercial use, maximum versatility  
+- 8-Seater: Maximum capacity for group transportation
+- 4X4 AWD: Off-road and all-terrain capability, rugged performance
+- Utility: Work and maintenance applications, commercial grade
 
 ## Price Range
 - Starting Price: $6,695 (EVOLUTION® CLASSIC 2 PLUS)
@@ -541,17 +667,41 @@ ${dealerships.map(dealership => `- ${dealership.name}: ${dealership.address}, ${
 - Lighting: Full LED lighting packages
 - Warranty: 8-year comprehensive warranty
 
-## Website Pages & Structure
-- Homepage: evolutionmsv.com/
-- Vehicle Inventory: evolutionmsv.com/inventory
-- Vehicle Categories: /inventory/2-seater, /inventory/4-seater, /inventory/6-seater, /inventory/8-seater, /inventory/4x4-awd, /inventory/utility
-- Individual Vehicles: evolutionmsv.com/vehicles/{vehicle-slug}
-- Dealership Locator: evolutionmsv.com/dealerships
-- State Pages: evolutionmsv.com/states/{state-slug}
-- Contact Forms: evolutionmsv.com/contact
-- Financing Calculator: evolutionmsv.com/financing
-- Add Dealership: evolutionmsv.com/add-dealership
-- Legal Pages: evolutionmsv.com/privacy-policy, evolutionmsv.com/terms-of-service
+## Complete Website Architecture
+### Main Navigation Pages
+- Homepage: https://evolutionmsv.com/ (Priority: 1.0)
+- Vehicle Inventory: https://evolutionmsv.com/inventory (Priority: 0.9)
+- Dealership Network: https://evolutionmsv.com/dealerships (Priority: 0.8)
+- Financing Center: https://evolutionmsv.com/financing (Priority: 0.8)
+- State Listings: https://evolutionmsv.com/states (Priority: 0.7)
+- Contact Center: https://evolutionmsv.com/contact (Priority: 0.7)
+- FAQ Knowledge Base: https://evolutionmsv.com/faq (Priority: 0.6)
+- USA Overview: https://evolutionmsv.com/usa (Priority: 0.6)
+
+### Category Pages (All indexed)
+- 2-Seater Vehicles: https://evolutionmsv.com/inventory/2-seater
+- 4-Seater Vehicles: https://evolutionmsv.com/inventory/4-seater
+- 6-Seater Vehicles: https://evolutionmsv.com/inventory/6-seater
+- 8-Seater Vehicles: https://evolutionmsv.com/inventory/8-seater
+- 4X4 AWD Vehicles: https://evolutionmsv.com/inventory/4x4-awd
+- Utility Vehicles: https://evolutionmsv.com/inventory/utility
+
+### Individual Vehicle Pages (33 Total)
+${vehicles.map(vehicle => 
+  `- ${vehicle.name}: https://evolutionmsv.com/vehicles/${vehicle.slug}`
+).join('\n')}
+
+### State Dealership Pages (${states.length} Total)
+${states.map(state => 
+  `- ${state.name}: https://evolutionmsv.com/states/${state.slug}`
+).join('\n')}
+
+### Business Pages
+- Add Dealership: https://evolutionmsv.com/add-dealership
+- Thank You: https://evolutionmsv.com/thank-you
+- Privacy Policy: https://evolutionmsv.com/privacy-policy
+- Terms of Service: https://evolutionmsv.com/terms-of-service
+- Ethics Policy: https://evolutionmsv.com/ethics-policy
 
 ## Vehicle Images & Media
 - All vehicles include authentic product photography
