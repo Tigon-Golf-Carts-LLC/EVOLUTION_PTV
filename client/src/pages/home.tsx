@@ -8,7 +8,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { FAQ_DATA } from "@/lib/constants";
 import { Leaf, DollarSign, Shield, MapPin, Car, Phone, Search } from "lucide-react";
-const heroBackgroundImage = "/attached_assets/evolution-xt6-hero-bg.png?v=" + Date.now();
+const heroBackgroundImage = "/attached_assets/EVolution Personal Transportation Vehicle (PTV)_1756217994335.png?v=" + Date.now();
 
 export default function Home() {
   const { data: featuredVehicles, isLoading: vehiclesLoading } = useQuery<Vehicle[]>({
