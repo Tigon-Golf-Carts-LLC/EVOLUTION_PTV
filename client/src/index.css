@@ -13,11 +13,11 @@
   --card-foreground: hsl(20, 14.3%, 4.1%);
   --border: hsl(20, 5.9%, 90%);
   --input: hsl(20, 5.9%, 90%);
-  --primary: hsl(207, 90%, 54%);
+  --primary: hsl(11, 100%, 65%);
   --primary-foreground: hsl(0, 0%, 100%);
   --secondary: hsl(210, 40%, 98%);
-  --secondary-foreground: hsl(207, 90%, 54%);
-  --accent: hsl(207, 90%, 54%);
+  --secondary-foreground: hsl(11, 100%, 65%);
+  --accent: hsl(11, 100%, 65%);
   --accent-foreground: hsl(0, 0%, 100%);
   --destructive: hsl(0, 84.2%, 60.2%);
   --destructive-foreground: hsl(60, 9.1%, 97.8%);
@@ -25,9 +25,9 @@
   --radius: 0.5rem;
   
   /* EVolution Brand Colors */
-  --ev-blue: hsl(207, 90%, 54%);
-  --ev-green: hsl(207, 90%, 54%); /* Changed to blue */
-  --ev-orange: hsl(38, 92%, 50%);
+  --ev-blue: hsl(11, 100%, 65%);
+  --ev-green: hsl(11, 100%, 65%); /* Changed to orange */
+  --ev-orange: hsl(11, 100%, 65%);
   --ev-yellow: hsl(54, 91%, 70%);
   --ev-dark: hsl(220, 26%, 14%);
   --ev-light: hsl(210, 40%, 98%);
@@ -44,7 +44,7 @@
   --card-foreground: hsl(0, 0%, 98%);
   --border: hsl(240, 3.7%, 15.9%);
   --input: hsl(240, 3.7%, 15.9%);
-  --primary: hsl(207, 90%, 54%);
+  --primary: hsl(11, 100%, 65%);
   --primary-foreground: hsl(60, 100%, 95%);
   --secondary: hsl(240, 3.7%, 15.9%);
   --secondary-foreground: hsl(0, 0%, 98%);
