@@ -53,35 +53,35 @@ export const US_STATES = [
 
 export const FAQ_DATA = [
   {
-    question: "What is an EVolution Medium Speed Vehicle (MSV)?",
-    answer: "An EVolution MSV is an eco-friendly electric vehicle designed for medium-speed travel. These vehicles are perfect for local roads and community use."
+    question: "What is an EVolution Personal Transportation Vehicle (PTV)?",
+    answer: "An EVolution PTV is an eco-friendly electric vehicle designed for personal transportation. These vehicles are perfect for local roads and community use."
   },
   {
-    question: "How fast can EVolution MSVs go?",
-    answer: "These vehicles typically reach speeds of 20–25mph, making them ideal for neighborhood and community road use."
+    question: "How fast can EVolution PTVs go?",
+    answer: "These vehicles typically reach speeds up to 45mph, making them ideal for neighborhood and community road use."
   },
   {
-    question: "Are EVolution MSVs street legal?",
-    answer: "EVolution MSVs are street legal on many local and community roads, providing safe and legal transportation for your daily needs."
+    question: "Are EVolution PTVs street legal?",
+    answer: "EVolution PTVs are street legal on many local and community roads, providing safe and legal transportation for your daily needs."
   },
   {
-    question: "What road types are MSVs allowed on?",
-    answer: "They may be operated on roads with posted speed limits of 35mph or less, perfect for residential areas and local communities."
+    question: "What road types are PTVs allowed on?",
+    answer: "They may be operated on roads with posted speed limits of 45mph or less, perfect for residential areas and local communities."
   },
   {
-    question: "What makes MSVs different from Low Speed Vehicles (LSVs)?",
-    answer: "MSVs offer higher speeds and enhanced safety features compared to LSVs, providing better performance for medium-speed applications."
+    question: "What makes PTVs different from Low Speed Vehicles (LSVs)?",
+    answer: "PTVs offer higher speeds and enhanced safety features compared to LSVs, providing better performance for personal transportation applications."
   },
   {
-    question: "What safety features do EVolution MSVs provide?",
+    question: "What safety features do EVolution PTVs provide?",
     answer: "Standard features include seat belts, hydraulic brakes, mirrors, LED lights, and other essential safety equipment for secure operation."
   },
   {
-    question: "Are MSVs electric or gas-powered?",
-    answer: "All EVolution MSVs are fully electric, providing zero-emission transportation with advanced electric powertrains."
+    question: "Are PTVs electric or gas-powered?",
+    answer: "All EVolution PTVs are fully electric, providing zero-emission transportation with advanced electric powertrains."
   },
   {
-    question: "How far can an MSV travel on a charge?",
+    question: "How far can a PTV travel on a charge?",
     answer: "Ranges vary by model—up to 60 miles per charge depending on terrain, load, and driving conditions."
   },
   {
@@ -89,11 +89,11 @@ export const FAQ_DATA = [
     answer: "Charging generally takes 6–8 hours using a standard household outlet with included charging equipment."
   },
   {
-    question: "Can I customize my EVolution MSV?",
+    question: "Can I customize my EVolution PTV?",
     answer: "Yes, customization options include paint colors, seating configurations, wheel options, and technology upgrades to suit your preferences."
   },
   {
-    question: "Are there different models of EVolution MSVs?",
+    question: "Are there different models of EVolution PTVs?",
     answer: "Multiple models are available to suit various needs, from 2-seater to 8-seater configurations and utility vehicles."
   },
   {
@@ -101,52 +101,52 @@ export const FAQ_DATA = [
     answer: "Use our dealer locator to find authorized EVolution dealerships in your area for sales, service, and support."
   },
   {
-    question: "Is warranty available for MSVs?",
+    question: "Is warranty available for PTVs?",
     answer: "Multi-year warranties are provided on batteries and other components, ensuring peace of mind with your purchase."
   },
   {
-    question: "What seating options do MSVs offer?",
+    question: "What seating options do PTVs offer?",
     answer: "Seating ranges from two to eight passengers, with various configurations available to meet your transportation needs."
   },
   {
-    question: "Do MSVs support entertainment systems?",
+    question: "Do PTVs support entertainment systems?",
     answer: "Many models feature Bluetooth connectivity and speaker systems for entertainment during your travels."
   },
   {
-    question: "Can I operate an MSV at night?",
+    question: "Can I operate a PTV at night?",
     answer: "Yes, all models come with standard LED headlights and taillights for safe night driving."
   },
   {
-    question: "Are MSVs suitable for campus and resort use?",
+    question: "Are PTVs suitable for campus and resort use?",
     answer: "Perfect for short-range resort, campus, and community travel with quiet, eco-friendly operation."
   },
   {
-    question: "Do MSVs require regular maintenance?",
+    question: "Do PTVs require regular maintenance?",
     answer: "Maintenance is minimal—focus on battery care, basic servicing, and regular cleaning for optimal performance."
   },
   {
     question: "Is financing available for purchase?",
-    answer: "Many authorized dealers offer financing plans to help make your EVolution MSV purchase more affordable."
+    answer: "Many authorized dealers offer financing plans to help make your EVolution PTV purchase more affordable."
   },
   {
-    question: "Are MSVs environmentally friendly?",
+    question: "Are PTVs environmentally friendly?",
     answer: "They produce zero emissions and are highly energy-efficient, making them an excellent eco-friendly transportation choice."
   },
   {
-    question: "How do I register my MSV?",
+    question: "How do I register my PTV?",
     answer: "Registration requirements vary by state. Contact your local DMV or dealer for specific registration information in your area."
   },
   {
-    question: "Can MSVs tow or haul cargo?",
+    question: "Can PTVs tow or haul cargo?",
     answer: "Some models feature cargo beds and towing capabilities for utility work and cargo transportation needs."
   },
   {
-    question: "What are common accessories for MSVs?",
+    question: "What are common accessories for PTVs?",
     answer: "Popular accessories include storage solutions, technology upgrades, weather protection, and performance enhancements."
   },
   {
-    question: "Are MSVs allowed on highways?",
-    answer: "Most states restrict MSVs to non-highway roads with appropriate speed limits. Check local regulations for specific requirements."
+    question: "Are PTVs allowed on highways?",
+    answer: "Most states restrict PTVs to non-highway roads with appropriate speed limits. Check local regulations for specific requirements."
   },
   {
     question: "How do I contact customer service?",

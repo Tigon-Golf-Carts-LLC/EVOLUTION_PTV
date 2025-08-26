@@ -64,7 +64,7 @@ export default function StateDetail() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": ["Place", "AutoDealer"],
-    "name": `EVolution Medium Speed Vehicle Dealers in ${state.name}`,
+    "name": `EVolution Personal Transportation Vehicle Dealers in ${state.name}`,
     "description": state.description,
     "address": {
       "@type": "PostalAddress",
@@ -77,10 +77,10 @@ export default function StateDetail() {
       "addressCountry": "US"
     },
     "hasMap": `https://www.google.com/maps/search/EVolution+dealers+${state.name}`,
-    "url": `https://evolutionmsv.com/states/${state.slug}`,
+    "url": `/states/${state.slug}`,
     "sameAs": [
-      `https://evolutionmsv.com/states/${state.slug}`,
-      `https://evolutionmsv.com/dealerships`
+      `/states/${state.slug}`,
+      `/dealerships`
     ],
     "numberOfLocationsinState": state.dealerCount,
     "containsPlace": dealerships?.map(dealership => ({
@@ -88,7 +88,7 @@ export default function StateDetail() {
       "name": dealership.name,
       "telephone": dealership.phone,
       "email": dealership.email,
-      "url": `https://evolutionmsv.com/dealerships`,
+      "url": `/dealerships`,
       "address": {
         "@type": "PostalAddress",
         "streetAddress": dealership.address,
@@ -110,11 +110,11 @@ export default function StateDetail() {
   return (
     <>
       <SEOHead
-        title={`${state.name} Medium Speed Vehicle Dealers | EVolution MSV ${state.abbreviation}`}
-        description={`Find authorized EVolution medium speed vehicle dealers in ${state.name}. ${state.description} Get sales, service, and support across ${state.name}.`}
-        keywords={`${state.name} medium speed vehicle dealers, ${state.name} MSV dealers, ${state.abbreviation} electric cars, EVolution ${state.name}`}
+        title={`${state.name} Personal Transportation Vehicle Dealers | EVolution PTV ${state.abbreviation}`}
+        description={`Find authorized EVolution personal transportation vehicle dealers in ${state.name}. ${state.description} Get sales, service, and support across ${state.name}.`}
+        keywords={`${state.name} personal transportation vehicle dealers, ${state.name} PTV dealers, ${state.abbreviation} electric cars, EVolution ${state.name}`}
         structuredData={structuredData}
-        canonical={`https://evolutionmsv.com/states/${state.slug}`}
+        canonical={`/states/${state.slug}`}
       />
 
       <div className="min-h-screen bg-gray-50">
@@ -147,7 +147,7 @@ export default function StateDetail() {
                   <span className="text-6xl mr-4">{state.emoji}</span>
                   <div>
                     <h1 className="text-4xl lg:text-5xl font-bold">{state.name}</h1>
-                    <p className="text-xl text-gray-300 mt-2">Medium Speed Vehicle Dealers</p>
+                    <p className="text-xl text-gray-300 mt-2">Personal Transportation Vehicle Dealers</p>
                   </div>
                 </div>
                 <p className="text-lg text-gray-300 max-w-3xl">
@@ -332,7 +332,7 @@ export default function StateDetail() {
           <div className="bg-ev-dark rounded-xl p-8 text-center">
             <h2 className="text-2xl font-bold mb-4 text-white">Ready to Go Electric in {state.name}?</h2>
             <p className="text-lg mb-6 text-gray-300">
-              Contact our {state.name} medium speed vehicle dealers for expert advice and personalized service.
+              Contact our {state.name} personal transportation vehicle dealers for expert advice and personalized service.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

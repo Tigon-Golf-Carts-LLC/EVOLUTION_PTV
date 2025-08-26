@@ -62,11 +62,11 @@ export default function Dealerships() {
   return (
     <>
       <SEOHead
-        title="EVolution Medium Speed Vehicle Dealerships | Find Authorized MSV Dealers"
-        description="Find authorized EVolution medium speed vehicle dealerships near you. Get contact information, addresses, and directions to MSV dealers across the United States."
-        keywords="EVolution dealers, medium speed vehicle dealerships, MSV dealers, authorized dealers, electric car dealers"
+        title="EVolution Personal Transportation Vehicle Dealerships | Find Authorized PTV Dealers"
+        description="Find authorized EVolution personal transportation vehicle dealerships near you. Get contact information, addresses, and directions to PTV dealers across the United States."
+        keywords="EVolution dealers, personal transportation vehicle dealerships, PTV dealers, authorized dealers, electric car dealers"
         structuredData={structuredData}
-        canonical="https://evolutionmsv.com/dealerships"
+        canonical="/dealerships"
       />
 
       <div className="min-h-screen bg-gray-50">
@@ -76,10 +76,10 @@ export default function Dealerships() {
             <div className="text-center">
               <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4 flex items-center justify-center">
                 <Building2 className="mr-3" />
-                Authorized Medium Speed Vehicle Dealerships
+                Authorized Personal Transportation Vehicle Dealerships
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Find authorized EVolution medium speed vehicle dealers across the United States. 
+                Find authorized EVolution personal transportation vehicle dealers across the United States. 
                 Get expert service, genuine parts, and professional support.
               </p>
             </div>

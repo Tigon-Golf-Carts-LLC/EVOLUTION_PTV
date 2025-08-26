@@ -1,7 +1,7 @@
 {
-  "name": "EVolution Medium Speed Vehicles",
-  "short_name": "EVolution MSV",
-  "description": "Street legal electric vehicles - Medium Speed Vehicle dealer network across all US states",
+  "name": "EVolution Personal Transportation Vehicles",
+  "short_name": "EVolution PTV",
+  "description": "Street legal electric vehicles - Personal Transportation Vehicle dealer network across all US states",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#1e40af",
@@ -17,14 +17,14 @@
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "EVolution MSV Vehicle Catalog"
+      "label": "EVolution PTV Vehicle Catalog"
     },
     {
       "src": "/images/screenshot-narrow.png", 
       "sizes": "750x1334",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "EVolution MSV Mobile Experience"
+      "label": "EVolution PTV Mobile Experience"
     }
   ],
   "icons": [
@@ -86,7 +86,7 @@
     {
       "name": "Browse Vehicles",
       "short_name": "Vehicles",
-      "description": "Browse our complete inventory of 33 MSV models",
+      "description": "Browse our complete inventory of 33 PTV models",
       "url": "/vehicles",
       "icons": [
         {
@@ -139,7 +139,7 @@
   "related_applications": [
     {
       "platform": "webapp",
-      "url": "https://evolutionmsv.com/manifest.json"
+      "url": "https://evolutionptv.com/manifest.json"
     }
   ],
   "prefer_related_applications": false,
@@ -163,7 +163,7 @@
   },
   "protocol_handlers": [
     {
-      "protocol": "web+evolutionmsv",
+      "protocol": "web+evolutionptv",
       "url": "/vehicle/%s"
     }
   ]

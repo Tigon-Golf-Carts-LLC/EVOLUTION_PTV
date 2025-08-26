@@ -1,20 +1,20 @@
-# Security Policy for EVolution Medium Speed Vehicles
-Contact: mailto:security@evolutionmsv.com
+# Security Policy for EVolution Personal Transportation Vehicles
+Contact: mailto:security@evolutionptv.com
 Expires: 2026-08-13T20:04:00.000Z
-Encryption: https://evolutionmsv.com/.well-known/pgp-key.txt
-Acknowledgments: https://evolutionmsv.com/security-acknowledgments
-Policy: https://evolutionmsv.com/security-policy
-Hiring: https://evolutionmsv.com/careers
+Encryption: https://evolutionptv.com/.well-known/pgp-key.txt
+Acknowledgments: https://evolutionptv.com/security-acknowledgments
+Policy: https://evolutionptv.com/security-policy
+Hiring: https://evolutionptv.com/careers
 
 # Preferred Languages
 Preferred-Languages: en
 
 # Canonical URL
-Canonical: https://evolutionmsv.com/.well-known/security.txt
+Canonical: https://evolutionptv.com/.well-known/security.txt
 
 # SECURITY CONTACT INFORMATION
-Primary Security Contact: security@evolutionmsv.com
-Secondary Contact: admin@evolutionmsv.com
+Primary Security Contact: security@evolutionptv.com
+Secondary Contact: admin@evolutionptv.com
 Emergency Contact: 1-844-844-6638 (24/7 availability)
 Business Contact: sales@tigongolfcarts.com
 
@@ -22,7 +22,7 @@ Business Contact: sales@tigongolfcarts.com
 We welcome security researchers and ethical hackers to report vulnerabilities.
 Please follow responsible disclosure practices:
 
-1. Report vulnerabilities to security@evolutionmsv.com
+1. Report vulnerabilities to security@evolutionptv.com
 2. Allow reasonable time for investigation and remediation
 3. Do not access, modify, or delete user data without permission
 4. Do not perform destructive testing or DoS attacks
@@ -30,8 +30,8 @@ Please follow responsible disclosure practices:
 
 # SCOPE OF SECURITY PROGRAM
 In Scope:
-- evolutionmsv.com (main website)
-- All subdomains (*.evolutionmsv.com)  
+- evolutionptv.com (main website)
+- All subdomains (*.evolutionptv.com)  
 - API endpoints (/api/*)
 - Customer data and privacy
 - Payment processing systems
@@ -86,19 +86,19 @@ SSL/TLS Certificates:
 - Automatic renewal and monitoring
 
 PGP Public Key:
-Available at: https://evolutionmsv.com/.well-known/pgp-key.txt
+Available at: https://evolutionptv.com/.well-known/pgp-key.txt
 Fingerprint: [PGP Key Fingerprint Available Upon Request]
 Use for encrypted communication with security team
 
 # SECURITY ACKNOWLEDGMENTS
 We recognize and appreciate security researchers who help improve our security:
 
-Hall of Fame: https://evolutionmsv.com/security-hall-of-fame
+Hall of Fame: https://evolutionptv.com/security-hall-of-fame
 Recognition Program: Public acknowledgment for verified reports
 Responsible Disclosure: Credits for following proper disclosure
 
 # INCIDENT RESPONSE
-Security Incident Hotline: security@evolutionmsv.com
+Security Incident Hotline: security@evolutionptv.com
 Response Time: Within 4 hours for critical issues
 Investigation: Thorough analysis and remediation
 Communication: Updates provided throughout process
@@ -245,7 +245,7 @@ Risk Management:
 - Stakeholder communication
 
 # CONTACT FOR SECURITY MATTERS
-Primary Contact: security@evolutionmsv.com
+Primary Contact: security@evolutionptv.com
 Phone: 1-844-844-6638 (Security Team Extension)
 Emergency: 24/7 availability for critical security issues
 Mail: EVolution MSV Security Team (Address upon request)
@@ -275,6 +275,6 @@ Change Log: Available upon request
 Version Control: Maintained with website updates
 
 For the most current security information, please visit:
-https://evolutionmsv.com/security-policy
+https://evolutionptv.com/security-policy
 
 Thank you for helping us maintain the security and integrity of our services.

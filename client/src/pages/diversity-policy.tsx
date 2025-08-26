@@ -4,25 +4,25 @@ export default function DiversityPolicy() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Diversity Policy - EVolution MSV",
-    "description": "Diversity, equity, and inclusion policy for EVolution Medium Speed Vehicles organization.",
-    "url": "https://evolutionmsv.com/diversity-policy",
+    "name": "Diversity Policy - EVolution PTV",
+    "description": "Diversity, equity, and inclusion policy for EVolution Personal Transportation Vehicles organization.",
+    "url": "/diversity-policy",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution MSV",
-      "url": "https://evolutionmsv.com"
+      "name": "EVolution PTV",
+      "url": "https://evolutionptv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Medium Speed Vehicles"
+      "name": "EVolution Personal Transportation Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Diversity Policy - EVolution MSV"
-        description="Diversity, equity, and inclusion policy for EVolution Medium Speed Vehicles organization."
+        title="Diversity Policy - EVolution PTV"
+        description="Diversity, equity, and inclusion policy for EVolution Personal Transportation Vehicles organization."
         canonical="/diversity-policy"
         structuredData={structuredData}
       />
@@ -34,14 +34,14 @@ export default function DiversityPolicy() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                EVolution MSV is committed to creating an inclusive environment that values diversity in all its forms and provides equal opportunities for all employees, dealers, and customers.
+                EVolution PTV is committed to creating an inclusive environment that values diversity in all its forms and provides equal opportunities for all employees, dealers, and customers.
               </p>
 
               <section className="mb-8">
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Our Commitment</h2>
                 <div className="bg-ev-light p-6 rounded-lg">
                   <p className="text-gray-700 mb-4">
-                    We believe that diversity drives innovation, enhances customer service, and strengthens our communities. EVolution MSV is committed to:
+                    We believe that diversity drives innovation, enhances customer service, and strengthens our communities. EVolution PTV is committed to:
                   </p>
                   <ul className="space-y-3 text-gray-700">
                     <li>• Fostering an inclusive workplace where all individuals are valued and respected</li>
@@ -57,7 +57,7 @@ export default function DiversityPolicy() {
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Equal Opportunity Employment</h2>
                 <div className="bg-gray-50 p-6 rounded-lg mb-6">
                   <p className="text-gray-700 mb-4">
-                    EVolution MSV provides equal employment opportunities to all employees and applicants without regard to:
+                    EVolution PTV provides equal employment opportunities to all employees and applicants without regard to:
                   </p>
                   <div className="grid md:grid-cols-2 gap-4">
                     <ul className="space-y-2 text-gray-700">
@@ -179,8 +179,8 @@ export default function DiversityPolicy() {
                 </p>
                 <p className="text-gray-700">
                   For questions about our diversity policy or to report concerns, contact us at{" "}
-                  <a href="mailto:hr@evolutionmsv.com" className="text-ev-blue hover:text-ev-orange">
-                    hr@evolutionmsv.com
+                  <a href="mailto:hr@evolutionptv.com" className="text-ev-blue hover:text-ev-orange">
+                    hr@evolutionptv.com
                   </a>
                   {" "}or 1-844-844-6638.
                 </p>

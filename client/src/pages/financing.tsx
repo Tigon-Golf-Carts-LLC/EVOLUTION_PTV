@@ -55,13 +55,13 @@ export default function Financing() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "FinancialService",
-    "name": "EVolution Medium Speed Vehicle Financing",
-    "description": "Comprehensive financing solutions for medium speed vehicles with personalized recommendations and competitive rates",
-    "url": "https://evolutionmsv.com/financing",
+    "name": "EVolution Personal Transportation Vehicle Financing",
+    "description": "Comprehensive financing solutions for personal transportation vehicles with personalized recommendations and competitive rates",
+    "url": "https://evolutionptv.com/financing",
     "provider": {
       "@type": "AutoDealer",
-      "name": "EVolution Medium Speed Vehicles",
-      "url": "https://evolutionmsv.com",
+      "name": "EVolution Personal Transportation Vehicles",
+      "url": "https://evolutionptv.com",
       "telephone": "+1-844-844-6638",
       "email": "sales@tigongolfcarts.com"
     },

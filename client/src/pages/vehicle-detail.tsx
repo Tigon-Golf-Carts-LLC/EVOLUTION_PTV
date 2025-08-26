@@ -233,7 +233,7 @@ export default function VehicleDetail() {
           "@type": "Person",
           "name": "Customer Review"
         },
-        "reviewBody": "Excellent medium speed vehicle with great range and reliability."
+        "reviewBody": "Excellent personal transportation vehicle with great range and reliability."
       }
     ]
   };
@@ -241,11 +241,11 @@ export default function VehicleDetail() {
   return (
     <>
       <SEOHead
-        title={`${vehicle.name} | EVolution Medium Speed Vehicle Details & Specifications`}
-        description={`${vehicle.description} Starting at $${vehicle.price.toLocaleString()} with ${vehicle.range} mile range. Learn more about this premium medium speed vehicle.`}
-        keywords={`${vehicle.name}, ${vehicle.model}, medium speed vehicle, MSV, ${vehicle.category} electric car`}
+        title={`${vehicle.name} | EVolution Personal Transportation Vehicle Details & Specifications`}
+        description={`${vehicle.description} Starting at $${vehicle.price.toLocaleString()} with ${vehicle.range} mile range. Learn more about this premium personal transportation vehicle.`}
+        keywords={`${vehicle.name}, ${vehicle.model}, personal transportation vehicle, PTV, ${vehicle.category} electric car`}
         structuredData={structuredData}
-        canonical={`https://evolutionmsv.com/inventory/${vehicle.slug}`}
+        canonical={`/inventory/${vehicle.slug}`}
       />
 
       <div className="min-h-screen bg-gray-50">

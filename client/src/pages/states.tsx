@@ -48,7 +48,7 @@ export default function States() {
       "item": {
         "@type": "Place",
         "name": state.name,
-        "url": `https://evolutionmsv.com/states/${state.slug}`,
+        "url": `/states/${state.slug}`,
         "description": state.description
       }
     }))
@@ -57,11 +57,11 @@ export default function States() {
   return (
     <>
       <SEOHead
-        title="EVolution Neighborhood Electric Vehicle Dealers by State | All 50 US States"
-        description="Find authorized EVolution neighborhood electric vehicle dealers in all 50 US states. Browse our nationwide network of certified NEV dealerships and service centers."
-        keywords="neighborhood electric vehicle dealers by state, NEV dealers USA, state electric car dealers, EVolution dealerships"
+        title="EVolution Personal Transportation Vehicle Dealers by State | All 50 US States"
+        description="Find authorized EVolution personal transportation vehicle dealers in all 50 US states. Browse our nationwide network of certified PTV dealerships and service centers."
+        keywords="personal transportation vehicle dealers by state, PTV dealers USA, state electric car dealers, EVolution dealerships"
         structuredData={structuredData}
-        canonical="https://evolutionmsv.com/states"
+        canonical="/states"
       />
 
       <div className="min-h-screen bg-gray-50">
@@ -71,7 +71,7 @@ export default function States() {
             <div className="text-center">
               <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4 flex items-center justify-center">
                 <Flag className="mr-3" />
-                Neighborhood Electric Vehicle Dealers by State
+                Personal Transportation Vehicle Dealers by State
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 EVolution neighborhood electric vehicles are available across all 50 states. Find authorized dealers 

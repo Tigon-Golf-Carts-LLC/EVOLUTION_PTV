@@ -5,21 +5,21 @@ export default function FAQ() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "name": "Frequently Asked Questions - EVolution MSV",
-    "description": "Comprehensive FAQ about Evolution Medium Speed Vehicles including range, charging, maintenance, safety, and customization.",
-    "url": "https://evolutionmsv.com/faq",
+    "name": "Frequently Asked Questions - EVolution PTV",
+    "description": "Comprehensive FAQ about Evolution Personal Transportation Vehicles including range, charging, maintenance, safety, and customization.",
+    "url": "/faq",
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "What is an EVolution Medium Speed Vehicle (MSV)?",
+        "name": "What is an EVolution Personal Transportation Vehicle (PTV)?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "An EVolution MSV is an eco-friendly electric vehicle designed for medium-speed travel. These vehicles are perfect for local roads and community use."
+          "text": "An EVolution PTV is an eco-friendly electric vehicle designed for personal transportation. These vehicles are perfect for local roads and community use."
         }
       },
       {
         "@type": "Question", 
-        "name": "How fast can EVolution MSVs go?",
+        "name": "How fast can EVolution PTVs go?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "These vehicles typically reach speeds of 20–25mph, making them ideal for neighborhood and community road use."
@@ -27,15 +27,15 @@ export default function FAQ() {
       },
       {
         "@type": "Question",
-        "name": "Are EVolution MSVs street legal?",
+        "name": "Are EVolution PTVs street legal?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "EVolution MSVs are street legal on many local and community roads, providing safe and legal transportation for your daily needs."
+          "text": "EVolution PTVs are street legal on many local and community roads, providing safe and legal transportation for your daily needs."
         }
       },
       {
         "@type": "Question",
-        "name": "How far can an MSV travel on a charge?",
+        "name": "How far can a PTV travel on a charge?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Ranges vary by model—up to 60 miles per charge depending on terrain, load, and driving conditions."
@@ -52,19 +52,19 @@ export default function FAQ() {
     ],
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution MSV",
-      "url": "https://evolutionmsv.com"
+      "name": "EVolution PTV",
+      "url": "https://evolutionptv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Medium Speed Vehicles"
+      "name": "EVolution Personal Transportation Vehicles"
     }
   };
 
   const faqData = [
     {
-      question: "What is an Evolution Medium Speed Vehicle (MSV)?",
-      answer: "An Evolution NEV is a fully electric, low-speed vehicle designed for local roads and communities. These vehicles are built for neighborhood use with street-legal certification for areas where posted speed limits are 35mph or lower."
+      question: "What is an Evolution Personal Transportation Vehicle (PTV)?",
+      answer: "An Evolution PTV is a fully electric vehicle designed for local roads and communities. These vehicles are built for neighborhood use with street-legal certification for areas where posted speed limits are 45mph or lower."
     },
     {
       question: "Are Evolution NEVs street-legal?",

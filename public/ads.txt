@@ -1,12 +1,12 @@
-# EVolution Medium Speed Vehicles - Advertising Authorization
+# EVolution Personal Transportation Vehicles - Advertising Authorization
 # Updated: 2025-08-13
 # ads.txt - Authorized Digital Sellers
 
 # PUBLISHER INFORMATION
-# Domain: evolutionmsv.com  
+# Domain: evolutionptv.com  
 # Contact: sales@tigongolfcarts.com
 # Phone: 1-844-844-6638
-# Business: EVolution Medium Speed Vehicles
+# Business: EVolution Personal Transportation Vehicles
 
 # AUTHORIZED ADVERTISING SELLERS
 # Format: exchange.com, seller_account_id, relationship_type, certification_authority
@@ -51,10 +51,10 @@ electricvehicleads.com, 555666777, RESELLER, ev789
 # c3e20eee3f780d68 = Facebook/Meta
 
 # CONTACT FOR ADVERTISING INQUIRIES
-# Business Development: advertising@evolutionmsv.com
-# Media Partnerships: partnerships@evolutionmsv.com  
+# Business Development: advertising@evolutionptv.com
+# Media Partnerships: partnerships@evolutionptv.com  
 # Primary Contact: 1-844-844-6638
-# Website: https://evolutionmsv.com
+# Website: https://evolutionptv.com
 
 # ADVERTISING POLICY
 # Content Standards: Family-friendly, automotive industry appropriate

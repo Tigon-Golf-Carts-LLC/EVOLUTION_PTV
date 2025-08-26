@@ -38,7 +38,7 @@ export default function USA() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "EVolution Neighborhood Electric Vehicles USA",
+    "name": "EVolution Personal Transportation Vehicles USA",
     "description": "Nationwide electric vehicle dealer network across all 50 US states",
     "address": {
       "@type": "PostalAddress",
@@ -65,11 +65,11 @@ export default function USA() {
   return (
     <>
       <SEOHead
-        title="EVolution Medium Speed Vehicles USA | Nationwide MSV Dealer Network"
-        description="Discover EVolution's nationwide medium speed vehicle network across all 50 US states. Find authorized dealers, service centers, and premium MSVs nationwide."
-        keywords="USA medium speed vehicle dealers, nationwide MSV network, electric cars America, EVolution USA dealers"
+        title="EVolution Personal Transportation Vehicles USA | Nationwide PTV Dealer Network"
+        description="Discover EVolution's nationwide personal transportation vehicle network across all 50 US states. Find authorized dealers, service centers, and premium PTVs nationwide."
+        keywords="USA personal transportation vehicle dealers, nationwide PTV network, electric cars America, EVolution USA dealers"
         structuredData={structuredData}
-        canonical="https://evolutionmsv.com/usa"
+        canonical="/usa"
       />
 
       <div className="min-h-screen bg-gray-50">

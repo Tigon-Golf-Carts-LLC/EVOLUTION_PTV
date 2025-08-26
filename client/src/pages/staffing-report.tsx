@@ -4,25 +4,25 @@ export default function StaffingReport() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Staffing Report - EVolution MSV",
-    "description": "Staffing and organizational structure report for EVolution Medium Speed Vehicles.",
-    "url": "https://evolutionmsv.com/staffing-report",
+    "name": "Staffing Report - EVolution PTV",
+    "description": "Staffing and organizational structure report for EVolution Personal Transportation Vehicles.",
+    "url": "/staffing-report",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution MSV",
-      "url": "https://evolutionmsv.com"
+      "name": "EVolution PTV",
+      "url": "https://evolutionptv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Medium Speed Vehicles"
+      "name": "EVolution Personal Transportation Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Staffing Report - EVolution MSV"
-        description="Staffing and organizational structure report for EVolution Medium Speed Vehicles."
+        title="Staffing Report - EVolution PTV"
+        description="Staffing and organizational structure report for EVolution Personal Transportation Vehicles."
         canonical="/staffing-report"
         structuredData={structuredData}
       />
@@ -34,7 +34,7 @@ export default function StaffingReport() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                EVolution MSV maintains a lean, efficient organizational structure focused on customer service, dealer support, and sustainable transportation solutions across the United States.
+                EVolution PTV maintains a lean, efficient organizational structure focused on customer service, dealer support, and sustainable transportation solutions across the United States.
               </p>
 
               <section className="mb-8">
@@ -83,7 +83,7 @@ export default function StaffingReport() {
                       <div>
                         <h4 className="font-semibold text-gray-700 mb-2">Technical Support (4)</h4>
                         <ul className="text-sm text-gray-600">
-                          <li>• MSV specialists</li>
+                          <li>• PTV specialists</li>
                           <li>• Troubleshooting experts</li>
                           <li>• Warranty coordinators</li>
                           <li>• Parts specialists</li>
@@ -212,7 +212,7 @@ export default function StaffingReport() {
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Workforce Diversity</h2>
                 <div className="bg-white border border-gray-200 p-6 rounded-lg">
                   <p className="text-gray-700 mb-4">
-                    EVolution NEV is committed to maintaining a diverse and inclusive workforce:
+                    EVolution PTV is committed to maintaining a diverse and inclusive workforce:
                   </p>
                   <div className="grid md:grid-cols-2 gap-6">
                     <div>
@@ -270,8 +270,8 @@ export default function StaffingReport() {
                 </div>
                 <p className="text-gray-700 mt-4">
                   For career opportunities, visit our careers page or contact HR at{" "}
-                  <a href="mailto:careers@evolutionmsv.com" className="text-ev-blue hover:text-ev-orange">
-                    careers@evolutionmsv.com
+                  <a href="mailto:careers@evolutionptv.com" className="text-ev-blue hover:text-ev-orange">
+                    careers@evolutionptv.com
                   </a>.
                 </p>
               </section>

@@ -96,12 +96,12 @@ export default function Contact() {
     "@context": "https://schema.org",
     "@type": "ContactPage",
     "name": "Contact EVolution Electric Vehicles",
-    "description": "Get in touch with EVolution for medium speed vehicle sales, service, and support",
-    "url": "https://evolutionmsv.com/contact",
+    "description": "Get in touch with EVolution for personal transportation vehicle sales, service, and support",
+    "url": "/contact",
     "mainEntity": {
       "@type": "AutoDealer",
-      "name": "EVolution Medium Speed Vehicles",
-      "url": "https://evolutionmsv.com",
+      "name": "EVolution Personal Transportation Vehicles",
+      "url": "https://evolutionptv.com",
       "contactPoint": [
         {
           "@type": "ContactPoint",
@@ -135,7 +135,7 @@ export default function Contact() {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Product",
-          "category": "Medium Speed Vehicle"
+          "category": "Personal Transportation Vehicle"
         }
       }
     },

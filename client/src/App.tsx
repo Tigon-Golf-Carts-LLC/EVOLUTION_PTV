@@ -56,52 +56,52 @@ const getPageTitleFromPath = (path: string): string => {
   const pathSegments = path.split('/').filter(Boolean);
   
   if (pathSegments.length === 0) {
-    return 'EVolution MSV - Medium Speed Vehicles';
+    return 'EVolution PTV - Personal Transportation Vehicles';
   }
   
   // Handle specific routes
   switch (pathSegments[0]) {
     case 'inventory':
       if (pathSegments[1]) {
-        return `${pathSegments[1].replace(/-/g, ' ')} Vehicle - EVolution MSV`;
+        return `${pathSegments[1].replace(/-/g, ' ')} Vehicle - EVolution PTV`;
       }
-      return 'Vehicle Inventory - EVolution MSV';
+      return 'Vehicle Inventory - EVolution PTV';
     
     case 'vehicles':
       if (pathSegments[1]) {
-        return `${pathSegments[1].replace(/-/g, ' ')} - EVolution MSV`;
+        return `${pathSegments[1].replace(/-/g, ' ')} - EVolution PTV`;
       }
-      return 'Vehicles - EVolution MSV';
+      return 'Vehicles - EVolution PTV';
     
     case 'dealerships':
-      return 'Find Dealers - EVolution MSV';
+      return 'Find Dealers - EVolution PTV';
     
     case 'states':
       if (pathSegments[1]) {
-        return `${pathSegments[1].replace(/-/g, ' ')} Dealers - EVolution MSV`;
+        return `${pathSegments[1].replace(/-/g, ' ')} Dealers - EVolution PTV`;
       }
-      return 'State Dealers - EVolution MSV';
+      return 'State Dealers - EVolution PTV';
     
     case 'financing':
-      return 'Vehicle Financing - EVolution MSV';
+      return 'Vehicle Financing - EVolution PTV';
     
     case 'contact':
-      return 'Contact Us - EVolution MSV';
+      return 'Contact Us - EVolution PTV';
     
     case 'faq':
-      return 'FAQ - EVolution MSV';
+      return 'FAQ - EVolution PTV';
     
     case 'usa':
-      return 'USA Coverage - EVolution MSV';
+      return 'USA Coverage - EVolution PTV';
     
     case 'add-dealership':
-      return 'Become a Dealer - EVolution MSV';
+      return 'Become a Dealer - EVolution PTV';
     
     case 'thank-you':
-      return 'Thank You - EVolution MSV';
+      return 'Thank You - EVolution PTV';
     
     default:
-      return `${pathSegments[0].replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase())} - EVolution MSV`;
+      return `${pathSegments[0].replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase())} - EVolution PTV`;
   }
 }
 

@@ -6,25 +6,25 @@ export default function FeedbackPolicy() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Feedback Policy - EVolution MSV",
-    "description": "Customer feedback policy and procedures for EVolution Medium Speed Vehicles.",
-    "url": "https://evolutionmsv.com/feedback-policy",
+    "name": "Feedback Policy - EVolution PTV",
+    "description": "Customer feedback policy and procedures for EVolution Personal Transportation Vehicles.",
+    "url": "/feedback-policy",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution MSV",
-      "url": "https://evolutionmsv.com"
+      "name": "EVolution PTV",
+      "url": "https://evolutionptv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Medium Speed Vehicles"
+      "name": "EVolution Personal Transportation Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Feedback Policy - EVolution MSV"
-        description="Customer feedback policy and procedures for EVolution Medium Speed Vehicles."
+        title="Feedback Policy - EVolution PTV"
+        description="Customer feedback policy and procedures for EVolution Personal Transportation Vehicles."
         canonical="/feedback-policy"
         structuredData={structuredData}
       />
@@ -36,7 +36,7 @@ export default function FeedbackPolicy() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                Your feedback drives our continuous improvement. EVolution MSV values all customer input and maintains transparent processes for handling feedback, suggestions, and concerns.
+                Your feedback drives our continuous improvement. EVolution PTV values all customer input and maintains transparent processes for handling feedback, suggestions, and concerns.
               </p>
 
               <section className="mb-8">
@@ -86,7 +86,7 @@ export default function FeedbackPolicy() {
                   </div>
                   <div className="bg-white border border-gray-200 p-4 rounded-lg">
                     <h4 className="font-semibold text-ev-dark mb-2">Email</h4>
-                    <p className="text-gray-700">info@evolutionmsv.com</p>
+                    <p className="text-gray-700">info@evolutionptv.com</p>
                     <p className="text-sm text-gray-500">24/7 - Response within 24hrs</p>
                   </div>
                   <div className="bg-white border border-gray-200 p-4 rounded-lg">

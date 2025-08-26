@@ -4,25 +4,25 @@ export default function EthicsPolicy() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Ethics Policy - EVolution MSV",
-    "description": "Ethics and conduct policy for EVolution Medium Speed Vehicles employees, dealers, and business practices.",
-    "url": "https://evolutionmsv.com/ethics-policy",
+    "name": "Ethics Policy - EVolution PTV",
+    "description": "Ethics and conduct policy for EVolution Personal Transportation Vehicles employees, dealers, and business practices.",
+    "url": "/ethics-policy",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution MSV",
-      "url": "https://evolutionmsv.com"
+      "name": "EVolution PTV",
+      "url": "https://evolutionptv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Medium Speed Vehicles"
+      "name": "EVolution Personal Transportation Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Ethics Policy - EVolution MSV"
-        description="Ethics and conduct policy for EVolution Medium Speed Vehicles employees, dealers, and business practices."
+        title="Ethics Policy - EVolution PTV"
+        description="Ethics and conduct policy for EVolution Personal Transportation Vehicles employees, dealers, and business practices."
         canonical="/ethics-policy"
         structuredData={structuredData}
       />
@@ -34,7 +34,7 @@ export default function EthicsPolicy() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                EVolution MSV maintains the highest ethical standards in all business practices, relationships, and operations. This policy guides our conduct and ensures integrity across our organization.
+                EVolution PTV maintains the highest ethical standards in all business practices, relationships, and operations. This policy guides our conduct and ensures integrity across our organization.
               </p>
 
               <section className="mb-8">
@@ -129,10 +129,10 @@ export default function EthicsPolicy() {
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Legal Compliance</h2>
                 <div className="bg-ev-light p-6 rounded-lg">
                   <p className="text-gray-700 mb-4">
-                    EVolution MSV operates in full compliance with all applicable laws and regulations:
+                    EVolution PTV operates in full compliance with all applicable laws and regulations:
                   </p>
                   <ul className="space-y-3 text-gray-700">
-                    <li>• <strong>Vehicle Safety:</strong> All MSVs meet federal LSV safety standards</li>
+                    <li>• <strong>Vehicle Safety:</strong> All PTVs meet federal LSV safety standards</li>
                     <li>• <strong>Environmental:</strong> Compliance with EPA and state environmental regulations</li>
                     <li>• <strong>Employment:</strong> Fair labor practices and equal opportunity employment</li>
                     <li>• <strong>Consumer Protection:</strong> Truth in advertising and fair business practices</li>
@@ -148,7 +148,7 @@ export default function EthicsPolicy() {
                   <li>• Sustainable business practices and operations</li>
                   <li>• Responsible disposal and recycling of materials</li>
                   <li>• Support for clean energy initiatives</li>
-                  <li>• Education about environmental benefits of MSVs</li>
+                  <li>• Education about environmental benefits of PTVs</li>
                 </ul>
               </section>
 
@@ -162,7 +162,7 @@ export default function EthicsPolicy() {
                   <ul className="space-y-2 text-gray-700">
                     <li>• <strong>Direct Supervisor:</strong> Immediate management discussion</li>
                     <li>• <strong>Ethics Hotline:</strong> 1-844-ETHICS-1 (1-844-384-4271)</li>
-                    <li>• <strong>Email:</strong> ethics@evolutionmsv.com</li>
+                    <li>• <strong>Email:</strong> ethics@evolutionptv.com</li>
                     <li>• <strong>Anonymous Reporting:</strong> Online portal available</li>
                   </ul>
                   <p className="text-sm text-gray-500 mt-4">
