@@ -1,24 +1,24 @@
-# EVolution Medium Speed Vehicles
+# EVolution Personal Transportation Vehicles
 
 ## Overview
 
-EVolution is a full-stack web application for a medium speed vehicle (MSV) dealership network. The platform showcases electric vehicles, manages dealership locations across all US states, and provides comprehensive information about eco-friendly transportation solutions. Built with a modern React frontend and Express.js backend, the application serves as both a vehicle catalog and dealership locator system.
+EVolution is a full-stack web application for a personal transportation vehicle (PTV) dealership network. The platform showcases electric vehicles, manages dealership locations across all US states, and provides comprehensive information about eco-friendly transportation solutions. Built with a modern React frontend and Express.js backend, the application serves as both a vehicle catalog and dealership locator system.
 
 ## Recent Major Updates (August 2025)
-- **Complete Brand Conversion to MSV (August 11, 2025)**: Converted entire site from Evolution NEV (Neighborhood Electric Vehicles) to Evolution MSV (Medium Speed Vehicles)
+- **Complete Brand Conversion to PTV (August 26, 2025)**: Converted entire site from Evolution MSV (Medium Speed Vehicles) to Evolution PTV (Personal Transportation Vehicles)
   - Updated all logos and favicons to new MSV branding
   - Updated maximum speed from 25mph to 45mph for street legal limits
   - Updated all page titles, meta descriptions, and SEO content
   - Updated structured data across all pages
   - Updated FAQ content to reflect MSV terminology
   - Updated policy pages and footer branding
-  - Changed canonical URLs from evolutionnev.com to evolutionmsv.com
-  - Converted all "Neighborhood Electric Vehicle" references to "Medium Speed Vehicle" across all pages
-  - Updated all NEV abbreviations to MSV throughout the site
-  - Changed all evolutionnev.com URLs to evolutionmsv.com in sitemap, robots.txt, and all page references
-  - Updated all dealer email addresses from @evolutionnev.com to @evolutionmsv.com
-  - Updated vehicle certification references from "NEV Certified" to "MSV Certified"
-  - Updated footer copyright and dealer descriptions to reflect MSV branding
+  - Changed canonical URLs from evolutionmsv.com to evolutionptv.com
+  - Converted all "Medium Speed Vehicle" references to "Personal Transportation Vehicle" across all pages
+  - Updated all MSV abbreviations to PTV throughout the site
+  - Changed all evolutionmsv.com URLs to evolutionptv.com in sitemap, robots.txt, and all page references
+  - Updated all dealer email addresses from @evolutionmsv.com to @evolutionptv.com
+  - Updated vehicle certification references from "MSV Certified" to "PTV Certified"
+  - Updated footer copyright and dealer descriptions to reflect PTV branding
 - **Complete Vehicle Inventory Expansion**: Expanded from 8 to 33 complete vehicle models (100% of Evolution lineup)
 - **Passenger-Based Category System**: Replaced series-based categories with passenger capacity categories:
   - 2 Seater: CLASSIC 2 PLUS and CLASSIC 2 PRO only (true passenger vehicles)
@@ -33,7 +33,7 @@ EVolution is a full-stack web application for a medium speed vehicle (MSV) deale
 - **Authentic Image Implementation**: All vehicle images use authentic uploaded product photography with exact file name matching
 - **Enhanced Product Specifications**: Detailed specifications for all 33 vehicle models with authentic technical details and imagery
 - **Personalized Financing Recommendation Engine**: Advanced financing calculator with intelligent recommendations based on credit score, budget, and usage patterns
-- **Major SEO Branding Update**: Implemented comprehensive "EVolution Medium Speed Vehicles" branding across all pages with "Medium Speed Vehicle" as primary SEO target term
+- **Major SEO Branding Update**: Implemented comprehensive "EVolution Personal Transportation Vehicles" branding across all pages with "Personal Transportation Vehicle" as primary SEO target term
 - **External Product Links**: Added third button to vehicle detail pages linking to corresponding tigongolfcarts.com product pages with corrected D6 Max series URLs
 - **Complete Site Theme Consistency**: Replaced all blue gradient CTA sections with EVolution dark theme across all pages for unified branding
 - **Fixed Vehicle Count Display**: State detail pages now correctly show total vehicle inventory count (33 models) instead of featured vehicles count (3)

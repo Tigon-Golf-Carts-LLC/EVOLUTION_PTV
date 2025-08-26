@@ -29,11 +29,11 @@ export function Header() {
               <div className="flex items-center">
                 <img 
                   src={evolutionLogo} 
-                  alt="EVOLUTION MSV - Medium Speed Vehicles" 
+                  alt="EVOLUTION PTV - Personal Transportation Vehicles" 
                   className="h-12 w-auto mr-3"
                 />
                 <div className="text-2xl font-bold text-ev-blue">
-                  EVOLUTION MSV
+                  EVOLUTION PTV
                 </div>
               </div>
             </Link>
@@ -208,11 +208,11 @@ export function Header() {
                 <div className="flex items-center mb-6 pt-4">
                   <img 
                     src={evolutionLogo} 
-                    alt="EVOLUTION MSV" 
+                    alt="EVOLUTION PTV" 
                     className="h-10 w-auto mr-3"
                   />
                   <div className="text-xl font-bold text-ev-blue">
-                    EVOLUTION MSV
+                    EVOLUTION PTV
                   </div>
                 </div>
                 <div className="flex flex-col space-y-4">

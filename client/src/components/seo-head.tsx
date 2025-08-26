@@ -21,7 +21,7 @@ export function SEOHead({
   twitterCard = "summary_large_image",
   structuredData
 }: SEOHeadProps) {
-  const siteUrl = "https://evolutionnev.com";
+  const siteUrl = "https://evolutionptv.com";
   const fullCanonical = canonical ? `${siteUrl}${canonical}` : siteUrl;
   const evolutionLogo = "/images/EVOLUTIONNEV_1754933377350.png";
   const defaultOgImage = `${siteUrl}${evolutionLogo}`;
@@ -64,7 +64,7 @@ export function SEOHead({
       <meta property="og:type" content={ogType} />
       <meta property="og:url" content={fullCanonical} />
       <meta property="og:image" content={fullOgImage} />
-      <meta property="og:site_name" content="EVolution NEV" />
+      <meta property="og:site_name" content="EVolution PTV" />
       <meta property="og:logo" content={defaultOgImage} />
       
       {/* Twitter Card */}
